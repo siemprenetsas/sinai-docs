@@ -18,11 +18,11 @@ Escriba una sola línea con cuatro datos: la ruta de la pantalla, la pestaña o 
 
 ```mdx
 <GuideImagePending>
-  Main.aspx/Evaluacion/Comportamiento/General, ventana Asignar descriptores con un descriptor elegido y estudiantes seleccionados. Archivo: asignar-descriptores.jpg
+  Main.aspx/Evaluacion/Comportamiento/General, ventana Asignar descriptores con un descriptor elegido y estudiantes seleccionados. Archivo: asignar-descriptores.webp
 </GuideImagePending>
 ```
 
-El nombre del archivo va en minúsculas, con guiones y termina en `.jpg`. La carpeta es `public/images/guides/<guia>/`, con el nombre de la guía.
+El nombre del archivo va en minúsculas, con guiones y termina en `.webp`. La carpeta es `public/images/guides/<guia>/`, con el nombre de la guía.
 
 Indique filtros que muestren datos, por ejemplo un grupo con estudiantes, para que la captura no salga vacía.
 
@@ -40,7 +40,7 @@ Requisitos, una sola vez: `pip install -r scripts/requirements.txt` y `python -m
  {"lock_writes": true},
  {"click": "[title='Autollenar Valoraciones']"},
  {"fill": ".modal input.planilla-comportamiento__nota", "text": "S"},
- {"shot": "asignar-valoracion.jpg"}
+ {"shot": "asignar-valoracion.webp"}
 ]
 ```
 
@@ -53,6 +53,6 @@ Requisitos, una sola vez: `pip install -r scripts/requirements.txt` y `python -m
 
 ## Cuando tenga las capturas
 
-Abra cada imagen y confirme que muestra lo que dice el marcador. Luego sustituya el `GuideImagePending` por `GuideImageTrigger` con la ruta pública `/images/guides/<guia>/<archivo>.jpg`. Agrupe las que queden seguidas en `GuideImageRow`.
+Abra cada imagen y confirme que muestra lo que dice el marcador. Luego sustituya el `GuideImagePending` por `GuideImageTrigger` con la ruta pública `/images/guides/<guia>/<archivo>.webp`. Agrupe las que queden seguidas en `GuideImageRow`.
 
 Si la IE de pruebas no tiene los datos o la configuración que la captura necesita, no cree datos ni cambie la configuración: deje el marcador y explique el motivo en el chat.

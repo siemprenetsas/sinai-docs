@@ -78,7 +78,7 @@
   background-color: #eaf3ff;
   background-image:
     linear-gradient(90deg, rgb(248 252 255 / 74%) 0%, rgb(248 252 255 / 22%) 54%, transparent 78%),
-    url('/images/webinars/webinar-standby-light.png');
+    url('/images/webinars/webinar-standby-light.webp');
   background-position: center;
   background-size: cover;
 }
@@ -152,7 +152,7 @@
   background-color: #06162e;
   background-image:
     linear-gradient(90deg, rgb(3 21 48 / 72%) 0%, rgb(3 21 48 / 18%) 55%, transparent 80%),
-    url('/images/webinars/webinar-standby-dark.png');
+    url('/images/webinars/webinar-standby-dark.webp');
 }
 
 .dark .sinai-standby-copy {
