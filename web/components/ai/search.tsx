@@ -34,11 +34,54 @@ export type SearchTool = Tool<{
   limit: number;
 }>;
 
+/**
+ * Datos que acompañan cada petición a /api/chat solo para la traza en
+ * Langfuse: no llegan al modelo. La IE solo existe en el chat embebido en SINAI.
+ */
+export interface ChatTelemetryContext extends EmbedUserContext {
+  source: 'docs' | 'embed';
+}
+
+/** Contexto que SINAI pasa al chat embebido: la IE y el rol del usuario. */
+export interface EmbedUserContext {
+  institution?: { id: string; name?: string; municipality?: string; department?: string };
+  userRole?: string;
+}
+
 const Context = createContext<{
   open: boolean;
   setOpen: (open: boolean) => void;
   chat: UseChatHelpers<ChatUIMessage>;
+  setTelemetryContext: (context: ChatTelemetryContext) => void;
 } | null>(null);
+
+function createSessionId(): string {
+  return typeof crypto !== 'undefined' && 'randomUUID' in crypto
+    ? crypto.randomUUID()
+    : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`;
+}
+
+/** Transporte del chat con el sessionId y el contexto de traza de la conversación. */
+function createChatSession() {
+  let sessionId: string | null = null;
+  let telemetry: ChatTelemetryContext = { source: 'docs' };
+
+  return {
+    transport: new DefaultChatTransport<ChatUIMessage>({
+      api: '/api/chat',
+      body: () => {
+        sessionId ??= createSessionId();
+        return { sessionId, ...telemetry };
+      },
+    }),
+    resetSession() {
+      sessionId = null;
+    },
+    setTelemetryContext(context: ChatTelemetryContext) {
+      telemetry = context;
+    },
+  };
+}
 
 export function AISearchPanelHeader({
   className,
@@ -358,16 +401,22 @@ function Message({
 
 export function AISearch({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false);
-  const chat = useChat<ChatUIMessage>({
-    id: 'search',
-    transport: new DefaultChatTransport({
-      api: '/api/chat',
-    }),
-  });
+  const [session] = useState(createChatSession);
+  const chat = useChat<ChatUIMessage>({ id: 'search', transport: session.transport });
+  const isEmpty = chat.messages.length === 0;
+  const { resetSession, setTelemetryContext } = session;
 
-  return (
-    <Context value={useMemo(() => ({ chat, open, setOpen }), [chat, open])}>{children}</Context>
+  // Una sesión de Langfuse por conversación: se renueva al limpiar el chat.
+  useEffect(() => {
+    if (isEmpty) resetSession();
+  }, [isEmpty, resetSession]);
+
+  const value = useMemo(
+    () => ({ chat, open, setOpen, setTelemetryContext }),
+    [chat, open, setTelemetryContext],
   );
+
+  return <Context value={value}>{children}</Context>;
 }
 
 export function AISearchTrigger({
@@ -547,7 +596,22 @@ function closeEmbedInParent() {
   }
 }
 
-export function AISearchEmbedPanel({ contextLocation }: { contextLocation?: string }) {
+export function AISearchEmbedPanel({
+  contextLocation,
+  userContext,
+}: {
+  contextLocation?: string;
+  /** IE y rol del usuario en SINAI; solo se usan en la traza de Langfuse. */
+  userContext?: EmbedUserContext;
+}) {
+  const { setTelemetryContext } = useAISearchContext();
+  // Se compara por contenido para no depender de la identidad del objeto.
+  const userContextKey = JSON.stringify(userContext ?? {});
+
+  useEffect(() => {
+    setTelemetryContext({ source: 'embed', ...(JSON.parse(userContextKey) as EmbedUserContext) });
+  }, [setTelemetryContext, userContextKey]);
+
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') closeEmbedInParent();

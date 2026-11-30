@@ -1,10 +1,16 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { AISearchEmbedPanel } from '@/components/ai/search';
+import { AISearchEmbedPanel, type EmbedUserContext } from '@/components/ai/search';
 import { ChatLinkTargetContext } from '@/components/markdown';
 
-export function EmbedChat({ role }: { role?: 'administrativo' | 'docente' | 'estudiante' }) {
+export function EmbedChat({
+  role,
+  userContext,
+}: {
+  role?: 'administrativo' | 'docente' | 'estudiante';
+  userContext?: EmbedUserContext;
+}) {
   const [parentLocation, setParentLocation] = useState<string>();
 
   useEffect(() => {
@@ -25,7 +31,7 @@ export function EmbedChat({ role }: { role?: 'administrativo' | 'docente' | 'est
 
   return (
     <ChatLinkTargetContext value="_blank">
-      <AISearchEmbedPanel contextLocation={contextLocation} />
+      <AISearchEmbedPanel contextLocation={contextLocation} userContext={userContext} />
     </ChatLinkTargetContext>
   );
 }

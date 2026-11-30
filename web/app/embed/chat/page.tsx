@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { readInstitution, readText } from '@/lib/chat-telemetry';
 import { EmbedChat } from './embed-chat';
 
 export const metadata: Metadata = {
@@ -9,18 +10,41 @@ export const metadata: Metadata = {
 const roles = ['administrativo', 'docente', 'estudiante'] as const;
 type Role = (typeof roles)[number];
 
+type Param = string | string[] | undefined;
+
 /**
  * Chat del asistente a pantalla completa para incrustar en un iframe
- * (por ejemplo desde WEBSINAI). Parámetro opcional: ?rol=administrativo|docente|estudiante
- * para que el asistente responda con las guías de ese perfil sin preguntar el rol.
+ * (por ejemplo desde WEBSINAI). Parámetros opcionales:
+ * - rol=administrativo|docente|estudiante: perfil con el que el asistente
+ *   elige las guías, sin preguntar el rol.
+ * Solo para el seguimiento en Langfuse (no llegan al modelo):
+ * - ie=<IdInstitucion>  ie_nombre=<NombreInstitucion>
+ * - municipio=<NombreMunicipio>  departamento=<NombreDepartamento>
+ * - rol_usuario=<rol del usuario en SINAI, p. ej. Rector>
+ * Sin `ie` no se registran los datos de la institución.
  */
 export default async function EmbedChatPage({
   searchParams,
 }: {
-  searchParams: Promise<{ rol?: string | string[] }>;
+  searchParams: Promise<Record<string, Param>>;
 }) {
-  const { rol } = await searchParams;
+  const params = await searchParams;
+  const rol = first(params.rol);
   const role = roles.find((r) => r === rol) as Role | undefined;
 
-  return <EmbedChat role={role} />;
+  const userContext = {
+    institution: readInstitution({
+      id: first(params.ie),
+      name: first(params.ie_nombre),
+      municipality: first(params.municipio),
+      department: first(params.departamento),
+    }),
+    userRole: readText(first(params.rol_usuario), 80),
+  };
+
+  return <EmbedChat role={role} userContext={userContext} />;
+}
+
+function first(value: Param): string | undefined {
+  return Array.isArray(value) ? value[0] : value;
 }

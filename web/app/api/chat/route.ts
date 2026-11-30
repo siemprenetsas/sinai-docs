@@ -7,12 +7,20 @@ import {
   stepCountIs,
   tool,
 } from 'ai';
+import { after } from 'next/server';
 import { z } from 'zod';
 import {
   getRoleFromPath,
   retrieveGuidesForChat,
   type DocsRole,
 } from '@/lib/docs-search';
+import {
+  getChatOutcome,
+  readTelemetryBody,
+  withChatTrace,
+  type ChatTrace,
+} from '@/lib/chat-telemetry';
+import { flushLangfuse } from '@/lib/langfuse';
 import type { ChatUIMessage, SearchTool } from '../../../components/ai/search';
 
 type ActiveRole = DocsRole;
@@ -73,12 +81,41 @@ export async function POST(req: Request) {
   const activeLocation = getActiveLocation(messages);
   const latestUserText = getLatestUserText(messages);
 
+  // Las trazas se envían a Langfuse cuando la respuesta ya salió.
+  after(flushLangfuse);
+
+  return withChatTrace(
+    {
+      telemetry: readTelemetryBody(reqJson),
+      question: latestUserText,
+      role: activeRole,
+      location: activeLocation,
+      model: modelId,
+    },
+    (trace) => answerChat(req, messages, activeRole, activeLocation, latestUserText, trace),
+  );
+}
+
+async function answerChat(
+  req: Request,
+  messages: ChatUIMessage[],
+  activeRole: ActiveRole | null,
+  activeLocation: string | null,
+  latestUserText: string,
+  trace: ChatTrace,
+): Promise<Response> {
   if (isGreeting(latestUserText)) {
-    return createStaticAssistantResponse(
-      'Hola, con gusto te ayudo con consultas relacionadas con la plataforma SINAI. ¿Qué proceso deseas revisar?',
-      messages,
-    );
+    const greeting =
+      'Hola, con gusto te ayudo con consultas relacionadas con la plataforma SINAI. ¿Qué proceso deseas revisar?';
+    trace.finish(greeting, 'saludo');
+    return createStaticAssistantResponse(greeting, messages);
   }
+
+  let guideCount = 0;
+  const onGuides = (guides: { title: string; url: string }[]) => {
+    guideCount += guides.length;
+    trace.addGuides(guides);
+  };
 
   try {
     const modelMessages = await convertToModelMessages<ChatUIMessage>(messages, {
@@ -92,18 +129,26 @@ export async function POST(req: Request) {
       },
     });
     const instructions = getResponseInstructions(activeRole, activeLocation);
-    let answer = await generateSinaiResponse(modelMessages, instructions, activeRole);
+    let answer = await generateSinaiResponse(modelMessages, instructions, activeRole, onGuides);
 
     // Reintenta una respuesta vacía o reducida a una remisión, sin reemplazar
     // el contenido documentado por textos prefijados ni por el primer resultado.
     if (!answer || /^consulte (?:el procedimiento|la guia)/i.test(answer)) {
+      trace.markRetry();
       answer = await generateSinaiResponse(
         modelMessages,
         `${instructions}\nExplica la solución documentada dentro del chat y cita las guías pertinentes. No respondas únicamente con una remisión a un enlace.`,
         activeRole,
+        onGuides,
+        'asistente-sinai-reintento',
       );
     }
 
+    if (answer) {
+      trace.finish(answer, getChatOutcome(answer, guideCount));
+    } else {
+      trace.finish(unavailableMessage, 'no_disponible', new Error('Respuesta vacía del modelo'));
+    }
     return createStaticAssistantResponse(answer || unavailableMessage, messages);
   } catch (error) {
     console.error('[api/chat] Error al generar la respuesta:', {
@@ -111,6 +156,7 @@ export async function POST(req: Request) {
       model: modelId,
       error,
     });
+    trace.finish(unavailableMessage, 'no_disponible', error);
     return createStaticAssistantResponse(unavailableMessage, messages);
   }
 }
@@ -134,10 +180,14 @@ async function generateSinaiResponse(
   messages: Awaited<ReturnType<typeof convertToModelMessages<ChatUIMessage>>>,
   instructions: string,
   activeRole: ActiveRole | null,
+  onGuides: (guides: { title: string; url: string }[]) => void,
+  functionId = 'asistente-sinai',
 ): Promise<string> {
   const result = await generateText({
     model: gateway(modelId),
     maxRetries: 3,
+    // Solo genera spans si Langfuse registró su integración (instrumentation.ts).
+    telemetry: { functionId },
     providerOptions: {
       gateway: {
         tags: ['sinai-docs', 'chat'],
@@ -148,7 +198,7 @@ async function generateSinaiResponse(
     stopWhen: stepCountIs(5),
     maxOutputTokens: 4500,
     tools: {
-      search: createSearchTool(activeRole),
+      search: createSearchTool(activeRole, onGuides),
     },
     messages,
     prepareStep: ({ stepNumber }) => ({
@@ -219,7 +269,10 @@ function getActiveLocation(messages: ChatUIMessage[]): string | null {
   }
 }
 
-function createSearchTool(activeRole: ActiveRole | null) {
+function createSearchTool(
+  activeRole: ActiveRole | null,
+  onGuides: (guides: { title: string; url: string }[]) => void,
+) {
   return tool({
     description: activeRole
       ? `Busca en la base de conocimiento de SINAI. Prioriza las guías generales para procesos compartidos y usa las del contexto ${activeRole} solo para detalles específicos. Devuelve el contenido completo de las guías más relevantes.`
@@ -242,12 +295,14 @@ function createSearchTool(activeRole: ActiveRole | null) {
       limit: z.number().int().min(1).max(8).default(4),
     }),
     async execute({ query, queries, role, limit }) {
-      return retrieveGuidesForChat({
+      const result = await retrieveGuidesForChat({
         query,
         queries,
         limit,
         activeRole: role ?? activeRole,
       });
+      onGuides(result.guides.map(({ title, url }) => ({ title, url })));
+      return result;
     },
   }) satisfies SearchTool;
 }
