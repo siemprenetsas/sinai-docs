@@ -71,17 +71,17 @@ type HubConfig = {
 };
 
 const images = {
-  adminAccess: '/images/section-hubs/shared/admin-access.png',
-  adminPersonnel: '/images/section-hubs/shared/admin-personnel.png',
-  adminAcademic: '/images/section-hubs/shared/admin-academic.png',
-  adminClosing: '/images/section-hubs/shared/admin-closing.png',
-  adminTools: '/images/section-hubs/shared/admin-tools.png',
-  teacherAccess: '/images/section-hubs/shared/teacher-access.png',
-  teacherPlanning: '/images/section-hubs/shared/teacher-planning.png',
-  teacherGrades: '/images/section-hubs/shared/teacher-grades.png',
-  teacherSupport: '/images/section-hubs/shared/teacher-support.png',
-  teacherDigital: '/images/section-hubs/shared/teacher-digital.png',
-  teacherClosing: '/images/section-hubs/shared/teacher-closing.png',
+  adminAccess: '/images/section-hubs/shared/admin-access.webp',
+  adminPersonnel: '/images/section-hubs/shared/admin-personnel.webp',
+  adminAcademic: '/images/section-hubs/shared/admin-academic.webp',
+  adminClosing: '/images/section-hubs/shared/admin-closing.webp',
+  adminTools: '/images/section-hubs/shared/admin-tools.webp',
+  teacherAccess: '/images/section-hubs/shared/teacher-access.webp',
+  teacherPlanning: '/images/section-hubs/shared/teacher-planning.webp',
+  teacherGrades: '/images/section-hubs/shared/teacher-grades.webp',
+  teacherSupport: '/images/section-hubs/shared/teacher-support.webp',
+  teacherDigital: '/images/section-hubs/shared/teacher-digital.webp',
+  teacherClosing: '/images/section-hubs/shared/teacher-closing.webp',
 } as const;
 
 const card = (
@@ -646,7 +646,7 @@ function transparentImageFor(publicPath: string) {
 function dedicatedImageFor(item: HubCard) {
   const relativePath = item.href.replace(/^\/docs\//, '');
   const studentIllustration = relativePath.startsWith('estudiante/')
-    ? publicImageIfExists(`/images/section-hubs/student-illustrations/${relativePath}.png`)
+    ? publicImageIfExists(`/images/section-hubs/student-illustrations/${relativePath}.webp`)
     : null;
 
   if (studentIllustration) return studentIllustration;
@@ -669,7 +669,7 @@ function dedicatedImageFor(item: HubCard) {
 
 function generatedImageFor(item: HubCard) {
   const relativePath = item.href.replace(/^\/docs\//, '');
-  return publicImageIfExists(`/images/section-hubs/generated/${relativePath}.png`);
+  return publicImageIfExists(`/images/section-hubs/generated/${relativePath}.webp`);
 }
 
 function HubIllustration({ item, index }: { item: HubCard; index: number }) {

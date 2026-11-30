@@ -1,7 +1,8 @@
 import { createInterface } from 'node:readline/promises';
-import { access, mkdir, readFile } from 'node:fs/promises';
+import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { stdin as input, stdout as output } from 'node:process';
+import sharp from 'sharp';
 
 const webRoot = process.cwd();
 
@@ -152,8 +153,8 @@ try {
     if (!shot.file || !shot.path) {
       throw new Error('Cada captura necesita file y path.');
     }
-    if (!shot.file.endsWith('.jpg')) {
-      throw new Error(`La captura ${shot.file} debe ser .jpg`);
+    if (!shot.file.endsWith('.webp')) {
+      throw new Error(`La captura ${shot.file} debe ser .webp`);
     }
 
     const page = await context.newPage();
@@ -167,9 +168,16 @@ try {
       if (Array.isArray(shot.steps)) await runSteps(page, shot.steps);
 
       const file = path.join(outDir, shot.file);
-      const options = { path: file, type: 'jpeg', quality: 90, animations: 'disabled' };
-      if (shot.selector) await page.locator(shot.selector).screenshot(options);
-      else await page.screenshot(options);
+      // Playwright no genera WebP: se toma en PNG y se guarda el WebP más liviano entre sin pérdida y calidad 80.
+      const options = { type: 'png', animations: 'disabled' };
+      const png = shot.selector
+        ? await page.locator(shot.selector).screenshot(options)
+        : await page.screenshot(options);
+      const [lossless, lossy] = await Promise.all([
+        sharp(png).webp({ lossless: true, effort: 6 }).toBuffer(),
+        sharp(png).webp({ quality: 80, effort: 6 }).toBuffer(),
+      ]);
+      await writeFile(file, lossless.length <= lossy.length ? lossless : lossy);
       console.log(`Captura lista: ${file}`);
     } catch (error) {
       console.error(`No se pudo tomar ${shot.file}: ${error.message.split('\n')[0]}`);
