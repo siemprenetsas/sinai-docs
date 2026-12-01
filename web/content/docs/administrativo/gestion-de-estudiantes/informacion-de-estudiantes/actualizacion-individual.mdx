@@ -4,8 +4,8 @@ description: "Cambie el estado de matrícula de un estudiante en el calendario a
 guide: true
 wordpressId: 29400
 legacyUrl: "https://ayudasinai.siempre.net.co/docs/ajuste-individual-de-matricula/"
-lastModified: "2026-10-30"
-lastReviewed: "2026-10-30"
+lastModified: "2026-12-01"
+lastReviewed: "2026-12-01"
 ---
 
 ## Video tutorial
@@ -75,29 +75,34 @@ Al registrar la novedad, SINAI:
 
 - Cambia el estado, la fecha y la observación de la matrícula del estudiante en el calendario actual.
 - Registra la novedad con la fecha, el estado y la observación. Si eligió un motivo, la observación de la novedad empieza por «Motivo del nuevo estado:» seguido del motivo.
-- Actualiza el estado del usuario del estudiante en la institución según el nuevo estado.
+- Actualiza el estado del usuario del estudiante en la institución según el nuevo estado, salvo con **ELIMINADO**.
 
 Si vuelve a pasar a un estudiante a **MATRICULADO**, la pantalla muestra este aviso: el estudiante queda en el mismo grupo. Para moverlo a otro grupo, use después **Cambio de Grupo**.
 
-#### 4. Eliminar la matrícula
+#### 4. Marcar la matrícula como eliminada
 
-Con **ELIMINADO** en **Nuevo Estado**, el botón cambia a **Eliminar**, en rojo.
+Con **ELIMINADO** en **Nuevo Estado**, el botón cambia a **Marcar como eliminado**, en rojo.
 
 1. Seleccione el estudiante y **ELIMINADO**.
-2. Haga clic en **Eliminar**.
-3. Confirme el mensaje *¿Cofirrma que desea eliminar esta matricula?*
+2. Revise la **Fecha** y escriba la **Observación**.
+3. Haga clic en **Marcar como eliminado**.
+4. Confirme el mensaje *¿Confirma que desea cambiar el estado de esta matrícula a ELIMINADO?*
 
-SINAI borra la matrícula del estudiante en ese grupo y calendario, y muestra «La matricula se ha eliminado correctamente».
+SINAI no borra la matrícula de inmediato: la deja en estado **ELIMINADO**, registra la novedad con la fecha y la observación, y muestra «Novedad registrada correctamente, el estado del estudiante ha sido modificado».
+
+El estudiante en estado **ELIMINADO** desaparece de todas las vistas de estudiantes matriculados. En esta pantalla sigue en la lista del grupo con «E -» delante del nombre, porque la lista muestra a los estudiantes en cualquier estado.
+
+A diferencia de los demás estados, **ELIMINADO** no cambia el estado del usuario del estudiante en la institución.
 
 <GuideCallout type="warning">
-  Eliminar no registra una novedad: quita la matrícula del calendario. El estudiante deja de aparecer en la lista del grupo. Si solo salió de la institución, use **RETIRADO**, **TRASLADADO** o **DESERTOR**.
+  La matrícula y la información del estudiante se conservan en estado **ELIMINADO** durante un máximo de 6 meses. Pasado ese plazo, SINAI las borra definitivamente y ya no se pueden recuperar. Si el estudiante solo salió de la institución, use **RETIRADO**, **TRASLADADO** o **DESERTOR**.
 </GuideCallout>
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
   <GuideFAQItem index="01" question={"¿Qué permisos necesito?"}>
-    El rector no necesita permisos adicionales. Los demás funcionarios necesitan el permiso 505 para registrar novedades y, además, el permiso 511 para eliminar matrículas. Sin ellos, SINAI muestra un mensaje como «No tiene asignado el permiso Nº505».
+    El rector no necesita permisos adicionales. Los demás funcionarios necesitan el permiso 505 para registrar novedades y, además, el permiso 511 para marcar matrículas como **ELIMINADO**. Sin ellos, SINAI muestra un mensaje como «No tiene asignado el permiso Nº505».
   </GuideFAQItem>
 
   <GuideFAQItem index="02" question={"¿Por qué no aparece el estado que necesito en Nuevo Estado?"}>
@@ -114,5 +119,9 @@ SINAI borra la matrícula del estudiante en ese grupo y calendario, y muestra «
 
   <GuideFAQItem index="05" question={"¿Puedo cambiar de grupo a un estudiante desde aquí?"}>
     No. El ajuste conserva el grupo del estudiante. Para moverlo, use **Matrícula → Cambio de Grupo**.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="06" question={"¿Qué pasa si marqué un estudiante como ELIMINADO por error?"}>
+    Mientras la matrícula siga en estado **ELIMINADO**, la información del estudiante se conserva. Selecciónelo en la lista, donde aparece con «E -», y revise en **Nuevo Estado** a qué estados puede pasar; las opciones dependen del estado actual. Corríjalo pronto: las matrículas en estado **ELIMINADO** se conservan durante un máximo de 6 meses y luego SINAI borra definitivamente su información.
   </GuideFAQItem>
 </GuideFAQ>
