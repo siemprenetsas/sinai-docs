@@ -1,11 +1,11 @@
 ---
 title: "Ajuste individual de matrícula"
-description: "Cambie el estado de matrícula de un estudiante en el calendario actual: retiro, traslado, deserción, graduación o eliminación de la matrícula."
+description: "Cambie el estado de matrícula de un estudiante en el calendario actual: retiro, traslado, deserción, graduación, eliminación o eliminación definitiva de la matrícula."
 guide: true
 wordpressId: 29400
 legacyUrl: "https://ayudasinai.siempre.net.co/docs/ajuste-individual-de-matricula/"
-lastModified: "2026-12-01"
-lastReviewed: "2026-12-01"
+lastModified: "2026-12-04"
+lastReviewed: "2026-12-04"
 ---
 
 ## Video tutorial
@@ -20,7 +20,7 @@ lastReviewed: "2026-12-01"
 
 **Ajuste individual de matrícula** abre la pantalla **Registro de Novedades en el Calendario Actual**. Allí cambia el estado de matrícula de un estudiante, por ejemplo de **MATRICULADO** a **RETIRADO**, **TRASLADADO** o **DESERTOR**, y SINAI deja registrada la novedad con la fecha y la observación.
 
-Úsela para que, al cierre del año, solo queden en estado **MATRICULADO** los estudiantes que siguen activos en la institución.
+Úsela para que, al cierre del año, solo queden en estado **MATRICULADO** los estudiantes que siguen activos en la institución. Desde aquí también se marca una matrícula como **ELIMINADO** y, después, se elimina de forma definitiva.
 
 Ingrese a **Matrícula → Ajustes de Matrícula → Ajuste Individual de Matrícula**.
 
@@ -28,7 +28,7 @@ Ingrese a **Matrícula → Ajustes de Matrícula → Ajuste Individual de Matrí
   Ver ejemplo
 </GuideImageTrigger>
 
-El botón azul de la esquina superior derecha abre esta guía.
+La pantalla tiene dos bloques: **Estudiante**, donde elige a quién se le registra la novedad, y **Destino**, donde define el nuevo estado. El botón azul de la esquina superior derecha abre esta guía.
 
 <GuideCallout>
   La pantalla trabaja sobre el calendario seleccionado en la parte superior de SINAI. Para ajustar la matrícula de otro año, cambie primero el calendario.
@@ -36,11 +36,19 @@ El botón azul de la esquina superior derecha abre esta guía.
 
 #### 2. Seleccionar el estudiante
 
+En el bloque **Estudiante**:
+
 1. En **Sede**, seleccione la sede del estudiante.
 2. En **Grupo**, seleccione su grupo.
 3. En **Estudiante**, seleccione el nombre.
 
-La lista **Estudiante** muestra todos los estudiantes del grupo, con la inicial de su estado delante del nombre, por ejemplo «M -» para MATRICULADO. **Estado Actual** muestra el estado completo y no se edita.
+Las tres listas permiten escribir para buscar. **Estudiante** muestra todos los estudiantes del grupo: primero los matriculados y después los demás estados, ordenados por apellidos. A la derecha de cada nombre aparece, en letra pequeña, el estado de su matrícula.
+
+**Estado Actual** muestra el estado de la matrícula del estudiante seleccionado y no se edita.
+
+<GuideImageTrigger src="/images/guides/ajuste-individual-matricula/lista-estudiantes.webp" alt="Lista Estudiante abierta con el estado de cada matrícula a la derecha del nombre">
+  Ver ejemplo
+</GuideImageTrigger>
 
 #### 3. Registrar la novedad
 
@@ -50,9 +58,9 @@ En el bloque **Destino**:
 
 | Campo | Qué define |
 | --- | --- |
-| **Fecha** | Fecha del nuevo estado. Trae la fecha del día y es obligatoria; si la borra, SINAI muestra «La fecha es obligatoria». |
+| **Fecha** | Fecha del nuevo estado. Trae la fecha del día y es obligatoria. No puede ser posterior a hoy: el calendario no deja elegir fechas futuras y, si escribe una, SINAI muestra «La fecha debe ser válida (dd/mm/aaaa) y no puede ser posterior a la fecha actual». |
 | **Nuevo Estado** | Estado al que pasa el estudiante. Las opciones dependen del estado actual. |
-| **Motivo** | Causa del cambio: **EXPULSIÓN**, **DESCONOCIDO** o **CAMBIO DE DOMICILIO**. Solo se habilita con **TRASLADADO**, **RETIRADO**, **DESERTOR** o **CANCELADO**. |
+| **Motivo** | Causa del cambio: **EXPULSIÓN**, **DESCONOCIDO** o **CAMBIO DE DOMICILIO**. Solo se habilita con **TRASLADADO**, **RETIRADO**, **DESERTOR** o **CANCELADO**; con los demás estados queda en **NO APLICA**. |
 | **Observación** | Texto libre sobre la novedad. |
 
 </GuideDataTable>
@@ -61,23 +69,40 @@ En el bloque **Destino**:
   Ver ejemplo
 </GuideImageTrigger>
 
-Para un estudiante en estado **MATRICULADO**, **Nuevo Estado** ofrece **INSCRITO**, **TRASLADADO**, **RETIRADO**, **DESERTOR**, **CANCELADO**, **PROM. ANTICIPADA**, **PROM. SEMESTRAL**, **GRADUADO** y **ELIMINADO**.
-
 1. Revise la **Fecha**.
 2. Seleccione el **Nuevo Estado**.
 3. Si se habilita, seleccione el **Motivo**.
 4. Escriba la **Observación**.
 5. Haga clic en **Registrar Novedad**.
 
-SINAI muestra «Novedad registrada correctamente, el estado del estudiante ha sido modificado». El estudiante sigue en la lista con la inicial del nuevo estado y la pantalla queda lista para el siguiente.
+SINAI muestra «Novedad registrada correctamente, el estado del estudiante ha sido modificado». El estudiante sigue seleccionado, con el nuevo estado en **Estado Actual** y en la lista; la **Fecha** vuelve al día actual y la **Observación** queda vacía para el siguiente.
 
 Al registrar la novedad, SINAI:
 
-- Cambia el estado, la fecha y la observación de la matrícula del estudiante en el calendario actual.
+- Cambia el estado, la fecha, el motivo y la observación de la matrícula del estudiante en el calendario actual.
 - Registra la novedad con la fecha, el estado y la observación. Si eligió un motivo, la observación de la novedad empieza por «Motivo del nuevo estado:» seguido del motivo.
-- Actualiza el estado del usuario del estudiante en la institución según el nuevo estado, salvo con **ELIMINADO**.
+- Activa el usuario del estudiante en la institución si el nuevo estado es **MATRICULADO** y lo inactiva con los demás estados, salvo con **ELIMINADO**, que no lo cambia.
 
 Si vuelve a pasar a un estudiante a **MATRICULADO**, la pantalla muestra este aviso: el estudiante queda en el mismo grupo. Para moverlo a otro grupo, use después **Cambio de Grupo**.
+
+Estos son los cambios de estado que permite la pantalla:
+
+<GuideDataTable>
+
+| Estado actual | Puede pasar a |
+| --- | --- |
+| **INSCRITO** | MATRICULADO, ELIMINADO |
+| **MATRICULADO** | INSCRITO, TRASLADADO, RETIRADO, DESERTOR, CANCELADO, PROM. ANTICIPADA, PROM. SEMESTRAL, GRADUADO, ELIMINADO |
+| **TRASLADADO** | MATRICULADO, ELIMINADO |
+| **RETIRADO** | MATRICULADO, CANCELADO, ELIMINADO |
+| **DESERTOR** | MATRICULADO, TRASLADADO, RETIRADO, CANCELADO, ELIMINADO |
+| **CANCELADO** | MATRICULADO, TRASLADADO, RETIRADO, ELIMINADO |
+| **PROM. ANTICIPADA** | MATRICULADO, GRADUADO |
+| **PROM. SEMESTRAL** | MATRICULADO, GRADUADO |
+| **GRADUADO** | INSCRITO, MATRICULADO, TRASLADADO, RETIRADO, DESERTOR, CANCELADO, PROM. ANTICIPADA, PROM. SEMESTRAL |
+| **ELIMINADO** | MATRICULADO, ELIMINADO (eliminación definitiva) |
+
+</GuideDataTable>
 
 #### 4. Marcar la matrícula como eliminada
 
@@ -86,42 +111,108 @@ Con **ELIMINADO** en **Nuevo Estado**, el botón cambia a **Marcar como eliminad
 1. Seleccione el estudiante y **ELIMINADO**.
 2. Revise la **Fecha** y escriba la **Observación**.
 3. Haga clic en **Marcar como eliminado**.
-4. Confirme el mensaje *¿Confirma que desea cambiar el estado de esta matrícula a ELIMINADO?*
+4. En la ventana **Confirmar**, lea el aviso y haga clic en **Aceptar**. Con **Cancelar** no se registra nada.
 
-SINAI no borra la matrícula de inmediato: la deja en estado **ELIMINADO**, registra la novedad con la fecha y la observación, y muestra «Novedad registrada correctamente, el estado del estudiante ha sido modificado».
+<GuideImageTrigger src="/images/guides/ajuste-individual-matricula/confirmar-eliminado.webp" alt="Ventana Confirmar al marcar una matrícula como ELIMINADO, con el aviso de eliminación definitiva en 90 días">
+  Ver ejemplo
+</GuideImageTrigger>
 
-El estudiante en estado **ELIMINADO** desaparece de todas las vistas de estudiantes matriculados. En esta pantalla sigue en la lista del grupo con «E -» delante del nombre, porque la lista muestra a los estudiantes en cualquier estado.
+La ventana indica que la matrícula del estudiante se cambiará al estado **ELIMINADO** y que «La matrícula será eliminada de forma definitiva en 90 días».
+
+Al aceptar, SINAI deja la matrícula en estado **ELIMINADO**, registra la novedad con la fecha y la observación, y muestra «Novedad registrada correctamente, el estado del estudiante ha sido modificado». La matrícula aún no se borra.
+
+El estudiante en estado **ELIMINADO** desaparece de todas las vistas de estudiantes matriculados. En esta pantalla sigue en la lista del grupo, con **ELIMINADO** a la derecha del nombre, porque la lista muestra a los estudiantes en cualquier estado.
 
 A diferencia de los demás estados, **ELIMINADO** no cambia el estado del usuario del estudiante en la institución.
 
 <GuideCallout type="warning">
-  La matrícula y la información del estudiante se conservan en estado **ELIMINADO** durante un máximo de 6 meses. Pasado ese plazo, SINAI las borra definitivamente y ya no se pueden recuperar. Si el estudiante solo salió de la institución, use **RETIRADO**, **TRASLADADO** o **DESERTOR**.
+  Una matrícula en estado **ELIMINADO** se elimina de forma definitiva en 90 días, y su información ya no se puede recuperar. Si el estudiante solo salió de la institución, use **RETIRADO**, **TRASLADADO** o **DESERTOR**. Si la marcó por error, devuélvala a **MATRICULADO** antes de ese plazo.
+</GuideCallout>
+
+#### 5. Eliminar la matrícula definitivamente
+
+Si no quiere esperar el plazo, elimine la matrícula ahora. Solo se puede hacer con matrículas que ya están en estado **ELIMINADO**.
+
+1. Seleccione el estudiante. En **Estado Actual** debe aparecer **ELIMINADO**.
+2. En **Nuevo Estado**, seleccione **ELIMINADO**. El botón cambia a **Eliminar Definitivamente**, en rojo.
+3. Haga clic en **Eliminar Definitivamente**.
+
+SINAI abre la pantalla **Eliminación definitiva de matrícula**, con estos bloques:
+
+- **Estudiante**: apellidos, nombres, identificación y fecha de nacimiento.
+- **Historial de matrículas**: calendario, sede, grado, grupo y estado de cada matrícula del estudiante en la institución. La que se eliminará lleva un icono de papelera junto al estado. Si el estudiante tiene matrículas en otras instituciones, un aviso indica que se conservan, igual que sus datos personales.
+- **Datos que se eliminarán**: qué alcance tiene la eliminación y una tabla con cada tabla, su descripción y la cantidad de registros, con el total.
+
+<GuideImagePending>
+  Admin/Matricula/Ajustes/EliminarMatricula.aspx, pantalla Eliminación definitiva de matrícula con los bloques Estudiante, Historial de matrículas y Datos que se eliminarán. Archivo: eliminacion-definitiva.webp
+</GuideImagePending>
+
+Lo que se elimina depende de las demás matrículas del estudiante:
+
+<GuideDataTable>
+
+| Si el estudiante… | SINAI elimina |
+| --- | --- |
+| No tiene otras matrículas en ninguna institución | La matrícula, los datos personales del estudiante, todos sus registros y su usuario. El usuario se conserva si pertenece a otro estudiante, si tiene otros roles además de estudiante o si tiene registros en otras tablas; la pantalla indica el motivo. |
+| Solo tiene matrículas en otras instituciones | La matrícula y los datos del estudiante en esta institución. Sus datos personales se conservan. |
+| Tiene otras matrículas en esta institución, en otros calendarios | La matrícula y los datos del estudiante en ese calendario. Sus otras matrículas y sus datos personales se conservan. |
+| Tiene otra matrícula en el mismo calendario | La matrícula con todos sus datos. Sus otras matrículas y sus datos personales se conservan. |
+
+</GuideDataTable>
+
+Para eliminar:
+
+1. Haga clic en **Descargar copia de respaldo (Excel)**. Generarla puede tardar unos segundos. Guarde el archivo.
+2. Cuando aparezca «Copia de respaldo generada. Guárdela antes de eliminar.», haga clic en **Eliminar definitivamente**. El botón solo se habilita después de descargar la copia.
+3. En la ventana **Confirmar eliminación definitiva**, escriba exactamente el texto que se muestra: *Confirmar eliminación de estudiante*. Debe coincidir con mayúsculas, tildes y espacios.
+4. Haga clic en **Eliminar definitivamente**.
+
+SINAI muestra cuántos registros eliminó y de cuántas tablas, por ejemplo «Se eliminaron 120 registros de 15 tablas.», y si también eliminó los datos personales del estudiante y su usuario. Con **Volver al registro de novedades** regresa a la pantalla anterior.
+
+<GuideCallout type="warning">
+  La eliminación definitiva no se puede deshacer: los datos se borran y no se pueden recuperar desde SINAI. Conserve la copia de respaldo. Trae una hoja **Resumen** con lo que se eliminó, una hoja por cada tabla con todos sus registros y una hoja **Restauración** con el orden en que se deben volver a cargar las tablas.
 </GuideCallout>
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
   <GuideFAQItem index="01" question={"¿Qué permisos necesito?"}>
-    El rector no necesita permisos adicionales. Los demás funcionarios necesitan el permiso 505 para registrar novedades y, además, el permiso 511 para marcar matrículas como **ELIMINADO**. Sin ellos, SINAI muestra un mensaje como «No tiene asignado el permiso Nº505».
+    El rector no necesita permisos adicionales. Los demás funcionarios necesitan el permiso 505 para registrar novedades y, además, el permiso 511 para marcar matrículas como **ELIMINADO** y para eliminarlas definitivamente. Sin ellos, SINAI muestra un mensaje como «No tiene asignado el permiso Nº505».
   </GuideFAQItem>
 
   <GuideFAQItem index="02" question={"¿Por qué no aparece el estado que necesito en Nuevo Estado?"}>
-    La lista depende del estado actual del estudiante: SINAI solo ofrece los cambios permitidos desde ese estado. Revise **Estado Actual** antes de elegir.
+    La lista depende del estado actual del estudiante: SINAI solo ofrece los cambios permitidos desde ese estado. Revise **Estado Actual** y la tabla de cambios permitidos del paso 3.
   </GuideFAQItem>
 
   <GuideFAQItem index="03" question={"¿Por qué no puedo elegir un motivo?"}>
     **Motivo** solo se habilita con los estados **TRASLADADO**, **RETIRADO**, **DESERTOR** y **CANCELADO**. Con los demás queda en **NO APLICA**.
   </GuideFAQItem>
 
-  <GuideFAQItem index="04" question={"¿Cómo verifico que el cambio quedó registrado?"}>
-    En **Estudiante**, la inicial delante del nombre cambia al nuevo estado y **Estado Actual** lo muestra al seleccionarlo. El nuevo estado también se ve en **Matrícula → Ajustes de Matrícula → Historial de Matrícula**.
+  <GuideFAQItem index="04" question={"¿Por qué SINAI no acepta la fecha?"}>
+    La fecha debe tener el formato dd/mm/aaaa y no puede ser posterior a hoy. Si la deja vacía, SINAI muestra «La fecha es obligatoria».
   </GuideFAQItem>
 
-  <GuideFAQItem index="05" question={"¿Puedo cambiar de grupo a un estudiante desde aquí?"}>
+  <GuideFAQItem index="05" question={"¿Cómo verifico que el cambio quedó registrado?"}>
+    Al seleccionar el estudiante, **Estado Actual** muestra el nuevo estado, y en la lista **Estudiante** aparece a la derecha de su nombre. El nuevo estado también se ve en **Matrícula → Ajustes de Matrícula → Historial de Matrícula**.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="06" question={"¿Puedo cambiar de grupo a un estudiante desde aquí?"}>
     No. El ajuste conserva el grupo del estudiante. Para moverlo, use **Matrícula → Cambio de Grupo**.
   </GuideFAQItem>
 
-  <GuideFAQItem index="06" question={"¿Qué pasa si marqué un estudiante como ELIMINADO por error?"}>
-    Mientras la matrícula siga en estado **ELIMINADO**, la información del estudiante se conserva. Selecciónelo en la lista, donde aparece con «E -», y revise en **Nuevo Estado** a qué estados puede pasar; las opciones dependen del estado actual. Corríjalo pronto: las matrículas en estado **ELIMINADO** se conservan durante un máximo de 6 meses y luego SINAI borra definitivamente su información.
+  <GuideFAQItem index="07" question={"¿Qué pasa si marqué un estudiante como ELIMINADO por error?"}>
+    Mientras la matrícula siga en estado **ELIMINADO**, la información del estudiante se conserva. Selecciónelo en la lista, elija **MATRICULADO** en **Nuevo Estado** y haga clic en **Registrar Novedad**. Hágalo pronto: la matrícula se elimina de forma definitiva en 90 días.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="08" question={"¿Por qué no se habilita el botón Eliminar definitivamente?"}>
+    El botón se habilita solo después de descargar la copia de respaldo de esa matrícula. Si hace clic sin haberla descargado, SINAI muestra «Descargue primero la copia de respaldo.». En la ventana de confirmación, el botón se habilita cuando el texto escrito coincide exactamente con *Confirmar eliminación de estudiante*.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="09" question={"¿Por qué no aparecen los botones de respaldo y eliminación?"}>
+    Hay dos casos. Si la matrícula no está en estado **ELIMINADO**, SINAI muestra «Solo se puede eliminar definitivamente una matrícula en estado ELIMINADO.». Si el estudiante tiene datos en tablas que SINAI no sabe eliminar, la pantalla muestra «No se puede eliminar: hay datos del estudiante en tablas que no están en el registro de eliminación», con la lista de tablas; en ese caso, comuníquese con soporte.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="10" question={"¿Se pueden recuperar los datos después de la eliminación definitiva?"}>
+    No desde SINAI. Por eso la pantalla exige descargar la copia de respaldo en Excel antes de eliminar. Guárdela: tiene todos los registros que se eliminaron y, en la hoja **Restauración**, el orden para volver a cargarlos.
   </GuideFAQItem>
 </GuideFAQ>
