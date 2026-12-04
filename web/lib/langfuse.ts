@@ -27,22 +27,43 @@ export function isLangfuseEnabled(): boolean {
  * Se llama una vez desde instrumentation.ts al arrancar el servidor.
  */
 export async function registerLangfuse(): Promise<void> {
-  if (!isLangfuseEnabled() || state.__sinaiLangfuse) return;
+  if (state.__sinaiLangfuse) return;
+  if (!isLangfuseEnabled()) {
+    console.warn('[langfuse] Desactivado: faltan LANGFUSE_PUBLIC_KEY o LANGFUSE_SECRET_KEY en este entorno.');
+    return;
+  }
 
-  const [{ LangfuseSpanProcessor }, { NodeTracerProvider }, { registerTelemetry }, { LangfuseVercelAiSdkIntegration }] =
-    await Promise.all([
-      import('@langfuse/otel'),
-      import('@opentelemetry/sdk-trace-node'),
-      import('ai'),
-      import('@langfuse/vercel-ai-sdk'),
-    ]);
+  const [
+    { diag, DiagConsoleLogger, DiagLogLevel },
+    { LangfuseSpanProcessor },
+    { NodeTracerProvider },
+    { registerTelemetry },
+    { LangfuseVercelAiSdkIntegration },
+  ] = await Promise.all([
+    import('@opentelemetry/api'),
+    import('@langfuse/otel'),
+    import('@opentelemetry/sdk-trace-node'),
+    import('ai'),
+    import('@langfuse/vercel-ai-sdk'),
+  ]);
+
+  // Sin este logger OpenTelemetry descarta en silencio los fallos de
+  // exportación (401 por llaves o región equivocadas, red, timeouts).
+  diag.setLogger(new DiagConsoleLogger(), DiagLogLevel.ERROR);
+
+  // Mismo valor por defecto que LangfuseSpanProcessor (región UE).
+  const baseUrl = process.env.LANGFUSE_BASE_URL ?? process.env.LANGFUSE_BASEURL ?? 'https://cloud.langfuse.com';
+  const environment = process.env.LANGFUSE_TRACING_ENVIRONMENT ?? process.env.VERCEL_ENV ?? 'development';
+  console.info(
+    `[langfuse] Activo: ${baseUrl} · entorno "${environment}" · llave ${process.env.LANGFUSE_PUBLIC_KEY?.slice(0, 12)}…`,
+  );
 
   const processor = new MaskingSpanProcessor(
     new LangfuseSpanProcessor({
       // En Vercel la función se congela al terminar: se exporta cada span sin
       // esperar un lote y se fuerza el envío con flushLangfuse().
       exportMode: 'immediate',
-      environment: process.env.LANGFUSE_TRACING_ENVIRONMENT ?? process.env.VERCEL_ENV ?? 'development',
+      environment,
       release: process.env.VERCEL_GIT_COMMIT_SHA?.slice(0, 7),
     }),
   );
