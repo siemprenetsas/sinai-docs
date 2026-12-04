@@ -2,7 +2,7 @@
 title: "Planilla Componentes y Actividades"
 description: "Nueva generación de planillas 2027: registre las notas de sus estudiantes por componentes e instrumentos de evaluación, organice la planeación del periodo y copie instrumentos y notas entre sus planillas."
 guide: true
-lastModified: "2026-11-11"
+lastModified: "2026-11-30"
 lastReviewed: "2026-11-11"
 ---
 
@@ -183,6 +183,8 @@ Si la planeación del periodo ya cerró, verá el aviso **Planeación cerrada** 
 
 Si dicta la misma asignatura en varios grupos, o quiere reutilizar instrumentos, puede copiarlos. Abra el menú de tres puntos y haga clic en **Copiar instrumentos y notas…**.
 
+La opción aparece cuando ya eligió el **Grupo**, el **Período** y la **Asignatura** de la planilla. Si la planilla ya tiene instrumentos, la ventana se abre para **enviarlos** a otra planilla; si todavía no tiene, se abre para **traerlos** desde otra.
+
 La ventana muestra **Origen** (de dónde copia) y **Destino** (hacia dónde copia). Una de las dos es la planilla que tiene abierta. Use **Intercambiar** para cambiar el sentido.
 
 <GuideImageTrigger src="/images/guides/componentes-y-actividades/copiar-instrumentos.webp" alt="Ventana Copiar instrumentos y notas con el origen, el destino, el botón Relacionar y los instrumentos del origen y del destino">
@@ -194,10 +196,39 @@ La ventana muestra **Origen** (de dónde copia) y **Destino** (hacia dónde copi
 3. Si las dos planillas son del mismo grupo, marque los instrumentos de los que quiere traer las notas.
 4. Haga clic en **Copiar instrumentos** o **Copiar instrumentos y notas**, y confirme con **Copiar**.
 
+Al relacionar, SINAI marca cada instrumento con un estado:
+
+<GuideDataTable>
+
+| Estado | Qué significa |
+| --- | --- |
+| **Nuevo** | Se creará en el destino. |
+| **Existente** | Ya existe en el destino y se actualizará con los datos del origen. |
+| **Incompatible** | El destino no tiene un instrumento compatible; no se copia. |
+| **No copiar** | No se incluirá en la copia. |
+
+</GuideDataTable>
+
+Tenga en cuenta estas reglas:
+
+- Para traer notas, marque **Notas** en cada instrumento. Con **Todas** marca todos los instrumentos relacionados y con **Ninguna** quita todas las marcas.
+- Si va a enviar, SINAI ofrece **Al copiar, abrir la planilla del destino**; es obligatorio cuando trae notas, para que pueda revisarlas.
+- Los instrumentos nuevos solo se crean en los espacios que la rúbrica del destino tiene disponibles. SINAI no crea componentes nuevos.
+- El escudo marca los instrumentos obligatorios y el lápiz tachado los que tienen el nombre y el peso bloqueados: en esos casos el destino conserva su propio nombre y peso.
+- Si los pesos del destino no cierran con la rúbrica, aparece un aviso con las opciones **Usar pesos de la rúbrica** o **Autoajustar**, según corresponda.
+- Si el destino ya tenía notas y la copia cambia los pesos, SINAI recalcula las calificaciones del destino. Si no puede, avisa *Instrumentos copiados, pero no se recalcularon las calificaciones del destino*, seguido del motivo.
+- Si algún instrumento falla, SINAI copia los demás y muestra *Sincronización parcial en el destino*.
+
 Las notas copiadas llegan como **borrador**: se ven en amarillo y no se guardan solas. Revíselas y haga clic en **Guardar**, o use **Deshacer** para quitarlas.
+
+En la vista grupal, un aviso indica cuántas notas traídas quedan *por revisar*. Al usar **Deshacer**, SINAI muestra *Se deshicieron las notas traídas: la planilla quedó como estaba.* Solo se traen las calificaciones de los instrumentos; no se copian el ajuste, la recuperación ni las inasistencias.
 
 <GuideCallout>
   Solo puede copiar si la **Planeación** está abierta en la planilla de destino.
+</GuideCallout>
+
+<GuideCallout type="warning">
+  Las notas traídas solo existen como borrador en el navegador. Si recarga o cierra la página antes de hacer clic en **Guardar**, se pierden y debe traerlas de nuevo.
 </GuideCallout>
 
 #### 8. Ver el detalle de un estudiante
@@ -270,5 +301,17 @@ Para borrar las notas de uno o varios estudiantes, selecciónelos, haga clic en 
 
   <GuideFAQItem index="08" question="¿Cómo reporto un problema con la planilla?">
     Haga clic en la etiqueta **Componentes y Actividades** de la parte superior. SINAI copia los datos de la planilla (institución, periodo, grupo, asignatura y enlace). Péguelos en su mensaje a soporte y describa lo que pasó.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="09" question="¿Por qué no puedo traer las notas de otra planilla?">
+    Las notas solo se pueden traer cuando el origen y el destino son del mismo grupo; el período y la asignatura sí pueden ser distintos. Si son de grupos diferentes, solo se copian los instrumentos.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="10" question="¿Qué pasa con los instrumentos que ya existen en la planilla de destino?">
+    Aparecen como **Existente** y, al copiar, se actualizan con los datos del origen. Si el instrumento es obligatorio o tiene el nombre y el peso bloqueados, el destino conserva su propio nombre y peso.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="11" question="Traje notas y recargué la página antes de guardar. ¿Qué pasó con ellas?">
+    Se perdieron. Las notas traídas son un borrador que solo vive mientras la página sigue abierta. Vuelva a abrir **Copiar instrumentos y notas…**, marque las notas y copie de nuevo; luego revíselas y haga clic en **Guardar**.
   </GuideFAQItem>
 </GuideFAQ>
