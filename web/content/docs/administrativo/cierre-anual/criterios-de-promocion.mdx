@@ -1,94 +1,251 @@
 ---
 title: "Criterios de promoción"
-description: "Revise los criterios de promoción de la institución, ajuste sus parámetros y asígnelos a cada grupo."
+description: "Entienda cómo aplica SINAI los criterios de promoción, ajuste los valores de la institución y asigne o quite criterios a uno o varios grupos."
 guide: true
 wordpressId: 29761
 legacyUrl: "https://ayudasinai.siempre.net.co/docs/criterios-de-promocion/"
-lastModified: "2026-11-05"
-lastReviewed: "2026-11-05"
+lastModified: "2026-12-03"
+lastReviewed: "2026-12-03"
 ---
 
 ## Video tutorial
 
-<GuideVideos compact>
-<YouTube id="aaj9ZsD1Lfc" title="Criterios de promoción" />
-</GuideVideos>
+<GuideVideoPending>
+  - Recorrido por la pantalla de criterios de promoción: cómo funciona, catálogo y valores de la institución. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Asignar y quitar criterios en la matriz de grupos, uno por uno y en lote. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Copiar criterios entre grupos y traerlos de otro año. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
 
 ## Guía paso a paso
 
 ### 1. ¿Qué son los criterios de promoción?
 
-Los **criterios de promoción** son las reglas con las que SINAI decide si un estudiante aprueba o reprueba una asignatura o el grado. Se manejan en dos pantallas:
+Los **criterios de promoción** son las reglas con las que SINAI decide, al procesar la promoción, si cada asignatura se aprueba y cuál es la situación final de cada estudiante: promovido, no promovido o pendiente. Hay dos tipos:
 
-- **Criterios de la institución:** lista de criterios que la institución tiene disponibles, con los valores de sus parámetros.
-- **Criterios por Grupo:** criterios que se aplican a cada grupo en el calendario seleccionado en la parte superior de SINAI.
+- **De asignatura:** deciden si cada asignatura del estudiante queda aprobada o reprobada.
+- **De estudiante:** deciden la situación final del estudiante en el grado.
 
-Hay cuatro criterios predeterminados: **Desempeño Final Bajo**, **Porcentaje de Inasistencias**, **Número Máximo de Áreas o Asignaturas Pendientes** y **Porcentaje total de Inasistencias del Estudiante**. Si un grupo no tiene reglas específicas, SINAI lo promociona con esos criterios.
+Cada criterio **promueve** o **reprueba**. Algunos son **predeterminados**: se aplican a los grupos que no tienen criterios propios. Muchos criterios tienen **parámetros**, que son los valores con los que trabajan, por ejemplo el número máximo de asignaturas reprobadas o el promedio mínimo.
+
+La pantalla está organizada en un menú lateral con estas secciones:
+
+- **Cómo funciona:** explica en qué orden se aplican los criterios y muestra la configuración actual de la institución.
+- **Catálogo:** todos los criterios que ofrece SINAI, con su definición completa. Aquí se activan o desactivan para la institución.
+- **Valores de la institución:** valores de los parámetros de los criterios activos.
+- **Asignación por grupo:** matriz con los grupos del año y los criterios que tiene cada uno.
+- **Historial:** cambios hechos en esta pantalla.
+- **Administrar catálogo:** solo para el rol Super.
+
+Los cambios en los grupos se hacen sobre el año que está seleccionado en SINAI.
 
 Ingrese a **Promoción → Promoción → Criterios de Promoción**.
 
-<GuideImageTrigger src="/images/guides/antes-de-procesar-promocion/criterios-promocion.jpg" alt="Pantalla Criterios de promoción con la información importante y la lista de criterios de la institución">
-  Ver ejemplo
-</GuideImageTrigger>
+<GuideImagePending>
+  **Vista requerida:** pantalla de criterios de promoción en la sección **Cómo funciona**, con el menú lateral completo a la izquierda (Cómo funciona, Catálogo, Valores de la institución, Asignación por grupo, Historial) y los cuatro pasos de la promoción a la derecha. La captura ayudará a reconocer la organización de la pantalla. Archivo sugerido: `criterios-promocion-menu.jpg`. Use un usuario sin rol Super para que no aparezca **Administrar catálogo**.
+</GuideImagePending>
 
-La izquierda muestra la **Información Importante** y la derecha tiene las pestañas **Criterios Institución** y **Criterios Generales**.
+<GuideCallout>
+  Para cambiar criterios necesita el permiso Nº800 (modificar los parámetros de los criterios de promoción). Sin él puede consultar la pantalla, pero SINAI rechaza los cambios y muestra un aviso. Los roles Super y Rector no lo necesitan.
+</GuideCallout>
 
-#### 2. Revisar los criterios de la institución
+#### 2. Entender qué criterios se le aplican a cada grupo
 
-1. En la pestaña **Criterios Institución**, haga clic en **Detalles** en el criterio que desea revisar.
-2. Revise la información del criterio:
+SINAI decide por separado los criterios de asignatura y los de estudiante de cada grupo:
+
+1. Si el grupo tiene criterios propios de ese tipo, se aplican **solo** los del grupo. Los predeterminados de la institución ya no cuentan para ese tipo.
+2. Si no tiene propios y está activa la opción de aplicar los criterios predeterminados, se aplican los criterios **predeterminados de la institución**.
+3. Si la institución no tiene predeterminados de ese tipo, se usan los predeterminados de SINAI con sus valores originales.
+4. Si la opción de aplicar predeterminados está inactiva, el grupo sin criterios propios no tiene ningún criterio y el estudiante queda con la situación predeterminada de la institución.
+
+Entre los criterios de estudiante, primero se evalúan los que reprueban y después los que promueven. Cada criterio que se cumple reemplaza la situación anterior, así que **el último criterio que aplica es el que decide**. Por ejemplo, un criterio que promueve por promedio puede promover a un estudiante que el criterio 4 había dejado pendiente.
+
+La sección **Cómo funciona** muestra estas reglas y la configuración actual: si se aplican los predeterminados, si la institución maneja áreas o asignaturas pendientes, el tipo de promoción (por áreas o por asignaturas), la situación que queda si ningún criterio aplica y los criterios predeterminados de la institución.
+
+<GuideCallout type="warning">
+  Al asignarle a un grupo su **primer** criterio de un tipo, el grupo deja de heredar los predeterminados de ese tipo. Si solo quiere agregar una regla, incluya también los predeterminados; SINAI se lo ofrece al asignar (paso 5).
+</GuideCallout>
+
+#### 3. Consultar el catálogo y activar criterios
+
+La sección **Catálogo** muestra cada criterio con su número, nombre, un resumen corto y estas marcas:
 
 <GuideDataTable>
 
-| Dato | Qué muestra |
+| Marca | Qué indica |
 | --- | --- |
-| **Este es un criterio predeterminado** | Casilla marcada si el criterio es uno de los predeterminados. No se puede cambiar. |
-| Tipo de criterio | Si aprueba o reprueba y a quién afecta, por ejemplo **Este criterio Reprueba Asignatura**. |
-| **Parámetros** | **Código**, **Nombre del Parámetro** y **Valor**. Algunos criterios no tienen parámetros. |
-| **Descripción** | Explicación de cómo funciona el criterio. |
+| **De asignatura** o **De estudiante** | Tipo de criterio. |
+| **Promueve** o **Reprueba** | Efecto del criterio cuando se cumple. |
+| **Predeterminado** | Se aplica a los grupos sin criterios propios. |
+| **Varias por grupo** | Se puede asignar varias veces al mismo grupo, por ejemplo una vez por asignatura. |
+| **Exclusivo de la institución** | Criterio hecho solo para su institución. |
 
 </GuideDataTable>
 
-3. Si necesita otro valor, escríbalo en **Valor**. Use coma para los decimales, por ejemplo 3,5.
-4. Haga clic en **Guardar**. SINAI muestra «Cambios guardados correctamente».
+Puede filtrar por texto, **Tipo**, **Efecto** y **Estado**. Debajo de cada criterio aparece cuántos grupos del año lo tienen asignado.
 
-<GuideCallout>
-  Estos valores se proponen al asignar el criterio a un grupo. Cambiarlos aquí no modifica los grupos que ya tienen el criterio asignado. Para ajustar esos grupos, siga el paso 5.
+Para leer la explicación completa, haga clic en **Ver definición**. Se abre un panel con el resumen en **En pocas palabras** y la definición con sus ejemplos. Haga clic en una imagen para verla ampliada.
+
+<GuideImagePending>
+  **Vista requerida:** sección **Catálogo** con el panel de definición abierto de un criterio que tenga imagen de ejemplo (por ejemplo, el 2, Porcentaje de Inasistencias). Deben verse el recuadro **En pocas palabras**, el texto de la definición y la tabla de ejemplo. La captura mostrará dónde se lee la explicación de cada criterio. Archivo sugerido: `criterios-promocion-definicion.jpg`.
+</GuideImagePending>
+
+Para que un criterio pueda asignarse a los grupos, debe estar activo en la institución:
+
+1. Ubique el criterio en **Catálogo**.
+2. Active el interruptor **Activo**.
+3. Confirme con **Activar**.
+
+SINAI muestra *Criterio N activado.* El criterio queda con los valores predeterminados de SINAI, que puede cambiar en **Valores de la institución**.
+
+Para desactivarlo, apague el interruptor y confirme con **Desactivar**. SINAI muestra *Criterio N desactivado.*
+
+<GuideCallout type="warning">
+  Si el criterio está asignado a grupos del año, al desactivarlo también se quita de esos grupos. Si es predeterminado, los grupos sin criterios propios dejarán de aplicarlo. La confirmación le indica cuál de estas consecuencias aplica.
 </GuideCallout>
 
-#### 3. Consultar los criterios generales
+#### 4. Ajustar los valores de la institución
 
-La pestaña **Criterios Generales** muestra todos los criterios disponibles en SINAI, con sus parámetros y su descripción. Es solo de consulta: los valores no se pueden editar.
+Los valores de la institución se usan de dos formas:
 
-Si la institución necesita un criterio que no aparece en **Criterios Institución**, comuníquese con servicio al cliente.
+- Son los valores iniciales cuando asigna el criterio a un grupo.
+- Son los valores de los criterios predeterminados en los grupos que no tienen criterios propios.
 
-#### 4. Asignar criterios a los grupos
+La sección **Valores de la institución** muestra los criterios activos agrupados en **Criterios de asignatura** y **Criterios de estudiante**. Cada parámetro tiene el control que corresponde a su tipo:
 
-1. Haga clic en **Criterios por Grupo**.
-2. En **Asignación de Criterios**, elija **Asignatura** o **Estudiante** y luego el criterio. La lista muestra los criterios de la institución. El botón del ojo muestra la descripción del criterio.
-3. Si el criterio tiene parámetros, revise su **Valor** en la tabla.
-4. En **Sede**, seleccione la sede y marque los grupos. **Todos** y **Ninguno** marcan o desmarcan todos los grupos.
-5. Haga clic en **Asignar criterio**. SINAI muestra «Criterios asignados correctamente».
+<GuideDataTable>
 
-<GuideImageTrigger src="/images/guides/antes-de-procesar-promocion/criterios-por-grupo.jpg" alt="Pantalla Asignación de Criterios con los grupos de una sede y los criterios asignados a cada grupo">
-  Ver ejemplo
-</GuideImageTrigger>
+| Tipo de parámetro | Cómo se escribe |
+| --- | --- |
+| Número entero | Solo dígitos, sin decimales. |
+| Porcentaje | Número entre los límites indicados debajo del campo. |
+| Calificación | Número con coma o punto decimal, dentro del rango de la escala de la institución. |
+| Sí / No | Interruptor. |
+| Asignatura o área | Lista del plan de estudios del año. Puede buscar por código o nombre. |
 
-En la tabla de parámetros, SINAI quita caracteres como puntos y guiones, y convierte las letras a mayúsculas. Use coma para los decimales.
+</GuideDataTable>
 
-Si un grupo ya tiene el criterio, **Asignar criterio** conserva el valor que tenía. Para cambiarlo, siga el paso 5.
+Debajo de cada campo aparece una ayuda y el rango permitido. Si el valor no es válido, el campo se marca en rojo con el motivo, por ejemplo *Debe ser un número entero sin decimales* u *Obligatorio*.
 
-Para retirar un criterio de varios grupos, selecciónelo a la izquierda, marque los grupos y haga clic en **Quitar criterio**. SINAI pide confirmar y muestra «El criterio ha sido desasignado correctamente de los grupos seleccionados.».
+1. Cambie los valores del criterio.
+2. Haga clic en **Guardar**. Use **Deshacer** si quiere volver a los valores guardados.
 
-#### 5. Revisar los criterios asignados
+SINAI muestra *Valores guardados.*
 
-A la derecha, **Criterios de Promoción Asignados** muestra los grupos de la sede elegida que tienen criterios. Cada criterio indica si es **DESAPRUEBA ASIGNATURA** o **DESAPRUEBA ESTUDIANTE**, junto con el valor de sus parámetros. Use **Buscar grupo** para ubicar un grupo.
+Si hay grupos que tienen el criterio con otros valores, SINAI pregunta *¿Aplicar los nuevos valores a los grupos?* y muestra cada grupo con el valor que tiene y el nuevo:
 
-- **Cambiar un valor:** escríbalo en el grupo y haga clic en **Guardar cambios**. SINAI muestra «Cambios guardados correctamente».
-- **Eliminar un criterio de un grupo:** haga clic en la **X** roja del criterio y confirme.
-- **Eliminar varios criterios:** marque sus casillas, haga clic en **Eliminar** y confirme.
+1. Marque los grupos a los que quiere aplicar los nuevos valores, o **Todos los grupos**.
+2. Haga clic en **Aplicar a N grupos**, o en **No, conservar** para dejar los grupos como están.
 
-Al eliminar, SINAI muestra «Criterio eliminado correctamente». **Volver** regresa a los criterios de la institución.
+<GuideCallout>
+  Cambiar un valor de la institución no cambia los grupos que ya tienen el criterio, salvo que lo aplique en esa pregunta.
+</GuideCallout>
+
+#### 5. Asignar criterios a los grupos
+
+La sección **Asignación por grupo** muestra una matriz: cada fila es un grupo y cada columna un criterio activo, separados en **De asignatura** y **De estudiante**. El número del criterio se ve en rojo si reprueba y en verde si promueve.
+
+<GuideDataTable>
+
+| En la celda | Qué significa |
+| --- | --- |
+| ✓ verde | El grupo tiene el criterio asignado. |
+| ✓ con punto naranja | El grupo lo tiene con valores distintos a los de la institución. |
+| ◦ | El grupo hereda el criterio de los predeterminados. |
+| Vacía | El grupo no tiene el criterio. |
+
+</GuideDataTable>
+
+La columna **Criterios** indica si el grupo tiene criterios **Propios**, **Heredados** o **Mixto** (propios en un tipo y heredados en el otro). Pase el cursor sobre una celda o un número de criterio para ver su resumen y sus valores.
+
+Use los filtros **Sede**, **Nivel** y **Grado**, todos opcionales, o escriba el código en **Grupo**. La matriz se muestra por páginas; puede cambiar cuántos grupos ver por página. **Limpiar filtros** quita los filtros.
+
+<GuideImagePending>
+  **Vista requerida:** sección **Asignación por grupo** con los filtros arriba y la matriz, donde se vean celdas con ✓, ✓ con punto naranja y ◦, la columna **Criterios** con las marcas Propios y Heredados, y la leyenda de símbolos. La captura ayudará a leer la matriz. Archivo sugerido: `criterios-promocion-matriz.jpg`.
+</GuideImagePending>
+
+**Asignar un criterio a un grupo:**
+
+1. Haga clic en la celda vacía o con ◦ del grupo y el criterio.
+2. En **Asignar criterio**, revise los valores. Los valores iniciales son los de la institución.
+3. Lea el resumen que aparece debajo y haga clic en **Asignar**.
+
+**Asignar un criterio a varios grupos:**
+
+1. Marque las casillas de los grupos. La casilla del encabezado marca todos los grupos de la página. En la barra que aparece arriba puede hacer clic en **Seleccionar los N del filtro** para incluir los grupos de todas las páginas.
+2. Haga clic en **Asignar criterio…**, o en el número del criterio y luego en **Asignar a los seleccionados**. El menú del número también ofrece **Asignar a los N grupos del filtro**.
+3. Elija el **Criterio** y revise los valores.
+4. Lea el resumen y haga clic en **Asignar**.
+
+Antes de guardar, SINAI revisa los grupos y muestra lo que va a pasar:
+
+- cuántas asignaciones se agregarán;
+- si algunos grupos ya tienen el criterio, le pide elegir entre **Conservar sus valores actuales** y **Cambiar sus valores por los de arriba**;
+- si algunos grupos todavía heredan los predeterminados de ese tipo, le advierte que dejarán de heredarlos y le ofrece **Asignarles también los predeterminados**. Esta opción viene marcada.
+
+SINAI muestra *Criterio(s) N asignado(s).* Al asignar en lote, la selección se limpia.
+
+<GuideImagePending>
+  **Vista requerida:** ventana **Asignar criterio** para varios grupos, con un criterio de estudiante elegido, el aviso naranja de grupos que dejan de heredar los predeterminados y la casilla **Asignarles también los predeterminados** marcada. La captura mostrará la revisión previa a guardar. Archivo sugerido: `criterios-promocion-asignar.jpg`.
+</GuideImagePending>
+
+<GuideCallout>
+  Si el criterio permite varias asignaciones por grupo (marca **Varias por grupo**), la ventana muestra la opción para agregar otra aunque el grupo ya lo tenga, por ejemplo para otra asignatura.
+</GuideCallout>
+
+#### 6. Revisar y editar los criterios de un grupo
+
+Haga clic en el código del grupo o en una celda con ✓ para abrir su detalle. El panel muestra, para cada tipo, si los criterios son propios o heredados y de dónde salen.
+
+En los criterios propios puede:
+
+- **Cambiar los valores:** modifíquelos y haga clic en **Guardar valores**. SINAI muestra *Valores guardados.*
+- **Quitar el criterio:** haga clic en el ícono de la papelera y confirme con **Quitar**. Si era el último criterio propio de su tipo, el grupo vuelve a heredar los predeterminados.
+- **Ver la definición:** haga clic en el ícono del libro.
+
+Desde el panel también puede usar **Asignar criterio** y **Copiar a otros grupos** (paso 8).
+
+Si un criterio del grupo ya no está activo en la institución, el panel lo indica. Puede quitarlo, pero no asignarlo a otros grupos hasta activarlo de nuevo.
+
+#### 7. Quitar criterios de varios grupos
+
+1. Marque los grupos.
+2. Haga clic en **Quitar criterio…**, o en el número del criterio y luego en **Quitar de los seleccionados**. El menú del número también ofrece **Quitar de los N grupos del filtro**.
+3. En **Quitar criterios**, marque los criterios que desea quitar.
+4. Lea el resumen y haga clic en **Quitar**.
+
+El resumen indica cuántas asignaciones se quitarán y qué grupos volverán a heredar los predeterminados. SINAI muestra *Criterio(s) N quitado(s) de N grupo(s).*
+
+#### 8. Copiar criterios entre grupos o traerlos de otro año
+
+**Copiar los criterios de un grupo a otros:**
+
+1. Marque en la matriz los grupos que recibirán los criterios.
+2. Abra el detalle del grupo que tiene los criterios correctos y haga clic en **Copiar a otros grupos**.
+3. Elija cómo copiar:
+   - **Reemplazar:** los grupos quedan exactamente con los criterios del grupo de origen.
+   - **Combinar:** se agregan los que les falten; los que ya tienen conservan sus valores.
+4. Lea el resumen y haga clic en **Copiar**.
+
+SINAI muestra *Criterios copiados a N grupo(s).* Si no ha marcado grupos, SINAI le pide seleccionarlos primero.
+
+**Traer los criterios de otro año:**
+
+1. Haga clic en **Traer de otro año**.
+2. Elija el **Año de origen**. Solo aparecen los años que tienen criterios asignados a grupos.
+3. Elija **Combinar** o **Reemplazar**.
+4. Revise el resumen y haga clic en **Traer criterios**.
+
+SINAI copia los criterios a los grupos del año actual que tienen el mismo código interno que en el año de origen. El resumen lista los grupos del año de origen que no tienen grupo igual en el año actual. SINAI muestra *Criterios traídos a N grupo(s).*
+
+<GuideCallout type="warning">
+  Al traer criterios de otro año, los valores se copian tal como estaban. Revise los parámetros de asignaturas o áreas si el plan de estudios cambió.
+</GuideCallout>
+
+#### 9. Consultar el historial
+
+La sección **Historial** muestra la fecha, el usuario, la acción y el detalle de cada cambio hecho en esta pantalla: asignaciones, retiros, cambios de valores y activaciones. Puede buscar por grupo, criterio o usuario y filtrar por fechas en **Desde** y **Hasta**.
+
+Los cambios hechos con la versión anterior de la pantalla no aparecen en el historial.
 
 <GuideCallout type="warning">
   Los criterios definen el resultado de la promoción de todos los estudiantes del grupo. Si cambia un criterio después de procesar la promoción, procese de nuevo el grupo.
@@ -97,27 +254,31 @@ Al eliminar, SINAI muestra «Criterio eliminado correctamente». **Volver** regr
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question={"¿Los criterios tienen que ser iguales para todos los grupos?"}>
-    No. En **Criterios por Grupo** asigna cada criterio solo a los grupos donde aplica y puede cambiar el valor de sus parámetros por grupo.
+  <GuideFAQItem index="01" question={"Asigné un criterio a un grupo y dejaron de aplicarse los predeterminados. ¿Por qué?"}>
+    Cuando un grupo tiene al menos un criterio propio de un tipo, SINAI aplica solo los criterios del grupo para ese tipo. Abra el detalle del grupo y asigne también los predeterminados que necesite, o quite el criterio propio para que vuelva a heredarlos.
   </GuideFAQItem>
 
-  <GuideFAQItem index="02" question={"¿Qué pasa si un grupo no tiene criterios asignados?"}>
-    SINAI promociona el grupo con los criterios predeterminados. El grupo no aparece en **Criterios de Promoción Asignados** porque esa lista solo muestra los grupos con criterios.
+  <GuideFAQItem index="02" question={"¿Qué pasa si un grupo no tiene criterios propios?"}>
+    Si está activa la opción de aplicar los predeterminados, SINAI usa los predeterminados de la institución o, si no tiene, los de SINAI. En la matriz esos criterios aparecen con ◦ y la columna **Criterios** dice **Heredados**. Si la opción está inactiva, la pantalla lo avisa y el grupo no tiene criterios.
   </GuideFAQItem>
 
-  <GuideFAQItem index="03" question={"Cambié un valor en Criterios Institución y un grupo sigue con el anterior. ¿Por qué?"}>
-    Cada grupo guarda sus propios valores al asignarle el criterio. Cambie el valor en **Criterios de Promoción Asignados** y haga clic en **Guardar cambios**.
+  <GuideFAQItem index="03" question={"Cambié un valor en Valores de la institución y un grupo sigue con el anterior. ¿Por qué?"}>
+    Cada grupo guarda sus propios valores. Al guardar, SINAI le ofrece aplicar el nuevo valor a los grupos que tienen otro. También puede cambiarlo en el detalle del grupo o asignar de nuevo el criterio con **Cambiar sus valores por los de arriba**.
   </GuideFAQItem>
 
-  <GuideFAQItem index="04" question={"Quiero usar un criterio que no aparece en la lista de asignación. ¿Qué hago?"}>
-    **Asignación de Criterios** solo muestra los criterios de la institución. Revise primero si eligió **Asignatura** o **Estudiante**. Si el criterio no está en **Criterios Institución**, comuníquese con servicio al cliente.
+  <GuideFAQItem index="04" question={"Un criterio no aparece como columna en la matriz. ¿Qué hago?"}>
+    La matriz muestra los criterios activos en la institución y los que algún grupo del año tiene asignados. Actívelo en **Catálogo**.
   </GuideFAQItem>
 
-  <GuideFAQItem index="05" question={"Aparece «Debe seleccionar un criterio antes de realizar esta acción». ¿Qué hago?"}>
-    Marque la casilla de al menos un criterio en **Criterios de Promoción Asignados** antes de hacer clic en **Eliminar**.
+  <GuideFAQItem index="05" question={"¿Por qué no me deja escribir decimales en algunos parámetros?"}>
+    Esos parámetros son números enteros, como cantidades de asignaturas o de periodos. En las calificaciones y porcentajes sí puede usar coma o punto decimal; SINAI los guarda en el formato que necesita la promoción.
   </GuideFAQItem>
 
-  <GuideFAQItem index="06" question={"Aparece un aviso de que no tengo el permiso Nº800. ¿Qué hago?"}>
-    Guardar, asignar, quitar y eliminar criterios requieren ese permiso. Pídalo a quien administra los permisos de la institución. Los roles Rector y Docente no lo necesitan.
+  <GuideFAQItem index="06" question={"Aparece un aviso de que no tengo permiso. ¿Qué hago?"}>
+    Activar, guardar, asignar, quitar y copiar criterios requieren el permiso Nº800. Pídalo a quien administra los permisos de la institución. Los roles Super y Rector no lo necesitan.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="07" question={"¿Puedo ver quién cambió los criterios de un grupo?"}>
+    Sí. En **Historial**, escriba el código del grupo en el buscador. Solo aparecen los cambios hechos en esta pantalla.
   </GuideFAQItem>
 </GuideFAQ>
