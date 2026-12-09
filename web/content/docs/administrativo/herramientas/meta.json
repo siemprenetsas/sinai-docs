@@ -5,6 +5,10 @@
   "pages": [
     "autoevaluacion",
     "autoevaluacion-responder",
+    "autoevaluaciones-crear",
+    "autoevaluaciones-asignaciones",
+    "autoevaluaciones-resultados",
+    "autoevaluaciones-informes",
     "chamilo",
     "gestion-de-reuniones",
     "firmas-digitales",
