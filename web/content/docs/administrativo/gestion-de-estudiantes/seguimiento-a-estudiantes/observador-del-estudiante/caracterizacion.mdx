@@ -1,136 +1,235 @@
 ---
 title: "Caracterización"
-description: "Registre la caracterización adicional de los estudiantes por grupo o por estudiante, impórtela de años anteriores y consulte su reporte por grupo."
+description: "Registre la caracterización de los estudiantes por grupo o uno a uno, impórtela de otro año, descárguela en PDF y revise el avance y el análisis por características."
 guide: true
 wordpressId: 29564
 legacyUrl: "https://ayudasinai.siempre.net.co/docs/caracterizacion-adicional/"
-lastModified: "2026-10-30"
-lastReviewed: "2026-10-30"
+lastModified: "2026-12-09"
+lastReviewed: "2026-12-09"
 ---
 
 ## Video tutorial
 
 <GuideVideoPending>
-  - Caracterización adicional, caracterización individual y reportes del observador. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Registrar la caracterización de un grupo en la planilla, con observaciones y autollenado. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Importar la caracterización de otro año y copiarla de un estudiante a otro. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Revisar el reporte de avance y el análisis por características. Falta el identificador de YouTube y, si existe, la URL de Odysee.
 </GuideVideoPending>
 
 ## Guía paso a paso
 
 ### 1. ¿Qué es la caracterización?
 
-**Caracterización** es la sección del Observador donde se registra información complementaria de los estudiantes: para cada aspecto de una característica, el estudiante recibe una valoración de la escala del aspecto y, si se necesita, una observación. Las características, sus aspectos y su escala se definen en **Establecimiento > Institución > Configuración de Caracterización de Estudiantes**.
+La **caracterización** recoge información del estudiante que no se registra en la matrícula, por ejemplo su nivel de desempeño, sus dificultades de aprendizaje o sus preferencias. La institución la organiza así:
 
-En el Observador, abra el menú de opciones con el botón de tres líneas, junto al título, y haga clic en **Caracterización**. La opción solo aparece si el módulo **Caracterización** está habilitado en **Configuración → Módulos**.
+- **Característica:** un tema o sección, por ejemplo *Preferencias*.
+- **Aspecto:** cada pregunta de una característica, por ejemplo *Motricidad fina*.
+- **Escala:** las opciones con las que se responde cada aspecto. Cada aspecto tiene su propia escala.
+- **Observación:** un texto opcional de hasta 250 caracteres por estudiante y aspecto.
 
-<GuideImageTrigger src="/images/guides/observador-caracterizacion/caracterizacion-adicional.webp" alt="Pestaña Caracterización adicional con docente, grupo, característica y aspecto elegidos y la lista de estudiantes">
-  Ver ejemplo
-</GuideImageTrigger>
+Las características, los aspectos y sus escalas se definen en **Configuración → Caracterización**. La sección **Caracterización** solo aparece en el menú si el módulo está habilitado en **Configuración → Módulos**.
 
-La sección tiene tres pestañas:
+La sección tiene cuatro pestañas:
 
-- **Caracterización adicional:** registro de un aspecto para todos los estudiantes de un grupo.
-- **Caracterización individual:** registro de todos los aspectos para un solo estudiante.
-- **Reportes:** resumen de un aspecto por grupo, con gráfico.
+- **Caracterización por grupo:** una planilla para registrar un aspecto o una característica a todo el grupo.
+- **Caracterización individual:** todos los aspectos de un estudiante.
+- **Reporte de avance:** cuánto se ha registrado por grupo y por característica.
+- **Análisis por características:** cómo se distribuyen los estudiantes en las opciones de cada aspecto.
+
+Ingrese a **Seguimiento → Observador** y, en el menú de opciones, haga clic en **Caracterización**, dentro del bloque **Ficha observador**.
+
+<GuideImagePending>
+  **Vista requerida:** sección **Caracterización** del Observador en la pestaña **Caracterización por grupo**, con los filtros **Sede**, **Grupo** y **Característica**, la barra de progreso por característica, los botones **Autollenar**, **Importar** y **Descargar PDF**, y la planilla con algunos valores registrados. La captura ayudará a reconocer la planilla. Archivo sugerido: `caracterizacion-por-grupo.jpg`. Evite fotos y nombres reales de estudiantes.
+</GuideImagePending>
 
 <GuideCallout>
-  SINAI guarda cada valoración y cada observación en cuanto se cambia; no hay botón **Guardar**. La caracterización se registra para el calendario con el que ingresó a SINAI.
+  La caracterización PIAR no se registra aquí. Se responde en el módulo de matrícula y se consulta, sin modificarla, en la **Ficha individual** del Observador.
 </GuideCallout>
 
 #### 2. Registrar la caracterización de un grupo
 
-En la pestaña **Caracterización adicional**, elija los filtros:
+Abra la pestaña **Caracterización por grupo** y elija los filtros:
 
 <GuideDataTable>
 
-| Campo | Qué define |
+| Filtro | Qué define |
 | --- | --- |
-| **Docente** | Docente cuyos grupos se cargan en **Grupo**, según la opción **Mostrar grupos** de la configuración. |
-| **Grupo** | Grupo cuyos estudiantes aparecen en la lista. |
-| **Características** | Característica que se va a registrar. Solo lista las características de categoría Observador. |
-| **Aspecto** | Aspecto de la característica que se valora. Sus opciones de valoración vienen de la escala del aspecto. |
+| **Sede** | Sede de los grupos que aparecen en **Grupo**. **Todas** muestra los grupos de todas las sedes. No se muestra al docente. |
+| **Grupo** | Grupo cuyos estudiantes aparecen en la planilla. No tiene la opción **Todos**. |
+| **Característica** | Característica que se registra. Debajo de cada opción se ve qué porcentaje lleva registrado. |
 
 </GuideDataTable>
 
-La lista muestra, por cada estudiante, su foto, nombre y código, la lista de valoración y el campo **Observación**.
+La barra de progreso muestra un botón por característica con su porcentaje. Al pasar el mouse se ven las valoraciones registradas, cuántos estudiantes están completos y el estado: **Sin iniciar**, **Avance bajo** (menos del 50 %), **En curso** o **Completo**. Haga clic en una característica de la barra para abrirla en la planilla.
 
-1. Seleccione el **Docente**, el **Grupo**, la **Características** y el **Aspecto**.
-2. En la fila de cada estudiante, elija la valoración en la lista **Seleccione una valoración**. SINAI guarda el cambio de inmediato y muestra un indicador de carga en la fila mientras guarda.
-3. Si lo necesita, escriba la **Observación**, de hasta 250 caracteres. Se guarda al salir del campo.
+En la planilla, cada fila es un estudiante y cada columna, un aspecto de la característica elegida. Junto al nombre se ve cuántos aspectos tiene valorados, por ejemplo **3/5 valorados**. Al pasar el mouse por el título de una columna se ve la descripción del aspecto.
 
-El botón **Agregar**, junto a **Características**, abre en una pestaña nueva la configuración de caracterización de la institución.
+1. Elija el **Grupo** y la **Característica**.
+2. En la celda de cada estudiante, elija la opción de la escala. La opción **—** deja la celda sin valoración.
+3. Si necesita una observación, haga clic en el botón de comentario de la celda, escriba el texto en la ventana **Observación** y haga clic en **Guardar**.
+
+Cada opción se guarda en el momento en que la elige; no hay un botón **Guardar** para la planilla. Si no se puede guardar, SINAI muestra *No se pudo guardar la valoración* y la celda vuelve a su valor anterior.
+
+El botón de comentario se ve lleno cuando la celda tiene observación; al pasar el mouse muestra el texto. En la ventana **Observación**, **Borrar observación** elimina la que ya existe.
+
+<GuideCallout>
+  Solo las opciones de la escala cuentan como avance. Una observación sin opción no suma en el progreso ni en los reportes. La planilla incluye a todos los estudiantes con matrícula en el grupo, sin importar el estado de su matrícula.
+</GuideCallout>
 
 #### 3. Autollenar varios estudiantes
 
-**Autollenar** aplica la misma valoración, o la misma observación, a varios estudiantes a la vez.
+**Autollenar** asigna los mismos valores a varios estudiantes a la vez, en uno o varios aspectos de cualquier característica.
 
-1. Marque los estudiantes: haga clic en su fila o en su casilla. **Seleccionar todos** marca la lista completa y el contador muestra cuántos van seleccionados.
-2. Haga clic en **Autollenar**. Si no marcó ninguno, SINAI muestra **Debe seleccionar al menos un estudiante para autollenar**.
-3. En la ventana **Autollenar caracterizacion**, elija una opción:
-   - Para asignar una valoración, elíjala en **Seleccionar valor** y haga clic en **Aceptar**.
-   - Para asignar una observación, marque **Agregar observación**, escriba el texto y haga clic en **Aceptar**. En este caso no se cambia la valoración.
-   - Para borrar la valoración de los estudiantes marcados, haga clic en **Limpiar**.
+1. Marque los estudiantes: use la casilla de cada fila o haga clic en su nombre. La casilla del encabezado marca a todos. **Quitar selección** desmarca a todos.
+2. Haga clic en **Autollenar**. El botón muestra cuántos estudiantes marcó.
+3. En la ventana **Autollenar caracterización**, en **Valores a asignar**, elija la opción de cada aspecto que quiera llenar y, si lo necesita, escriba la **Observación (opcional)**. Deje en **No cambiar** los aspectos que no quiere tocar. **Buscar aspecto** encuentra un aspecto por su nombre o su número.
+4. En **Valores que ya tienen los estudiantes**, elija qué hacer con lo ya registrado:
+   - **Conservar:** solo completa las opciones y observaciones vacías. Es la opción marcada al abrir.
+   - **Sobrescribir:** reemplaza lo registrado por lo que asignó.
+5. Revise el resumen, que indica cuántas celdas se actualizarán, y haga clic en **Aplicar**.
 
-<GuideImageTrigger src="/images/guides/observador-caracterizacion/ventana-autollenar.webp" alt="Ventana Autollenar caracterizacion con un valor elegido y tres estudiantes marcados">
-  Ver ejemplo
-</GuideImageTrigger>
-
-<GuideCallout type="warning">
-  **Aceptar** y **Limpiar** guardan de inmediato para todos los estudiantes marcados y reemplazan lo que tenían en ese aspecto. **Limpiar** borra la valoración y conserva la observación.
-</GuideCallout>
-
-#### 4. Importar la caracterización de años anteriores
-
-**Importar** copia al calendario actual la caracterización que los estudiantes del grupo tenían en otro calendario.
-
-1. Seleccione el **Grupo** al que va a importar.
-2. Haga clic en **Importar**.
-3. En la ventana **Importar de años anteriores**, elija el **Calendario origen**.
-4. Haga clic en **Iniciar importacion**. Al terminar, SINAI muestra **Migraciones realizadas con exito**.
-
-Solo se copian los registros que en el calendario origen tienen valoración y observación, de características de categoría Observador, y solo para los estudiantes matriculados en el grupo elegido del calendario actual.
+SINAI muestra, por ejemplo, *Se actualizaron 6 aspectos en 3 estudiantes*, cierra la ventana y desmarca a los estudiantes. Si no se puede aplicar, el aviso es *No se pudo aplicar el autollenado* y la planilla vuelve a como estaba.
 
 <GuideCallout type="warning">
-  La importación agrega registros sin revisar si el estudiante ya tiene esa caracterización en el calendario actual. No repita la importación del mismo calendario para el mismo grupo.
+  Con **Sobrescribir**, lo que asigne reemplaza las opciones y observaciones que los estudiantes ya tenían en esos aspectos. Revise el resumen antes de hacer clic en **Aplicar**.
 </GuideCallout>
 
-#### 5. Registrar la caracterización de un estudiante
+#### 4. Importar la caracterización de otro año
 
-En la pestaña **Caracterización individual** se registran todos los aspectos de un estudiante en una sola vista.
+**Importar** copia al grupo actual la caracterización que los estudiantes tenían en otro calendario. Sirve para no empezar de cero cada año.
 
-1. Seleccione el **Docente**, el **Grupo** y el **Estudiante**. La lista de estudiantes muestra después del nombre la inicial del estado de la matrícula.
-2. La pantalla agrupa los aspectos por característica. En cada aspecto, elija la valoración en **Seleccione una valoración** y, si lo necesita, escriba la **Observación**.
+SINAI busca a cada estudiante, no al grupo: trae lo que el estudiante tenía en cualquier grupo del calendario de origen y lo escribe en el grupo actual. Solo se importa a los estudiantes que están en estado matriculado en el grupo actual.
 
-<GuideImageTrigger src="/images/guides/observador-caracterizacion/caracterizacion-individual.webp" alt="Pestaña Caracterización individual con un estudiante elegido y sus aspectos agrupados por característica">
-  Ver ejemplo
-</GuideImageTrigger>
+1. Elija el **Grupo** y haga clic en **Importar**.
+2. En la ventana **Importar caracterización de otro año**, elija el **Calendario origen**. Solo aparecen los años en los que la institución tiene caracterización registrada, y SINAI propone el más reciente.
+3. Revise la **Vista previa**, que no cambia nada todavía:
+   - **Nuevos:** aspectos vacíos que se completarán.
+   - **Con otro valor:** aspectos que ya tienen un valor distinto; solo se importan si elige **Sobrescribir**.
+   - **Sin cambios:** aspectos que ya tienen el mismo valor.
+4. Si hay aspectos con otro valor, elija **Conservar** o **Sobrescribir**.
+5. Haga clic en **Importar**.
 
-Como en la pestaña anterior, cada cambio se guarda de inmediato y la observación se guarda al salir del campo.
+La vista previa también indica cuántos estudiantes tienen caracterización en el año de origen, en qué grupos estaban y si se descartan registros porque su aspecto ya no está configurado. Si un estudiante tuvo datos en más de un grupo, se toma el registro más reciente.
 
-#### 6. Consultar el reporte
+Al terminar, SINAI muestra, por ejemplo, *Se importaron 40 aspectos* y recarga la planilla. Si no había nada para traer, el aviso es *No había aspectos por importar*; si falla, *No se pudo importar la caracterización*.
 
-La pestaña **Reportes** resume cuántos estudiantes de un grupo tienen cada valoración en un aspecto.
+<GuideCallout type="warning">
+  Con **Sobrescribir**, cada aspecto que ya tenía otro valor se reemplaza completo: la opción y la observación del año de origen sustituyen a las actuales.
+</GuideCallout>
 
-1. Seleccione la **Sede**, el **Grupo**, la **Características** y el **Aspecto**.
-2. Revise la lista: por cada valoración asignada en el aspecto muestra la cantidad de estudiantes y el porcentaje sobre el total de estudiantes del grupo. Las valoraciones que nadie tiene no aparecen. A la derecha, el gráfico de barras muestra los mismos datos.
+#### 5. Descargar la caracterización del grupo
 
-Esta pestaña es solo de consulta.
+En la pestaña **Caracterización por grupo**, **Descargar PDF** genera el informe de todos los estudiantes del grupo. El PDF trae una página por estudiante con cada característica, aspecto, opción y observación, y al final una hoja **Resumen del grupo** con el avance del registro y el análisis de cada aspecto.
+
+Mientras genera el archivo, SINAI muestra *Descargando... Esto puede tardar varios segundos o minutos*. Si falla, el aviso es *Se ha presentado un error al intentar descargar*.
+
+#### 6. Registrar la caracterización de un estudiante
+
+Abra la pestaña **Caracterización individual** y elija la **Sede**, el **Grupo** y el **Estudiante**. Debajo de cada nombre se ve el estado de la matrícula. Las flechas a los lados del nombre pasan al estudiante anterior o al siguiente, y el botón con la foto abre la ventana **Estudiante**, con su estado, su grupo, su posición en la lista y el avance de su caracterización.
+
+La tabla agrupa los aspectos por característica. Cada característica indica cuántos aspectos tiene valorados y se puede contraer o expandir; el botón del encabezado contrae o expande todas.
+
+1. En **Valoración**, elija la opción de cada aspecto.
+2. En **Observación**, escriba el texto que necesite, de hasta 250 caracteres.
+
+La opción se guarda al elegirla. La observación se guarda al salir del campo o al retirar el mouse de la fila. No hay botón **Guardar**. Si no se puede guardar, SINAI muestra *Error al actualizar la caracterizacion*.
+
+La lista **Estudiante** respeta la opción **Mostrar solo estudiantes matriculados** de **Configuración → Seguimientos → Opciones**.
+
+<GuideImagePending>
+  **Vista requerida:** pestaña **Caracterización individual** con un estudiante elegido, las flechas de anterior y siguiente, los botones **Copiar**, **Pegar** y **Descargar PDF**, y la tabla con una característica expandida mostrando **Valoración** y **Observación**. Servirá para reconocer el registro uno a uno. Archivo sugerido: `caracterizacion-individual.jpg`. Use un estudiante de prueba.
+</GuideImagePending>
+
+#### 7. Copiar la caracterización de un estudiante a otro
+
+Cuando dos estudiantes tienen una caracterización parecida, puede copiar la de uno y pegarla en otro.
+
+1. Elija el estudiante de origen y haga clic en **Copiar**. SINAI muestra, por ejemplo, *Se copió la caracterización de Pérez Ana (12 aspectos)* y deja visible un recuadro **Copiado** con el nombre.
+2. Pase al estudiante de destino.
+3. Haga clic en **Pegar**.
+4. Si el estudiante de destino ya tiene datos, SINAI pregunta en **Sobrescribir caracterización** si quiere reemplazarlos. Haga clic en **Sobrescribir** para continuar. La casilla **No volver a preguntar en este grupo** evita la pregunta mientras siga en ese grupo.
+
+Al terminar, SINAI muestra *Se pegó en* seguido del destino y el origen. Si los dos ya tenían lo mismo, el aviso indica que el estudiante ya tiene la misma caracterización. La **X** del recuadro **Copiado** descarta lo copiado.
+
+<GuideCallout type="warning">
+  **Pegar** deja al estudiante de destino igual al de origen: también borra los aspectos que el estudiante de origen no tenía registrados.
+</GuideCallout>
+
+En esta pestaña, **Descargar PDF** descarga la caracterización del estudiante elegido.
+
+#### 8. Revisar el reporte de avance
+
+La pestaña **Reporte de avance** muestra cuánto se ha registrado, comparando las opciones registradas con las posibles: estudiantes por aspectos. Solo cuentan las opciones registradas en el grupo del estudiante; las observaciones no cuentan.
+
+Los filtros funcionan en cascada y son opcionales:
+
+- **Sede:** solo aparece si los grupos están en más de una sede.
+- **Nivel** y **Grado:** limitan los grupos del reporte.
+- **Director de grupo:** muestra solo los grupos de un director. No aparece para el docente.
+
+Una línea bajo los filtros resume cuántos grupos incluye el reporte. Después aparecen:
+
+<GuideDataTable>
+
+| Bloque | Qué muestra |
+| --- | --- |
+| **Estudiantes** | Total de estudiantes y en cuántos grupos. |
+| **Avance del registro** | Porcentaje de opciones registradas sobre las posibles. |
+| **Caracterización completa** | Porcentaje de estudiantes con todos los aspectos valorados. |
+| **Grupos completos** | Grupos completos, y cuántos están sin iniciar o con avance bajo. |
+| **Avance por característica** | Una barra por característica, con sus valoraciones y estudiantes completos. |
+| **Avance por grupo** | Tabla con **Grupo**, **Estudiantes**, **Avance**, **Completos**, una columna por característica y **Estado**. Haga clic en el título de una columna para ordenar. |
+
+</GuideDataTable>
+
+Los estados son **Sin iniciar**, **Avance bajo** (menos del 50 %), **En curso** y **Completo**. El porcentaje se redondea hacia abajo, así que solo se ve 100 % cuando no falta nada.
+
+**Exportar**, en el bloque **Avance por grupo**, descarga la tabla en Excel. **Descargar reporte**, junto a la línea de alcance, descarga el reporte completo en PDF.
+
+#### 9. Analizar las características
+
+La pestaña **Análisis por características** muestra cómo se reparten los estudiantes en las opciones de cada aspecto. Usa los mismos filtros del reporte de avance, salvo **Director de grupo**.
+
+1. Revise el **Alcance** y las cifras del resumen: grupos, estudiantes, características, aspectos y porcentaje de valoraciones registradas.
+2. En **Tendencias por aspecto**, elija la característica en sus pestañas y luego un aspecto de la lista.
+3. Revise la gráfica del aspecto. Use **Barras** o **Torta** para cambiar el tipo de gráfica. **Predomina** indica la opción con más estudiantes.
+4. Si el alcance tiene más de un grado, haga clic en **Ver comparativo por grado** para ver la tabla **Comparativo por grado**, con la distribución del aspecto en cada grado.
+
+Los porcentajes de cada opción se calculan sobre los estudiantes valorados en ese aspecto, no sobre el total del grupo.
+
+**Descargar reporte** genera en PDF el análisis de todas las características y aspectos de los grupos filtrados, con el tipo de gráfica que eligió. Esta pestaña no tiene exportación a Excel.
+
+<GuideImagePending>
+  **Vista requerida:** pestaña **Análisis por características** con el resumen, las pestañas de características de **Tendencias por aspecto**, un aspecto elegido con su gráfica de barras y la indicación **Predomina**. Servirá para ubicar la gráfica y el comparativo por grado. Archivo sugerido: `caracterizacion-analisis.jpg`.
+</GuideImagePending>
+
+Si no hay información, los reportes indican, según el caso, *No tienes grupos disponibles en este calendario.*, *No hay grupos con los filtros seleccionados.* o que no hay características configuradas.
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="No veo Caracterización en el menú del Observador. ¿Por qué?">
-    El módulo no está habilitado. Un usuario administrativo debe marcar **Caracterización** en **Configuración → Módulos** y hacer clic en **Guardar**.
+  <GuideFAQItem index="01" question="¿Por qué no aparece Caracterización en el menú?">
+    La sección solo se muestra cuando el módulo **Caracterización** está habilitado. Un directivo o administrativo debe marcarlo en **Configuración → Módulos** y hacer clic en **Guardar**.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="La lista Aspecto dice «No hay informacion disponibles». ¿Qué hago?">
-    La característica elegida no tiene aspectos. Elija otra característica o agregue aspectos en **Establecimiento > Institución > Configuración de Caracterización de Estudiantes**, que también se abre con el botón **Agregar**.
+  <GuideFAQItem index="02" question="La planilla dice «No hay características configuradas para el observador». ¿Qué hago?">
+    La institución aún no tiene características. Créelas o genere las predeterminadas en **Configuración → Caracterización**.
   </GuideFAQItem>
-  <GuideFAQItem index="03" question="¿Por qué la lista Grupo está vacía?">
-    La lista depende del docente elegido y de la opción **Mostrar grupos** de **Configuración → Opciones**. Con **Direccion**, solo aparecen los grupos de los que el docente es director. Elija otro docente o revise esa opción.
+  <GuideFAQItem index="03" question="¿Tengo que guardar la caracterización?">
+    No. Cada opción se guarda al elegirla. Las observaciones se guardan con **Guardar** en la ventana **Observación** de la planilla, o al salir del campo en la pestaña **Caracterización individual**.
   </GuideFAQItem>
-  <GuideFAQItem index="04" question="¿Tengo que guardar los cambios?">
-    No. Cada valoración se guarda al elegirla y cada observación al salir del campo. Si ocurre un error, SINAI muestra **Error al actualizar la caracterizacion**.
+  <GuideFAQItem index="04" question="Escribí observaciones y el avance no cambió. ¿Por qué?">
+    El avance solo cuenta las opciones de la escala. Una observación sin opción no suma en el progreso ni en el reporte de avance.
   </GuideFAQItem>
-  <GuideFAQItem index="05" question="Importé de un año anterior y algunos estudiantes no tienen datos. ¿Por qué?">
-    Solo se copian los registros que tenían valoración y observación en el calendario origen, y solo para los estudiantes matriculados en el grupo elegido. Los registros con solo valoración o solo observación no se copian.
+  <GuideFAQItem index="05" question="¿Qué diferencia hay entre Conservar y Sobrescribir?">
+    **Conservar** solo completa lo que está vacío. **Sobrescribir** reemplaza lo que los estudiantes ya tienen por lo que se asigna o se importa.
+  </GuideFAQItem>
+  <GuideFAQItem index="06" question="Al importar, un estudiante no recibió datos. ¿Por qué?">
+    Solo se importa a los estudiantes que están en estado matriculado en el grupo actual y que tienen caracterización en el año de origen. Tampoco se importan los aspectos que ya no están configurados.
+  </GuideFAQItem>
+  <GuideFAQItem index="07" question="¿Por qué el docente no ve el filtro Director de grupo?">
+    El docente trabaja solo con sus grupos, así que el reporte de avance no le muestra ese filtro. Los directivos y administrativos sí lo tienen.
+  </GuideFAQItem>
+  <GuideFAQItem index="08" question="¿Dónde se registra la caracterización PIAR?">
+    No se registra en esta sección. Se responde en el módulo de matrícula y se consulta en la pestaña de caracterización PIAR de la **Ficha individual**.
   </GuideFAQItem>
 </GuideFAQ>

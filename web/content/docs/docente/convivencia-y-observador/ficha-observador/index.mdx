@@ -1,8 +1,8 @@
 ---
 title: "Ficha observador"
-description: "Identifique la versión de la ficha observador que usa su institución y consulte cómo registrar seguimientos, caracterización, valoración e informes."
+description: "Identifique la versión de la ficha observador que usa su institución y consulte cómo revisar su avance, registrar seguimientos, caracterización y valoración, y consultar la ficha de cada estudiante."
 guide: true
-lastModified: "2026-11-05"
+lastModified: "2026-12-09"
 lastReviewed: "2026-11-05"
 ---
 
@@ -390,7 +390,7 @@ SINAI genera el informe y lo muestra en **Visualización del informe**. Use la b
 
 <GuideFAQ>
   <GuideFAQItem index="01" question={"¿Cómo sé si mi institución usa la ficha clásica?"}>
-    Si al ingresar a **Ficha Observador** ve la pantalla **Caracterización Adicional de Estudiantes** o la pantalla **Ficha Observador** con las pestañas **Seguimiento**, **Valoración Individual**, **Caracterización**, **Anotaciones** y **Ficha Observador**, su institución usa la ficha clásica. Si ve un panel con **Seguimiento**, **Caracterización**, **Valoración** e **Informes**, haga clic en **Cambiar versión** y elija la ficha renovada.
+    Si al ingresar a **Ficha Observador** ve la pantalla **Caracterización Adicional de Estudiantes** o la pantalla **Ficha Observador** con las pestañas **Seguimiento**, **Valoración Individual**, **Caracterización**, **Anotaciones** y **Ficha Observador**, su institución usa la ficha clásica. Si ve a la izquierda un menú **Opciones** con **Dashboard**, **Seguimiento**, **Caracterización**, **Valoración** y **Ficha individual**, haga clic en **Cambiar versión** y elija la ficha renovada.
   </GuideFAQItem>
 
   <GuideFAQItem index="02" question={"¿Por qué no aparece un grupo en Registro Seguimiento?"}>
@@ -503,16 +503,20 @@ SINAI genera el informe y lo muestra en **Visualización del informe**. Use la b
 <PlanillaGuide
   id="renovada"
   title="Ficha renovada"
-  description="Interfaz renovada de la ficha observador, con un panel de opciones que reúne Seguimiento, Caracterización, Valoración e Informes."
+  description="Interfaz renovada de la ficha observador: menú de opciones a la izquierda con Dashboard, Seguimiento, Caracterización, Valoración y Ficha individual."
   image="/images/guides/docente-nueva-version-ficha-observador/panel-opciones.webp"
   status="ready"
 >
 
-## Tutorial
+## Video tutorial
+
+<GuideCallout type="warning">
+  **Videos desactualizados.** Estos videos muestran una versión anterior de la ficha renovada, con el panel Seguimiento, Caracterización, Valoración e Informes. Hoy el menú incluye su **Dashboard** y la **Ficha individual**, y la sección **Informes** ya no existe. Siga la guía paso a paso, que describe la versión vigente.
+</GuideCallout>
 
 <GuideVideoPlaylist
-  title="Ruta de aprendizaje: Ficha del Observador"
-  description="Seleccione el tema que necesita gestionar desde el módulo docente."
+  title="Ruta de aprendizaje: Ficha del Observador (versión anterior)"
+  description="Tutoriales grabados con la versión anterior de la ficha renovada. Úselos como referencia general."
   videos={[
     { id: 'js_GNLLNqqg', title: '1. Registro de seguimientos', description: 'Registre seguimientos desde el módulo docente.', odyseeUrl: 'https://odysee.com/registro-de-seguimientos-modulo-docente%3A43bb92f55874e53209133391222b7610025f42a7' },
     { id: 'gavUk0isNqM', title: '2. Caracterización adicional', description: 'Gestione la caracterización adicional de los estudiantes.', odyseeUrl: 'https://odysee.com/caracterizaci%C3%B3n-adicional-modulo%3A1a253fb40fbc3eb83a0678f988fe14120072aaba' },
@@ -522,147 +526,181 @@ SINAI genera el informe y lo muestra en **Visualización del informe**. Use la b
   ]}
 />
 
+<GuideVideoPending>
+  - Revisar el Dashboard del docente: lo registrado y lo pendiente en los grupos que dirige. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Registrar un seguimiento con firmas desde el módulo docente. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Registrar la caracterización y la valoración del grupo en la planilla. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Consultar y descargar la ficha individual de un estudiante. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
 ## Guía paso a paso
 
 ### 1. ¿Qué es la ficha renovada?
 
-La **ficha renovada** reúne en un solo módulo los procesos de la ficha de cada estudiante: los seguimientos, la caracterización adicional, la valoración por aspectos y criterios y los informes. Cada proceso es una sección, y todas comparten el mismo panel de opciones a la izquierda.
+La **ficha renovada** es el **Observador**: el lugar donde usted registra y consulta el seguimiento de sus estudiantes. Allí puede:
 
-<GuideImageTrigger src="/images/guides/docente-nueva-version-ficha-observador/panel-opciones.webp" alt="Sección Seguimiento con el panel de opciones a la izquierda y las pestañas Seguimientos, Seguimientos individuales y Anotaciones disciplinarias">
-  Ver ejemplo
-</GuideImageTrigger>
+- ver en su **Dashboard** lo que lleva registrado y lo que le falta en los grupos que dirige;
+- registrar seguimientos, con la firma suya, del estudiante y del acudiente;
+- registrar la caracterización y la valoración de sus estudiantes, si la institución usa esos módulos;
+- consultar la ficha completa de un estudiante y descargarla en PDF.
 
-Reconocerá la ficha renovada porque la pantalla muestra, a la izquierda, el panel con **Seguimiento**, **Caracterización**, **Valoración** e **Informes**, y a la derecha las pestañas de la sección.
+Reconocerá la ficha renovada porque la pantalla muestra a la izquierda un menú **Opciones** con **Dashboard** y el bloque **Ficha observador**.
+
+Ingrese a **Ficha Observador**. La primera pantalla es su **Dashboard**.
+
+<GuideImagePending>
+  **Vista requerida:** Observador abierto con un usuario docente: menú **Opciones** a la izquierda con **Dashboard**, **Seguimiento**, **Caracterización**, **Valoración** y **Ficha individual**, y el Dashboard del docente a la derecha. La captura reemplazará la miniatura de esta versión en el selector. Archivo sugerido: `docente-version-renovada-dashboard.jpg`. Use un docente de prueba.
+</GuideImagePending>
 
 <GuideCallout>
   Si al ingresar a **Ficha Observador** ve la pantalla **Caracterización Adicional de Estudiantes** o la pantalla **Ficha Observador** con las pestañas **Seguimiento**, **Valoración Individual**, **Caracterización**, **Anotaciones** y **Ficha Observador**, su institución usa la ficha clásica. Haga clic en **Cambiar versión** y elija esa opción.
 </GuideCallout>
 
-#### 2. Moverse entre las secciones
+#### 2. Moverse por el menú de opciones
 
-Haga clic en una sección del panel para abrirla:
+Haga clic en una opción del menú para abrirla:
 
 <GuideDataTable>
 
-| Sección | Qué permite |
+| Opción | Para qué sirve |
 | --- | --- |
-| **Seguimiento** | Consultar, gestionar y descargar los seguimientos de los estudiantes. |
-| **Caracterización** | Consultar y gestionar la caracterización adicional, individual y sus reportes. |
-| **Valoración** | Consultar y gestionar la valoración de los estudiantes, individual y por grupo. |
-| **Informes** | Descargar la ficha individual del estudiante y el reporte de seguimiento. |
+| **Dashboard** | Ver lo que lleva registrado y lo que le falta en los grupos que dirige. |
+| **Seguimiento** | Registrar, consultar, editar y descargar seguimientos, y revisar el avance de sus grupos. |
+| **Caracterización** | Registrar la caracterización de sus estudiantes. Solo aparece si la institución usa ese módulo. |
+| **Valoración** | Registrar la valoración de cada periodo. Solo aparece si la institución usa ese módulo. |
+| **Ficha individual** | Consultar toda la información de un estudiante y descargar su ficha en PDF. |
 
 </GuideDataTable>
 
-- **Caracterización** y **Valoración** solo aparecen si la institución habilitó esos módulos.
-- La sección **Configuración** no se muestra al docente; la maneja el área administrativa.
-- El botón de tres líneas, a la izquierda del título, muestra u oculta el panel. En pantallas angostas, como tabletas y celulares, el panel se abre sobre el contenido y se cierra al elegir una sección.
-- Cada sección se divide en pestañas. El botón **Ayuda**, a la derecha del título, abre la ayuda de la pestaña activa.
+- El botón de tres líneas, a la izquierda del título, muestra u oculta el menú. En tabletas y celulares el menú se abre sobre el contenido y se cierra al elegir una opción.
+- Las opciones **Cumplimiento** y **Configuración** son del área administrativa; usted no las ve.
+- Lo que elige en **Grupo**, **Estudiante** y **Periodo** se conserva al pasar de una opción a otra.
 
-#### 3. Filtros en el módulo docente
+**Qué grupos ve.** En **Seguimiento**, **Caracterización** y **Valoración**, la institución define si usted ve los grupos que dirige, los de su asignación académica o todos. En el **Dashboard** y en la **Ficha individual** solo aparecen los grupos que dirige. La lista **Grupo** no tiene la opción **Todos** y no hay filtro de sede.
 
-Las secciones usan los filtros **Docente**, **Grupo**, **Estudiante** y **Periodo**. En el módulo docente:
+#### 3. Revisar su Dashboard
 
-- **Docente** muestra solo su nombre.
-- **Grupo** no tiene la opción **Todos**. Muestra sus grupos de dirección, los de su asignación académica o todos, según lo que defina la institución.
-- **Estudiante** muestra al lado del nombre la inicial del estado de la matrícula, por ejemplo **M**.
+El **Dashboard** le muestra, grupo por grupo, lo que ya registró y lo que le falta. Solo funciona si usted es director de grupo; si no lo es, SINAI indica *No eres director de ningún grupo en este calendario.*
 
-Los filtros se conservan al pasar de una sección o pestaña a otra.
+1. En la tarjeta **Alcance**, elija el **Grupo** o **Todos**, y el **Periodo** o **Todos**. Con **Todos** en **Periodo**, solo cuentan los periodos que ya iniciaron.
+2. En la tarjeta **Estado del registro**, revise la pestaña **Resumen**: una tarjeta por cada tarea con su porcentaje, lo **Realizado** y lo **Pendiente**.
+3. Haga clic en **Ver detalle** para abrir la pestaña de la tarea.
 
-#### 4. Seguimiento
+En la pestaña **Seguimiento** verá la lista **Estudiantes con seguimientos pendientes**. Cuando revisa todos los periodos, cada estudiante muestra una marca por periodo: **Con seguimiento**, **Sin seguimiento** o **Periodo sin iniciar**. Las pestañas **Caracterización** y **Valoración** muestran lo que falta por característica y por aspecto.
 
-La sección **Seguimiento** tiene las pestañas **Seguimientos**, **Seguimientos individuales** y, si la institución habilitó el módulo, **Anotaciones disciplinarias**.
+Los botones **Ir a Seguimiento**, **Ir a Caracterización** e **Ir a Valoración** lo llevan a registrar lo pendiente. **Descargar reporte** descarga su reporte de cumplimiento en PDF.
 
-Para registrar un seguimiento:
+<GuideImagePending>
+  **Vista requerida:** Dashboard del docente en la pestaña **Seguimiento**, con la lista **Estudiantes con seguimientos pendientes** y las marcas por periodo. Servirá para reconocer qué estudiantes le faltan. Archivo sugerido: `docente-dashboard-pendientes.jpg`. Use estudiantes de prueba.
+</GuideImagePending>
 
-1. En la pestaña **Seguimientos**, seleccione el **Grupo** y el **Estudiante**.
-2. Haga clic en **Agregar anotación**.
-3. En la ventana **Crear seguimiento**, escriba el texto en **Seguimiento** y revise el **Periodo**, la **Fecha** y el tipo.
-4. Complete los campos personalizados de la institución. Los que tienen asterisco son obligatorios.
-5. Si lo necesita, agregue las firmas del docente, del estudiante y del acudiente.
-6. Haga clic en **Agregar**.
+#### 4. Registrar un seguimiento
 
-<GuideImageTrigger src="/images/guides/docente-nueva-version-ficha-observador/crear-seguimiento.webp" alt="Ventana Crear seguimiento con el texto, el periodo, la fecha, el tipo, un campo personalizado y la firma del docente">
-  Ver ejemplo
-</GuideImageTrigger>
+1. En el menú, haga clic en **Seguimiento**.
+2. En la pestaña **Seguimientos**, elija el **Grupo** y el **Estudiante**.
+3. Haga clic en **Agregar anotación**. Se abre la ventana **Crear seguimiento**.
+4. Revise el **Periodo**. SINAI propone el primer periodo del grupo, no el actual: cámbielo si es necesario.
+5. Revise la **Fecha**, que no puede ser posterior a hoy, y el **Tipo de seguimiento**.
+6. Escriba la **Descripción**: qué pasó, qué se hizo y qué se acordó. Debe tener al menos 3 caracteres.
+7. Si aparece la pestaña **Información adicional**, complete los campos. Los que tienen asterisco son obligatorios.
+8. Si lo necesita, abra la pestaña **Firmas** y registre las firmas.
+9. Haga clic en **Agregar seguimiento**.
 
-Cada seguimiento muestra si las firmas del **Docente**, el **Estudiante** y el **Acudiente** están **Firmado** o **Pendiente**, y tiene los botones **Editar** y **Eliminar**. **Descargar PDF** descarga los seguimientos del estudiante o, con **Estudiante** en **Todos**, los del grupo.
+SINAI muestra *Se creo correctamente*. Si falta algo, la ventana indica *Revisa los campos marcados* y abre la pestaña con el error.
 
-El detalle de la ventana, las firmas, las descargas y los mensajes está en [Seguimientos del observador](/docs/administrativo/gestion-de-estudiantes/seguimiento-a-estudiantes/observador-del-estudiante/seguimientos).
+**Insertar anotaciones**, junto a la descripción, copia en ella el texto de las anotaciones disciplinarias del estudiante: marque las que quiere y haga clic en **Agregar al seguimiento**.
 
-#### 5. Caracterización
+**Las firmas.** Las firmas son opcionales y puede registrarlas después. En la pestaña **Firmas** hay tres tarjetas: la suya (**Firma del usuario**), la del estudiante y la del acudiente.
 
-La sección **Caracterización** tiene tres pestañas:
+- **Dibujar** abre un recuadro para firmar con el mouse, el dedo o un lápiz óptico. **Usar firma** la pone en la tarjeta.
+- **Guardada**, solo en su tarjeta, usa una de sus firmas digitales registradas.
+- La **X** sobre la imagen quita la firma.
 
-- **Caracterización adicional:** registra un aspecto de una característica para todos los estudiantes del grupo.
-- **Caracterización individual:** registra todos los aspectos para un solo estudiante.
-- **Reportes:** resume cuántos estudiantes tienen cada valoración en un aspecto, con un gráfico.
+Las firmas quedan guardadas cuando hace clic en **Agregar seguimiento** o **Guardar**.
 
-Para registrar la caracterización del grupo:
+<GuideImagePending>
+  **Vista requerida:** ventana **Crear seguimiento** desde el módulo docente, en la pestaña **Seguimiento**, con **Periodo**, **Fecha**, **Tipo de seguimiento**, **Descripción** y el botón **Insertar anotaciones**. Servirá para reconocer los campos obligatorios. Archivo sugerido: `docente-crear-seguimiento.jpg`. Use un estudiante de prueba.
+</GuideImagePending>
 
-1. En **Caracterización adicional**, seleccione el **Grupo**, la **Características** y el **Aspecto**.
-2. En la fila de cada estudiante, elija la valoración y, si lo necesita, escriba la **Observación**.
+#### 5. Editar, eliminar y descargar seguimientos
 
-<GuideImageTrigger src="/images/guides/docente-nueva-version-ficha-observador/caracterizacion-adicional.webp" alt="Pestaña Caracterización adicional con grupo, característica y aspecto elegidos y la lista de estudiantes">
-  Ver ejemplo
-</GuideImageTrigger>
+Cada seguimiento aparece como una tarjeta con el estudiante, el tipo, el periodo, la fecha, quién lo registró y el estado de las firmas. En la pestaña verá los seguimientos de sus grupos, también los que registraron otros usuarios.
 
-SINAI guarda cada valoración al elegirla y cada observación al salir del campo; no hay botón **Guardar**. **Autollenar** aplica la misma valoración u observación a los estudiantes marcados.
+- **Editar** abre el seguimiento para leer la descripción completa, corregirlo o completar las firmas. Haga clic en **Guardar** para conservar los cambios. Dentro de esa ventana, **Descargar PDF** descarga el seguimiento con sus firmas.
+- **Eliminar** pide confirmación. La eliminación no se puede deshacer y borra también las firmas dibujadas en ese seguimiento.
+- **Descargar PDF**, arriba de la lista, descarga el informe del estudiante elegido. Con **Estudiante** en **Todos**, puede elegir **Un PDF por estudiante**, que entrega un ZIP, o **PDF consolidado**.
 
-El detalle está en [Caracterización](/docs/administrativo/gestion-de-estudiantes/seguimiento-a-estudiantes/observador-del-estudiante/caracterizacion).
+<GuideCallout type="warning">
+  Al editar, el periodo del seguimiento no cambia aunque elija otro en la lista. Si lo registró en un periodo equivocado, elimínelo y regístrelo de nuevo.
+</GuideCallout>
 
-#### 6. Valoración
+#### 6. Revisar el avance y las anotaciones de sus grupos
 
-La sección **Valoración** tiene dos pestañas:
+- **Reporte de avance**, en la sección **Seguimiento**, muestra cuántos de sus estudiantes tienen al menos un seguimiento en cada periodo. Puede filtrar por **Periodo**, **Nivel** y **Grado**, ordenar la tabla por cualquier columna, **Exportar** a Excel y **Descargar reporte** en PDF.
+- **Anotaciones disciplinarias**, si la institución usa ese módulo, muestra solo las anotaciones que usted registró. Es de consulta: **Ver detalle** abre la anotación completa.
 
-- **Valoración individual:** todos los aspectos y criterios de un estudiante.
-- **Valoración por grupo:** cada criterio con la lista de estudiantes del grupo.
+#### 7. Registrar la caracterización
 
-Para valorar:
+En **Caracterización**, la pestaña **Caracterización por grupo** muestra una planilla: cada fila es un estudiante y cada columna, un aspecto de la característica elegida.
 
-1. Seleccione el **Calendario**, el **Grupo**, el **Estudiante**, si está en **Valoración individual**, y el **Periodo**.
-2. En cada criterio, elija la valoración en la lista del periodo.
+1. Elija el **Grupo** y la **Característica**.
+2. En la celda de cada estudiante, elija la opción. Se guarda al elegirla.
+3. Para escribir una observación, haga clic en el botón de comentario de la celda, escriba el texto y haga clic en **Guardar**.
 
-<GuideImageTrigger src="/images/guides/docente-nueva-version-ficha-observador/valoracion-individual.webp" alt="Pestaña Valoración individual con calendario, docente, grupo, estudiante y periodo, y los criterios de un aspecto">
-  Ver ejemplo
-</GuideImageTrigger>
+Para llenar varios estudiantes a la vez, márquelos, haga clic en **Autollenar**, asigne las opciones de los aspectos que quiere llenar y haga clic en **Aplicar**. Con **Conservar** solo se completan las celdas vacías; con **Sobrescribir** se reemplaza lo que ya estaba.
 
-La valoración se guarda al elegirla. Para dar la misma valoración a varios criterios o estudiantes, márquelos y use **Autollenar**: en la ventana **Autollenar Periodo**, elija el periodo y la valoración.
+**Importar** trae al grupo la caracterización que sus estudiantes tenían en otro año. Revise la vista previa antes de hacer clic en **Importar**.
 
-El detalle está en [Valoración del observador](/docs/administrativo/gestion-de-estudiantes/seguimiento-a-estudiantes/observador-del-estudiante/valoracion).
+En la pestaña **Caracterización individual** registra todos los aspectos de un estudiante: elija la opción en **Valoración** y escriba la **Observación**, que se guarda al salir del campo. **Copiar** y **Pegar** pasan la caracterización de un estudiante a otro; **Pegar** deja al estudiante de destino igual al de origen.
 
-#### 7. Informes
+Las pestañas **Reporte de avance** y **Análisis por características** muestran cuánto ha registrado y cómo se reparten sus estudiantes en cada aspecto.
 
-La sección **Informes** tiene dos pestañas:
+#### 8. Registrar la valoración
 
-- **Ficha individual del estudiante:** la hoja de vida del estudiante en el observador, en Word o en PDF. En **Contenido opcional del reporte** puede incluir la caracterización adicional, la caracterización PIAR y la valoración periódica.
-- **Seguimiento de los docentes:** el informe de los seguimientos que usted registró, filtrado por grupo, estudiante, periodo y tipo de seguimiento.
+En **Valoración**, la pestaña **Valoración por grupo** muestra los estudiantes y los criterios de un aspecto en un periodo.
 
-<GuideImageTrigger src="/images/guides/docente-nueva-version-ficha-observador/informes.webp" alt="Pestaña Ficha individual del estudiante con docente, grupo, estudiante y el contenido opcional del reporte">
-  Ver ejemplo
-</GuideImageTrigger>
+1. Elija el **Grupo**, el **Periodo** y el **Aspecto**.
+2. En la celda de cada estudiante, elija el desempeño. Se guarda al elegirlo.
 
-Seleccione los filtros y haga clic en **Descargar Word** o en **Descargar PDF**. El detalle está en [Informes del observador](/docs/administrativo/gestion-de-estudiantes/seguimiento-a-estudiantes/observador-del-estudiante/informes).
+Para dar el mismo desempeño a varios estudiantes, márquelos, haga clic en **Autollenar**, elija el **Periodo**, la valoración en **Asignar valoración** y los criterios, y haga clic en **Autollenar**. Esta acción reemplaza lo que ya tuvieran esas celdas y no pide confirmación.
+
+En la pestaña **Valoración individual** valora todos los criterios de un estudiante en todos los periodos. **Copiar** y **Pegar** pasan la valoración de un estudiante a otro. **Descargar PDF** descarga la valoración del estudiante o del grupo completo; en **Valoración por grupo**, **Descargar PDF** descarga la planilla del periodo.
+
+<GuideCallout>
+  Si las celdas de la valoración no le permiten elegir nada, la institución todavía no ha asignado la escala de valoración del año. Consulte con el área administrativa.
+</GuideCallout>
+
+#### 9. Consultar la ficha individual de un estudiante
+
+1. En el menú, haga clic en **Ficha individual**.
+2. Elija el **Grupo** y el **Estudiante**. Solo aparecen los grupos que usted dirige.
+3. Revise las pestañas: **Datos básicos**, **Seguimientos**, **Anotaciones disciplinarias**, **Caracterización**, **Caracterización PIAR** y **Valoración**.
+
+La ficha es de solo consulta. Para descargarla, haga clic en **Descargar ficha**, elija **Estudiante seleccionado** o **Grupo completo**, marque el **Contenido opcional** que quiere incluir y haga clic en **Descargar PDF**.
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="¿Por qué no veo Caracterización o Valoración en el panel?">
-    Esas secciones solo aparecen cuando la institución habilitó los módulos de caracterización y valoración del observador. Consulte con el área administrativa.
+  <GuideFAQItem index="01" question="Mi Dashboard dice que no soy director de ningún grupo. ¿Qué hago?">
+    El Dashboard del docente solo muestra los grupos que usted dirige. Si es director de grupo y ve ese mensaje, consulte con el área administrativa para que revise la dirección de grupo en el calendario.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="¿Por qué no veo la sección Configuración?">
-    La sección **Configuración** no se muestra al rol docente. Los tipos de seguimiento, los campos personalizados, la escala y los aspectos y criterios los define el área administrativa.
+  <GuideFAQItem index="02" question="¿Por qué no veo Caracterización o Valoración en el menú?">
+    Esas opciones solo aparecen cuando la institución habilitó esos módulos del Observador. Consulte con el área administrativa.
   </GuideFAQItem>
-  <GuideFAQItem index="03" question="¿Por qué la lista Docente solo tiene mi nombre?">
-    En el módulo docente, los seguimientos, la caracterización, la valoración y los informes se trabajan con su usuario. La lista no tiene la opción **Todos**.
+  <GuideFAQItem index="03" question="¿Por qué no aparece un grupo?">
+    La institución define si usted ve los grupos que dirige, los de su asignación académica o todos. En el **Dashboard** y en la **Ficha individual** solo aparecen los grupos que dirige.
   </GuideFAQItem>
-  <GuideFAQItem index="04" question="¿Por qué no aparece un grupo?">
-    La institución define si el docente ve sus grupos de dirección, los de su asignación académica o todos los grupos. Si le falta un grupo, consulte con el área administrativa.
+  <GuideFAQItem index="04" question="¿Tengo que guardar la caracterización y la valoración?">
+    No. Cada opción y cada desempeño se guardan en el momento en que los elige. Los seguimientos, en cambio, se guardan con **Agregar seguimiento** o **Guardar** en su ventana.
   </GuideFAQItem>
-  <GuideFAQItem index="05" question="¿Tengo que guardar la caracterización y la valoración?">
-    No. Cada valoración se guarda en el momento en que la elige, y cada observación de la caracterización se guarda al salir del campo. Los seguimientos, en cambio, se guardan con **Agregar** o **Guardar** en su ventana.
+  <GuideFAQItem index="05" question="¿Por qué el botón Agregar anotación está desactivado?">
+    Debe elegir un grupo y un estudiante concretos. Con **Estudiante** en **Todos**, el botón no se habilita.
   </GuideFAQItem>
-  <GuideFAQItem index="06" question="Oculté el panel de opciones. ¿Cómo lo vuelvo a mostrar?">
-    Haga clic en el botón de tres líneas, a la izquierda del título de la sección.
+  <GuideFAQItem index="06" question="¿Dónde quedaron los Informes?">
+    La ficha del estudiante se consulta y se descarga en **Ficha individual**. Su avance y su reporte de cumplimiento están en su **Dashboard**.
+  </GuideFAQItem>
+  <GuideFAQItem index="07" question="Oculté el menú de opciones. ¿Cómo lo vuelvo a mostrar?">
+    Haga clic en el botón de tres líneas, a la izquierda del título de la pantalla.
   </GuideFAQItem>
 </GuideFAQ>
 

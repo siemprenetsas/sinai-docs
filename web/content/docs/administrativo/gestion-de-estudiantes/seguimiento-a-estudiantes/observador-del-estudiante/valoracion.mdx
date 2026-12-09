@@ -1,140 +1,194 @@
 ---
 title: "Valoración del observador"
-description: "Valore por periodo los aspectos y criterios del observador para un estudiante o para todo el grupo, use el autollenado y descargue el reporte en PDF."
+description: "Valore por periodo los criterios del observador para todo el grupo o para un estudiante, use el autollenado y la copia entre estudiantes, descargue los PDF y revise el avance del registro."
 guide: true
 wordpressId: 29557
 legacyUrl: "https://ayudasinai.siempre.net.co/docs/valoracion-individual-y-grupo/"
-lastModified: "2026-10-30"
-lastReviewed: "2026-10-30"
+lastModified: "2026-12-09"
+lastReviewed: "2026-12-09"
 ---
 
 ## Video tutorial
 
 <GuideVideoPending>
-  - Valoración individual y por grupo en la ficha observador renovada. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Valorar los criterios de un grupo en la planilla y usar el autollenado. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Valorar a un estudiante en todos los periodos y copiar su valoración a otro. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Revisar el reporte de avance de la valoración y descargar sus informes. Falta el identificador de YouTube y, si existe, la URL de Odysee.
 </GuideVideoPending>
 
 ## Guía paso a paso
 
 ### 1. ¿Qué es Valoración?
 
-**Valoración** es la sección de la ficha observador renovada donde se califica, periodo a periodo, cada criterio de los aspectos que definió la institución. La valoración se elige de la escala configurada para el observador.
+La **valoración** del observador mide, periodo a periodo, el comportamiento y la actitud del estudiante frente a lo que la institución definió. Se organiza así:
 
-Ingrese a **Seguimiento → Observador**. En el panel **Opciones** de la izquierda, seleccione **Valoración**.
+- **Aspecto:** un tema amplio, por ejemplo *Responsabilidad*.
+- **Criterio:** cada conducta que se valora dentro de un aspecto, por ejemplo *Cumple con sus compromisos*.
+- **Escala:** los desempeños con los que se valora cada criterio, por ejemplo *Siempre*, *Casi siempre* o *Nunca*. Cada desempeño tiene un color.
 
-<GuideImageTrigger src="/images/guides/observador-valoracion/valoracion-individual.webp" alt="Pestaña Valoración individual con calendario, docente, grupo, estudiante y periodo, y los criterios de un aspecto">
-  Ver ejemplo
-</GuideImageTrigger>
+La escala, los aspectos y los criterios se definen por calendario en **Configuración → Valoración**. La sección **Valoración** solo aparece en el menú si el módulo está habilitado en **Configuración → Módulos**.
 
-La pantalla tiene dos pestañas:
+La sección tiene tres pestañas:
 
-- **Valoración individual:** todos los aspectos y criterios de un estudiante.
-- **Valoración por grupo:** cada criterio con la lista de estudiantes del grupo.
+- **Valoración por grupo:** una planilla con los estudiantes del grupo y los criterios de un aspecto, en un periodo.
+- **Valoración individual:** todos los aspectos y criterios de un estudiante, en todos los periodos.
+- **Reporte de avance:** cuánto se ha valorado por grupo y por aspecto.
 
-<GuideCallout>
-  **Valoración** solo aparece en el panel **Opciones** si el módulo **Valoración** está habilitado en **Configuración → Módulos**. Antes de valorar, la institución debe definir la escala en **Configuración → Escala** y los aspectos y criterios en **Configuración → Aspectos y criterios**.
-</GuideCallout>
+Todas trabajan con el calendario seleccionado en SINAI; no hay filtro de calendario.
 
-#### 2. Filtros
+Ingrese a **Seguimiento → Observador** y, en el menú de opciones, haga clic en **Valoración**, dentro del bloque **Ficha observador**.
+
+<GuideImagePending>
+  **Vista requerida:** sección **Valoración** en la pestaña **Valoración por grupo**, con los filtros **Sede**, **Grupo**, **Periodo** y **Aspecto**, la barra de progreso por aspecto, los botones **Autollenar** y **Descargar PDF**, y la planilla con algunos desempeños registrados en color. La captura ayudará a reconocer la planilla. Archivo sugerido: `valoracion-por-grupo.jpg`. Evite fotos y nombres reales de estudiantes.
+</GuideImagePending>
+
+#### 2. Valorar a todo el grupo
+
+Abra la pestaña **Valoración por grupo** y elija los filtros:
 
 <GuideDataTable>
 
 | Filtro | Qué define |
 | --- | --- |
-| **Calendario** | Año cuyas valoraciones se consultan y se guardan. La lista inicia en el primer año disponible; seleccione el año en que trabaja. |
-| **Docente** | Docente cuyos grupos aparecen en **Grupo**. |
-| **Grupo** | Grupo del estudiante o del grupo que se valora. |
-| **Estudiante** | Solo en **Valoración individual**. Estudiante que se valora. |
-| **Periodo** | Último periodo que se muestra. Si elige el segundo, la pantalla muestra una columna para el primero y otra para el segundo. |
+| **Sede** | Sede de los grupos que aparecen en **Grupo**. **Todas** muestra los grupos de todas las sedes. No se muestra al docente. |
+| **Grupo** | Grupo que se valora. No tiene la opción **Todos**. |
+| **Periodo** | Periodo que se valora en la planilla. Solo se edita este periodo. |
+| **Aspecto** | Aspecto cuyos criterios aparecen como columnas. Debajo de cada opción se ve qué porcentaje lleva valorado. |
 
 </GuideDataTable>
 
+La barra de progreso muestra un botón por aspecto con su porcentaje en el periodo elegido. Al pasar el mouse se ven las valoraciones registradas, los estudiantes completos y el estado: **Sin iniciar**, **Avance bajo** (menos del 50 %), **En curso** o **Completo**. Haga clic en un aspecto de la barra para abrirlo en la planilla.
+
+En la planilla, cada fila es un estudiante y cada columna, un criterio del aspecto. Junto al nombre se ve cuántos criterios tiene valorados, por ejemplo **4/6 valorados**.
+
+1. Elija el **Grupo**, el **Periodo** y el **Aspecto**.
+2. En la celda de cada estudiante, elija el desempeño. La opción **—** deja la celda sin valoración.
+
+Cada desempeño se guarda en el momento en que lo elige; no hay un botón **Guardar**. Mientras se guarda, la celda muestra un indicador de carga. Al pasar el mouse por una celda se ve también lo que el estudiante obtuvo en los periodos anteriores.
+
+La planilla incluye a todos los estudiantes con matrícula en el grupo, ordenados por apellidos.
+
+#### 3. Autollenar varios estudiantes
+
+**Autollenar** asigna el mismo desempeño a varios estudiantes en varios criterios del aspecto elegido.
+
+1. Marque los estudiantes con la casilla de cada fila o haciendo clic en su nombre. La casilla del encabezado marca a todos. **Quitar selección** desmarca a todos.
+2. Haga clic en **Autollenar**.
+3. En la ventana **Autollenar Periodo**, elija el **Periodo**. Solo aparecen los periodos hasta el que eligió en el filtro.
+4. En **Asignar valoración**, elija el desempeño.
+5. En **Criterios de** el aspecto, deje marcados los criterios que quiere llenar. **Marcar todos** y **Quitar todos** ayudan a cambiar la selección.
+6. Revise el resumen, que indica a cuántos estudiantes, criterios y celdas se asignará el desempeño, y haga clic en **Autollenar**.
+
 <GuideCallout type="warning">
-  Los grupos, los estudiantes y los periodos son los del calendario seleccionado en la parte superior de SINAI, pero las valoraciones se guardan en el año de la lista **Calendario**. Verifique que los dos coincidan antes de valorar.
+  **Autollenar** reemplaza el desempeño que ya tuvieran esas celdas y no pide confirmación. Revise el resumen antes de aplicarlo.
 </GuideCallout>
 
-#### 3. Valoración individual
+<GuideImagePending>
+  **Vista requerida:** ventana **Autollenar Periodo** con el periodo, el desempeño elegido en **Asignar valoración**, la lista de criterios marcados y el resumen de estudiantes y celdas. Servirá para reconocer qué se va a reemplazar. Archivo sugerido: `valoracion-autollenar-grupo.jpg`.
+</GuideImagePending>
 
-1. Abra la pestaña **Valoración individual**.
-2. Seleccione el **Calendario**, el **Docente**, el **Grupo**, el **Estudiante** y el **Periodo**.
-3. En cada criterio, elija la valoración en la lista del periodo.
+#### 4. Descargar la planilla del grupo
 
-Cada aspecto muestra su nombre, la cantidad de criterios y los periodos visibles. Debajo, cada criterio tiene una lista por periodo con los niveles de la escala. **Seleccione una opción** deja el criterio sin valoración en ese periodo.
+En **Valoración por grupo**, **Descargar PDF** genera la **Planilla de valoración** del grupo en el periodo elegido. El PDF incluye todos los aspectos, no solo el que está viendo, con la abreviatura del desempeño en cada celda, la lista numerada de aspectos y criterios, el cuadro de equivalencias de la escala y la firma del director de grupo.
 
-<GuideCallout>
-  La valoración se guarda en el momento en que la elige; no hay botón **Guardar**. Mientras se guarda, la lista muestra un indicador de carga.
+Si falta el periodo, SINAI muestra *Debe seleccionar grupo y periodo para descargar el reporte*.
+
+#### 5. Valorar a un estudiante
+
+Abra la pestaña **Valoración individual** y elija la **Sede**, el **Grupo** y el **Estudiante**. Debajo de cada nombre se ve el estado de la matrícula. Las flechas a los lados del nombre pasan al estudiante anterior o al siguiente, y el botón con la foto abre la ventana **Estudiante**, con su estado, su grupo, su posición y el avance de la valoración en cada periodo.
+
+La tabla muestra cada aspecto con sus criterios y una columna por cada periodo del grupo. Cada aspecto indica, por periodo, cuántos criterios tiene valorados, y se puede contraer o expandir.
+
+1. Elija el estudiante.
+2. En la columna del periodo, elija el desempeño de cada criterio. **Sin valorar** deja la celda vacía.
+
+Cada desempeño se guarda al elegirlo y puede editar cualquier periodo del grupo. La lista **Estudiante** respeta la opción **Mostrar solo estudiantes matriculados** de **Configuración → Seguimientos → Opciones**.
+
+Para dar el mismo desempeño a varios criterios del estudiante:
+
+1. Marque los criterios. La casilla de un aspecto marca todos sus criterios y la del encabezado marca todos. También puede hacer clic en la fila del criterio o presionar Enter o la barra espaciadora sobre ella.
+2. Haga clic en **Autollenar**.
+3. En la ventana **Autollenar**, elija el **Periodo** y la **Valoración**, y haga clic en **Autollenar**.
+
+Si falta el periodo o el desempeño, SINAI muestra *Seleccione el periodo y la valoración*.
+
+<GuideImagePending>
+  **Vista requerida:** pestaña **Valoración individual** con un estudiante elegido, los botones **Copiar**, **Pegar**, **Autollenar** y **Descargar PDF**, y la tabla con un aspecto expandido, sus criterios y las columnas de los periodos. Servirá para reconocer la valoración uno a uno. Archivo sugerido: `valoracion-individual.jpg`. Use un estudiante de prueba.
+</GuideImagePending>
+
+#### 6. Copiar la valoración de un estudiante a otro
+
+1. Elija el estudiante de origen y haga clic en **Copiar**. SINAI muestra *Se copió la valoración de* seguido del nombre y deja visible un recuadro **Copiado**.
+2. Pase al estudiante de destino.
+3. Haga clic en **Pegar**.
+4. Si el estudiante de destino ya tiene valoraciones, SINAI pregunta en **Sobrescribir valoración** si quiere reemplazarlas en todos los periodos. Haga clic en **Sobrescribir** para continuar. La casilla **No volver a preguntar en este grupo** evita la pregunta mientras siga en ese grupo.
+
+Al terminar, SINAI muestra *Se pegó en* seguido del destino y el origen. La **X** del recuadro **Copiado** descarta lo copiado.
+
+<GuideCallout type="warning">
+  **Pegar** deja al estudiante de destino igual al de origen en todos los periodos: también borra los desempeños que el estudiante de origen no tenía.
 </GuideCallout>
 
-#### 4. Autollenar una valoración
+#### 7. Descargar la valoración de un estudiante o del grupo
 
-Use **Autollenar** cuando varios criterios llevan la misma valoración.
+En **Valoración individual**, **Descargar PDF** abre la ventana **Descargar reporte de valoración**. El reporte incluye todos los aspectos y criterios en todos los periodos del grupo.
 
-1. Marque los criterios. La casilla del aspecto marca todos sus criterios y **Seleccionar todos** marca los de todos los aspectos. A la derecha se ve cuántos criterios hay seleccionados.
-2. Haga clic en **Autollenar**.
-3. En la ventana **Autollenar Periodo**, elija el **Periodo**. Solo aparecen los periodos hasta el seleccionado en el filtro.
-4. En **Asignar Valoración:**, elija el nivel de la escala.
-5. Haga clic en **Autollenar**.
-
-SINAI aplica la valoración a los criterios marcados en ese periodo y la guarda. Si no marcó criterios, el aviso es **Debe seleccionar al menos un criterio para autollenar**.
-
-#### 5. Valoración por grupo
-
-1. Abra la pestaña **Valoración por grupo**.
-2. Seleccione el **Calendario**, el **Docente**, el **Grupo** y el **Periodo**.
-3. En cada criterio, elija la valoración de cada estudiante en la lista del periodo.
-
-<GuideImageTrigger src="/images/guides/observador-valoracion/valoracion-grupo.webp" alt="Pestaña Valoración por grupo con un criterio y la lista de estudiantes del grupo">
-  Ver ejemplo
-</GuideImageTrigger>
-
-Cada criterio indica cuántos estudiantes tiene. Cada estudiante aparece con su foto, su nombre, su código y una lista por periodo. Igual que en la valoración individual, la valoración se guarda al elegirla.
-
-Para autollenar en el grupo:
-
-1. Marque los estudiantes. La casilla del criterio marca todos sus estudiantes, la del aspecto marca los de todos sus criterios y **Seleccionar todos** marca la lista completa.
-2. Haga clic en **Autollenar**.
-3. En **Autollenar Periodo**, elija el **Periodo** y la valoración en **Asignar Valoración:**.
-4. Haga clic en **Autollenar**.
-
-Si no marcó estudiantes, el aviso es **Debe seleccionar al menos un estudiante para autollenar**.
-
-#### 6. Descargar el reporte de valoración
-
-En **Valoración individual**:
-
-1. Haga clic en **Descargar PDF**.
-2. En la ventana **Descargar reporte de valoración**, elija:
-   - **Estudiante seleccionado:** genera el PDF solo para el estudiante actual del filtro.
+1. Elija una opción:
+   - **Estudiante seleccionado:** genera el PDF solo para el estudiante del filtro.
    - **Grupo completo:** genera un PDF con una hoja por cada estudiante del grupo.
-3. Haga clic en **Descargar PDF**.
+2. Haga clic en **Descargar PDF**.
 
-<GuideImageTrigger src="/images/guides/observador-valoracion/descargar-reporte-valoracion.webp" alt="Ventana Descargar reporte de valoración con las opciones Estudiante seleccionado y Grupo completo">
-  Ver ejemplo
-</GuideImageTrigger>
+El documento se titula **Valoración periódica** y muestra el nombre completo del desempeño en cada periodo. Si el grupo no tiene periodos, SINAI muestra *Debe seleccionar un grupo con periodos para descargar el reporte*.
 
-El reporte incluye todos los aspectos y criterios desde el periodo 1 hasta el periodo seleccionado. En **Valoración por grupo**, **Descargar PDF** descarga de inmediato el reporte de todo el grupo.
+Mientras genera cualquier PDF, SINAI muestra *Descargando... Esto puede tardar varios segundos o minutos*. Si falla, el aviso es *Se ha presentado un error al intentar descargar*.
 
-Si falta un filtro, SINAI muestra **Debe seleccionar calendario, grupo y periodo para descargar el reporte**. Mientras genera el archivo, el aviso es **Descargando... Esto puede tardar varios segundos o minutos**; si falla, **Se ha presentado un error al intentar descargar**.
+#### 8. Revisar el reporte de avance
+
+La pestaña **Reporte de avance** compara los desempeños registrados en un periodo con los posibles: estudiantes por criterios. Solo cuentan los desempeños registrados en el grupo del estudiante y que pertenecen a la escala configurada.
+
+Los filtros son **Periodo**, **Sede** (solo si los grupos están en más de una sede), **Nivel**, **Grado** y **Director de grupo**, que no aparece para el docente. Funcionan en cascada y una línea bajo ellos resume cuántos grupos incluye el reporte.
+
+<GuideDataTable>
+
+| Bloque | Qué muestra |
+| --- | --- |
+| **Estudiantes** | Total de estudiantes y en cuántos grupos. |
+| **Avance del registro** | Porcentaje de valoraciones registradas sobre las posibles en el periodo. |
+| **Valoración completa** | Porcentaje de estudiantes con todos los criterios valorados. |
+| **Grupos completos** | Grupos completos, y cuántos están sin iniciar o con avance bajo. |
+| **Avance por aspecto** | Una barra por aspecto con sus valoraciones y estudiantes completos. |
+| **Avance por grupo** | Tabla con **Grupo**, **Estudiantes**, **Avance**, **Completos**, una columna por aspecto y **Estado**. Haga clic en el título de una columna para ordenar. |
+
+</GuideDataTable>
+
+Los estados son **Sin iniciar**, **Avance bajo** (menos del 50 %), **En curso** y **Completo**. El porcentaje se redondea hacia abajo, así que solo se ve 100 % cuando no falta ninguna valoración.
+
+**Exportar**, en el bloque **Avance por grupo**, descarga la tabla en Excel. **Descargar reporte** descarga en PDF el reporte de los grupos filtrados en el periodo elegido.
+
+Si no hay información, el reporte indica, según el caso, *No tienes grupos disponibles en este calendario.*, *No hay periodos configurados en este calendario.*, *Selecciona un periodo para ver el avance.* o que no hay aspectos con criterios configurados.
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
-  <GuideFAQItem index="01" question="No veo Valoración en el panel Opciones. ¿Por qué?">
-    La sección aparece cuando el módulo **Valoración** está habilitado en **Configuración → Módulos** del observador.
+  <GuideFAQItem index="01" question="¿Por qué no aparece Valoración en el menú?">
+    La sección solo se muestra cuando el módulo **Valoración** está habilitado. Un directivo o administrativo debe marcarlo en **Configuración → Módulos** y hacer clic en **Guardar**.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="Las listas de los criterios solo muestran «Seleccione una opción». ¿Qué falta?">
-    Falta la escala de valoración del observador para el calendario. Defínala en **Configuración → Escala**; sus niveles son los que aparecen en las listas.
+  <GuideFAQItem index="02" question="Las celdas de la planilla están bloqueadas. ¿Qué falta?">
+    El calendario no tiene una escala de valoración guardada. Elíjala y guárdela en **Configuración → Valoración → Escala de valoración**.
   </GuideFAQItem>
-  <GuideFAQItem index="03" question="No aparecen aspectos ni criterios. ¿Dónde se crean?">
-    En **Configuración → Aspectos y criterios** del observador. Si la pantalla muestra **No hay datos disponibles**, revise también que el **Calendario** sea el año en que trabaja.
+  <GuideFAQItem index="03" question="La planilla dice «No hay aspectos configurados para la valoración». ¿Qué hago?">
+    Cree los aspectos y criterios del calendario, o genere los predeterminados, en **Configuración → Valoración → Aspectos y criterios**.
   </GuideFAQItem>
-  <GuideFAQItem index="04" question="¿Tengo que guardar después de elegir una valoración?">
-    No. Cada valoración se guarda en el momento en que la elige. El **Autollenar** también guarda al aplicar la valoración.
+  <GuideFAQItem index="04" question="¿Tengo que guardar la valoración?">
+    No. Cada desempeño se guarda en el momento en que lo elige, tanto en la planilla del grupo como en la valoración individual.
   </GuideFAQItem>
-  <GuideFAQItem index="05" question="¿Por qué solo veo algunos periodos?">
-    La pantalla muestra los periodos desde el primero hasta el que eligió en **Periodo**. Para valorar un periodo posterior, cámbielo en el filtro.
+  <GuideFAQItem index="05" question="¿Puedo valorar un periodo anterior?">
+    Sí. En **Valoración por grupo**, elija ese periodo en el filtro. En **Valoración individual**, todos los periodos del grupo se pueden editar.
   </GuideFAQItem>
-  <GuideFAQItem index="06" question="¿Cómo descargo la valoración de todo el grupo?">
-    En **Valoración individual**, haga clic en **Descargar PDF** y elija **Grupo completo**: el PDF trae una hoja por estudiante. En **Valoración por grupo**, **Descargar PDF** descarga directamente el reporte del grupo.
+  <GuideFAQItem index="06" question="¿Por qué el PDF del grupo trae aspectos que no estaba viendo?">
+    La **Planilla de valoración** incluye siempre todos los aspectos del periodo elegido, aunque en pantalla haya filtrado uno.
+  </GuideFAQItem>
+  <GuideFAQItem index="07" question="¿El autollenado pide confirmación?">
+    No. Reemplaza los desempeños de las celdas elegidas en cuanto hace clic en **Autollenar**. Revise el resumen de la ventana antes de aplicarlo.
   </GuideFAQItem>
 </GuideFAQ>
