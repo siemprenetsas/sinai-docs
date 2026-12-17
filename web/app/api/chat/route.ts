@@ -20,6 +20,8 @@ import {
   withChatTrace,
   type ChatTrace,
 } from '@/lib/chat-telemetry';
+import { checkChatRateLimit } from '@/lib/chat-rate-limit';
+import { readChatRequest } from '@/lib/chat-request';
 import { flushLangfuse } from '@/lib/langfuse';
 import type { ChatUIMessage, SearchTool } from '../../../components/ai/search';
 
@@ -75,8 +77,13 @@ const systemPrompt = [
 ].join('\n');
 
 export async function POST(req: Request) {
-  const reqJson = await req.json();
-  const messages = (reqJson.messages ?? []) as ChatUIMessage[];
+  const blocked = await checkChatRateLimit(req);
+  if (blocked) return blocked;
+
+  const request = await readChatRequest(req);
+  if (!request.ok) return request.response;
+
+  const { body, messages } = request;
   const activeRole = getActiveRole(messages);
   const activeLocation = getActiveLocation(messages);
   const latestUserText = getLatestUserText(messages);
@@ -86,7 +93,7 @@ export async function POST(req: Request) {
 
   return withChatTrace(
     {
-      telemetry: readTelemetryBody(reqJson),
+      telemetry: readTelemetryBody(body),
       question: latestUserText,
       role: activeRole,
       location: activeLocation,

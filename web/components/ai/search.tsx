@@ -13,6 +13,7 @@ import {
 } from 'react';
 import { flushSync } from 'react-dom';
 import { Loader2, MessageCircleIcon, RefreshCw, SearchIcon, Send, X } from 'lucide-react';
+import { MAX_QUESTION_LENGTH } from '../../lib/chat-limits';
 import { cn } from '../../lib/cn';
 import { buttonVariants } from '../ui/button';
 import { useChat, type UseChatHelpers } from '@ai-sdk/react';
@@ -234,6 +235,7 @@ export function AISearchInput({
         value={input}
         placeholder={isLoading ? 'SINAI está respondiendo…' : 'Escriba una pregunta'}
         autoFocus
+        maxLength={MAX_QUESTION_LENGTH}
         className="p-3"
         disabled={status === 'streaming' || status === 'submitted'}
         onChange={(e) => {
@@ -678,14 +680,6 @@ export function AISearchPanelList({ className, style, ...props }: ComponentProps
         </div>
       ) : (
         <div className="flex flex-col px-3 gap-4">
-          {chat.error && (
-            <div className="p-2 bg-fd-secondary text-fd-secondary-foreground border rounded-lg">
-              <p className="text-xs text-fd-muted-foreground mb-1">
-                No se pudo obtener la respuesta
-              </p>
-              <p className="text-sm">{chat.error.message}</p>
-            </div>
-          )}
           {messages.map((item) => (
             <Message
               key={item.id}
@@ -694,6 +688,14 @@ export function AISearchPanelList({ className, style, ...props }: ComponentProps
               showSearchActivity={activeMessageId === item.id}
             />
           ))}
+          {chat.error && (
+            <div role="alert" className="p-2 bg-fd-secondary text-fd-secondary-foreground border rounded-lg">
+              <p className="text-xs text-fd-muted-foreground mb-1">
+                No se pudo obtener la respuesta
+              </p>
+              <p className="text-sm">{chat.error.message}</p>
+            </div>
+          )}
         </div>
       )}
     </List>
