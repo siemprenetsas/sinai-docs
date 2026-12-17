@@ -373,6 +373,7 @@ const HUBS: Record<string, HubConfig> = {
       card('Registro de calificaciones en línea', 'Registre notas parciales por actividades.', '/docs/docente/registro-de-calificaciones/registro-en-linea', images.teacherGrades, 'Planilla digital de calificaciones', ClipboardCheck),
       card('Calificación definitiva directa', 'Registre la nota definitiva por grupo y asignatura.', '/docs/docente/registro-de-calificaciones/calificacion-definitiva-directa', images.teacherGrades, 'Resultado académico verificado', BadgeCheck),
       card('Planilla Excel', 'Descargue, diligencie y cargue la planilla.', '/docs/docente/registro-de-calificaciones/planilla-excel', images.teacherGrades, 'Hoja de cálculo para calificaciones', FileSpreadsheet),
+      card('Calificaciones Escuela Activa', 'Califique por criterios y actividades en Escuela Activa.', '/docs/docente/registro-de-calificaciones/calificaciones-escuela-activa', '/images/section-hubs/dedicated/docente/registro-de-calificaciones/calificaciones-escuela-activa.webp', 'Planilla de criterios y actividades de Escuela Activa', ClipboardList),
       card('Detallado Individual', 'Consulte el detalle académico de cada estudiante.', '/docs/docente/registro-de-calificaciones/detallado-individual', images.teacherGrades, 'Reporte individual de desempeño', BarChart3),
     ],
   },
@@ -527,6 +528,7 @@ const HUBS: Record<string, HubConfig> = {
     cards: [
       card('Informes', 'Abre o descarga los informes que tu colegio ya publicó.', '/docs/estudiante/resultados-academicos/informes', '/images/section-hubs/dedicated/estudiante/resultados-academicos/informes.webp', 'Informes sobre el escritorio', FileText),
       card('Calificaciones consolidadas', 'Elige el periodo y mira la nota de cada asignatura.', '/docs/estudiante/resultados-academicos/calificaciones-consolidadas', '/images/section-hubs/dedicated/estudiante/resultados-academicos/calificaciones-consolidadas.webp', 'Hoja de notas sobre el escritorio', BarChart3),
+      card('Calificaciones detalladas', 'Mira la nota de cada actividad si tu grupo es de Escuela Activa.', '/docs/estudiante/resultados-academicos/calificaciones-detalladas', '/images/section-hubs/dedicated/estudiante/resultados-academicos/calificaciones-detalladas.webp', 'Lista de actividades con sus notas', ListChecks),
       card('Boletín del periodo', 'Abre el boletín del periodo que quieras consultar.', '/docs/estudiante/resultados-academicos/boletin-del-periodo', '/images/section-hubs/dedicated/estudiante/resultados-academicos/boletin-del-periodo.webp', 'Boletín del periodo en una carpeta', ClipboardList),
       card('Boletín final', 'Abre el boletín con el resultado de todo el año.', '/docs/estudiante/resultados-academicos/boletin-final', '/images/section-hubs/dedicated/estudiante/resultados-academicos/boletin-final.webp', 'Boletín final con un listón', Trophy),
     ],

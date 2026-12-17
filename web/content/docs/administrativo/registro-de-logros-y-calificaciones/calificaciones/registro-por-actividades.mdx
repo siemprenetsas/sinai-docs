@@ -4,8 +4,8 @@ description: "Identifique la planilla de calificaciones de su IE y consulte la g
 guide: true
 wordpressId: 29655
 legacyUrl: "https://ayudasinai.siempre.net.co/docs/registro-de-calificaciones/"
-lastModified: "2026-10-30"
-lastReviewed: "2026-10-30"
+lastModified: "2026-12-16"
+lastReviewed: "2026-12-16"
 ---
 
 En SINAI **coexisten varias planillas** de registro de calificaciones. Elija primero la familia que usa su institución y, si aplica, la variante exacta. Así verá únicamente la documentación correspondiente.
@@ -713,21 +713,43 @@ Con **Escuela Nueva** solo aparecen los grados de transición a quinto. Con **Es
 
 En **Criterios de Desempeño**, seleccione el **Grado** y la **Asignatura**. Los criterios aparecen agrupados por **PERIODO**, con el número de criterios de cada uno.
 
-- Para crear un criterio, haga clic en **Nuevo**. En **Nuevo Criterio de Desempeño**, elija el **Periodo**, escriba el **Criterio de desempeño** y haga clic en **Agregar**.
-- Para corregir un criterio, haga clic sobre él. Se abre **Editar Criterio de Desempeño**, con **Actualizar** y **Eliminar**.
-- Para eliminar varios, márquelos y haga clic en **Eliminar (n)**. SINAI pide confirmar.
+- Para crear un criterio, haga clic en **Nuevo**. El botón requiere un grado y una asignatura seleccionados. En **Nuevo Criterio de Desempeño**, elija el **Periodo**, escriba el **Criterio de desempeño** y haga clic en **Agregar**.
+- Para corregir un criterio, haga clic sobre él. Se abre **Editar Criterio de Desempeño**, con **Actualizar** y **Eliminar**. Puede cambiar el texto, pero no el **Periodo**.
+- Para eliminar varios, márquelos, o marque **Seleccionar todo**, y haga clic en **Eliminar (n)**. SINAI pide confirmar.
+
+<GuideImageTrigger src="/images/guides/registro-por-actividades/escuela-activa-criterios.webp" alt="Criterios de Desempeño de un grado y una asignatura, agrupados por periodo, con la casilla Seleccionar todo">
+  Ver ejemplo
+</GuideImageTrigger>
 
 Cada asignatura admite hasta 15 criterios por grado y periodo. Si intenta agregar otro, SINAI muestra «Se ha alcanzado el limite maximo de 15 criterios para este periodo». Un criterio que ya tiene actividades en algún grupo no se elimina.
 
 #### 3. Generar los criterios predeterminados
 
-Si el grado y la asignatura no tienen criterios, aparece **Generar (Predeterminados)**. Se abre **Generar Criterios Predeterminados por Grado**.
+SINAI tiene criterios predeterminados que puede cargar de dos formas. Ninguna duplica los criterios que ya existen.
+
+**Para uno o varios grados**
+
+Haga clic en **Generar (Predeterminados)**, en la parte superior. Se abre **Generar Criterios Predeterminados por Grado**.
 
 1. En **Grados**, seleccione uno o varios grados.
 2. En **Mapeo de Asignaturas**, asocie cada asignatura **Fundamental** con la asignatura de la **Institución** que recibirá sus criterios.
 3. Haga clic en **Generar Criterios**.
 
-SINAI muestra, por ejemplo, «12 criterios cargados exitosamente». No duplica los criterios que ya existen. Si el grado no tiene grupos de Escuela Activa, avisa «El grado seleccionado no tiene grupos de Escuela Activa configurados…».
+SINAI muestra, por ejemplo, «12 criterios cargados exitosamente».
+
+<GuideImageTrigger src="/images/guides/registro-por-actividades/escuela-activa-generar-por-grado.webp" alt="Ventana Generar Criterios Predeterminados por Grado con la lista de grados y el mapeo de asignaturas">
+  Ver ejemplo
+</GuideImageTrigger>
+
+**Para el grado y la asignatura seleccionados**
+
+Si todavía no hay criterios, aparece **Generar predeterminados** en el centro de la pantalla. Haga clic en él, elija la **Asignatura fundamental** de la que se toman los criterios y haga clic en **Generar**.
+
+<GuideImageTrigger src="/images/guides/registro-por-actividades/escuela-activa-sin-criterios.webp" alt="Criterios de Desempeño sin criterios registrados y el botón Generar predeterminados">
+  Ver ejemplo
+</GuideImageTrigger>
+
+Si el grado no tiene grupos de Escuela Activa, avisa «El grado seleccionado no tiene grupos de Escuela Activa configurados…».
 
 #### 4. Configurar las actividades predeterminadas
 
@@ -739,13 +761,17 @@ Con un grado seleccionado, haga clic en **Actividades predeterminadas**. Se abre
 
 La insignia **Predeterminada** indica que rige la lista general de SINAI; **Calendario**, que la institución configuró su propia lista para el calendario. Si elimina todas las actividades, vuelve a regir la lista general.
 
+<GuideImageTrigger src="/images/guides/registro-por-actividades/escuela-activa-actividades-predeterminadas.webp" alt="Ventana Configuración de Actividades con las actividades SABER, HACER y SER y la insignia Predeterminada">
+  Ver ejemplo
+</GuideImageTrigger>
+
 <GuideCallout type="warning">
   La papelera elimina la actividad sin pedir confirmación. El número de actividades de esta lista es también el máximo de actividades que cada criterio admite en la planilla.
 </GuideCallout>
 
 #### 5. Abrir la planilla de calificaciones
 
-Abra la planilla del menú **Evaluación**. Se abre **Planilla de Calificaciones**.
+Abra la planilla del menú **Evaluación**. Se abre **Planilla de Calificaciones**. Es la misma planilla que usan los docentes: las capturas de los pasos 5 a 8 son del módulo docente, donde la lista **Docente** no se puede cambiar.
 
 Seleccione el **Docente** (o **Todos**), el **Grupo**, el **Periodo** y la **Asignatura**. Mientras no haya grupo, **Periodo** y **Asignatura** muestran «Seleccione un grupo primero».
 
@@ -754,37 +780,88 @@ La planilla muestra, por estudiante:
 - Por cada criterio, las columnas **A1**, **A2**… de sus actividades y **PROM**, el promedio de las actividades con nota.
 - **Desempeño:** **Acum.**, el promedio de los criterios; **Recup.**, de solo lectura; **Def.**, la definitiva, y **Faltas**, de 0 a 60.
 
+<GuideImageTrigger src="/images/guides/docente-calificaciones-escuela-activa/planilla.webp" alt="Planilla de Calificaciones con dos criterios, las actividades A1, A2 y A3 y las columnas de desempeño">
+  Ver ejemplo
+</GuideImageTrigger>
+
 Si el periodo está cerrado y no hay autorización, aparece «Planilla en modo solo lectura — no se pueden editar ni guardar las notas.»
 
 #### 6. Agregar criterios a la planilla
 
 1. Haga clic en **Criterios**. Se abre **Criterios de Desempeño**.
 2. En la pestaña **Seleccionar**, marque los criterios de la planeación. Los que ya están en la planilla tienen la marca **Ya agregado**.
-3. Si quiere un criterio propio del grupo, use la pestaña **Agregar** y escriba el nombre.
-4. Marque **Incluir actividades predeterminadas** para crear las actividades del paso 4 en cada criterio.
-5. Haga clic en **Agregar Seleccionados**.
+3. Deje marcada **Incluir actividades predeterminadas** para crear las actividades del paso 4 en cada criterio.
+4. Haga clic en **Agregar Seleccionados**.
+
+Si quiere un criterio propio del grupo, abra la pestaña **Agregar**, escriba el nombre y haga clic en **Agregar**. Cuando termine la lista, haga clic en **Agregar Criterios (n)**.
+
+<GuideImageTrigger src="/images/guides/docente-calificaciones-escuela-activa/criterios-agregar.webp" alt="Ventana Criterios de Desempeño en la pestaña Agregar, con el campo Nombre del criterio personalizado">
+  Ver ejemplo
+</GuideImageTrigger>
 
 La planilla admite hasta 15 criterios; al llegar al máximo, el botón **Criterios** desaparece.
 
-Para agregar una actividad a un criterio, haga clic en **+** en el encabezado del criterio. Se abre **Agregar Actividad Evaluativa**. Haga clic en una actividad para modificarla o eliminarla, o en el título del criterio para abrir **Modificar Criterio**. Un criterio o una actividad con notas no se elimina.
+En el encabezado de cada criterio puede:
+
+- **Agregar una actividad:** haga clic en **+**. Se abre **Agregar Actividad Evaluativa**. El **+** desaparece cuando el criterio llega al máximo de actividades.
+- **Modificar o eliminar una actividad:** haga **doble clic** en ella, por ejemplo en **A1**. Un solo clic la selecciona para autorrellenar o eliminar sus notas.
+- **Modificar el criterio:** haga clic en su título. Se abre **Modificar Criterio**.
+- **Eliminar el criterio:** haga clic en la papelera y confirme con **¡Si,Eliminar!** También se eliminan sus actividades.
+
+Un criterio o una actividad con notas no se elimina.
+
+<GuideImageTrigger src="/images/guides/docente-calificaciones-escuela-activa/modificar-actividad.webp" alt="Ventana Modificar Actividad con los botones Eliminar y Guardar">
+  Ver ejemplo
+</GuideImageTrigger>
 
 #### 7. Registrar y guardar las notas
 
-1. Haga doble clic en la celda de la actividad y escriba la nota.
+1. Haga clic en la celda de la actividad y escriba la nota. Con **Enter** pasa al siguiente estudiante.
 2. Escriba las **Faltas**, si aplica.
 3. Haga clic en **Guardar**. El botón aparece cuando hay cambios.
 
 SINAI muestra «Planilla guardada con éxito» y recalcula **PROM**, **Acum.** y **Def.** con la escala del grupo. Si la nota está fuera de la escala, SINAI la ajusta al mínimo o al máximo y avisa «Valor ajustado a X (rango: a-b)».
 
-Para escribir la misma nota en varias celdas, selecciónelas, haga clic en **Autorrellenar**, escriba la **Nota a aplicar** y haga clic en **Rellenar**. **Deshacer** revierte el autorrelleno antes de guardar.
+<GuideImageTrigger src="/images/guides/docente-calificaciones-escuela-activa/registrar-notas.webp" alt="Planilla con tres notas resaltadas en amarillo, el promedio, la definitiva y el botón Guardar">
+  Ver ejemplo
+</GuideImageTrigger>
+
+Si cambia de filtro o de vista sin guardar, aparece **¿Guardar antes de continuar?** con **Guardar y continuar**, **Descartar** y **Seguir editando**.
+
+Para escribir la misma nota en varias celdas, marque estudiantes, actividades o ambos. Haga clic en **Autorrellenar**, escriba la **Nota a aplicar** y haga clic en **Rellenar**. **Deshacer** revierte el autorrelleno antes de guardar.
+
+- Si marca solo estudiantes, se rellenan todas sus actividades.
+- Si marca solo actividades, se rellenan en todos los estudiantes.
+- Si marca ambos, se rellenan las celdas donde se cruzan.
+
+<GuideImageTrigger src="/images/guides/docente-calificaciones-escuela-activa/autorrellenar.webp" alt="Ventana Autorrellenar celdas con el total de celdas y la nota a aplicar">
+  Ver ejemplo
+</GuideImageTrigger>
 
 <GuideCallout type="warning">
-  Los botones **Notas** borran las notas de los estudiantes o las celdas seleccionadas, incluidas sus inasistencias. Revise la selección antes de confirmar.
+  El botón rojo **Notas** borra las notas seleccionadas. Si marca estudiantes sin marcar actividades, borra todas sus notas de la asignatura en el periodo y también sus inasistencias. Si marca actividades, las inasistencias se conservan.
 </GuideCallout>
 
 #### 8. Usar la vista individual
 
-**Vista Individual** abre **Registro Individual de Calificaciones**, para registrar las notas de un estudiante a la vez. Elija el **Estudiante** en los filtros. **Vista Grupal** vuelve a la planilla. SINAI recuerda la última vista que usó.
+**Vista Individual** abre **Registro Individual de Calificaciones**, para registrar las notas de un estudiante a la vez.
+
+1. Seleccione el **Docente**, el **Grupo**, el **Periodo** y el **Estudiante**.
+2. En **Asignatura**, elija una o quite la selección con la **x** para ver todas las asignaturas del estudiante.
+3. Escriba la nota frente a cada actividad y, si aplica, las **Inasistencias** de la asignatura.
+4. Haga clic en **Guardar**.
+
+La pantalla muestra el promedio de cada criterio y el **Promedio** de la asignatura. Las asignaturas con el periodo cerrado y sin autorización aparecen con un candado y no se pueden editar.
+
+<GuideImageTrigger src="/images/guides/docente-calificaciones-escuela-activa/vista-individual.webp" alt="Registro Individual de Calificaciones con las actividades de un criterio, sus notas y el promedio">
+  Ver ejemplo
+</GuideImageTrigger>
+
+<GuideCallout type="warning">
+  En esta vista escriba los decimales con **punto**, por ejemplo 4.5. La coma no se tiene en cuenta: 4,5 se lee como 45 y SINAI lo ajusta a la nota máxima.
+</GuideCallout>
+
+Al marcar actividades puede usar **Autorrellenar** o **Eliminar (n)**, que borra sus notas y conserva las inasistencias. **Vista Grupal** vuelve a la planilla. SINAI recuerda la última vista que usó.
 
 ## Preguntas frecuentes
 

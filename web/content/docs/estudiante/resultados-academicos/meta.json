@@ -5,6 +5,7 @@
   "pages": [
     "informes",
     "calificaciones-consolidadas",
+    "calificaciones-detalladas",
     "boletin-del-periodo",
     "boletin-final"
   ]

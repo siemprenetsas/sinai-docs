@@ -9,6 +9,7 @@ const READY: Record<string, string> = {
   'estudiante/actividad-academica/autoevaluacion': 'Listo cuando envíes tus respuestas.',
   'estudiante/resultados-academicos/informes': 'Listo cuando abras o descargues tu informe.',
   'estudiante/resultados-academicos/calificaciones-consolidadas': 'Listo cuando veas tus notas del periodo.',
+  'estudiante/resultados-academicos/calificaciones-detalladas': 'Listo cuando veas tus notas por actividad.',
   'estudiante/resultados-academicos/boletin-del-periodo': 'Listo cuando veas tu boletín del periodo.',
   'estudiante/resultados-academicos/boletin-final': 'Listo cuando veas tu boletín del año.',
   'estudiante/matricula/prematricula': 'Listo cuando confirmes tu prematrícula.',
