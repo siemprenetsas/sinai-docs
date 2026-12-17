@@ -45,7 +45,7 @@ export default function WebinarsPage() {
               </span>
               <h1 id="sinai-live-hero-title">Conozca los webinars de 2027.</h1>
               <p>
-                Consulte las sesiones programadas de enero a junio y prepare a su equipo. El día del webinar, podrá
+                Consulte las sesiones programadas para enero y febrero y prepare a su equipo. El día del webinar, podrá
                 unirse a la transmisión desde esta página.
               </p>
 

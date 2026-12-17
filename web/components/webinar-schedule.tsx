@@ -153,7 +153,7 @@ export function WebinarAgenda() {
     <section className="sinai-agenda" id="sinai-webinar-agenda" aria-labelledby="sinai-agenda-title">
       <div className="sinai-webinar-library-heading">
         <div>
-          <p>Enero a junio de 2027</p>
+          <p>Enero y febrero de 2027</p>
           <h2 id="sinai-agenda-title">Agenda de webinars</h2>
         </div>
         <span>
