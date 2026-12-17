@@ -632,6 +632,125 @@
   line-height: 1.6;
 }
 
+/* Agenda por mes */
+.sinai-agenda {
+  --sinai-live-surface-strong: var(--color-fd-card);
+  --sinai-live-fg: var(--color-fd-foreground);
+  --sinai-live-muted: var(--color-fd-muted-foreground);
+  padding-top: clamp(2rem, 4vw, 3.5rem);
+  scroll-margin-top: 1rem;
+}
+
+.sinai-agenda .sinai-webinar-library-heading {
+  margin-bottom: 0.75rem;
+}
+
+.sinai-agenda-note {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 1.5rem;
+  color: var(--color-fd-muted-foreground);
+  font-size: 0.84rem;
+}
+
+.sinai-agenda-note svg,
+.sinai-agenda-meta svg {
+  flex: none;
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+.sinai-agenda-month {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: 1.5rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--color-fd-border);
+}
+
+.sinai-agenda-month > h3 {
+  margin: 0;
+  color: var(--color-fd-foreground);
+  font-size: 1.15rem;
+  font-weight: 720;
+  letter-spacing: -0.02em;
+}
+
+.sinai-agenda-month > ol {
+  display: grid;
+  gap: 1.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sinai-agenda-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.sinai-agenda .sinai-live-date {
+  border: 1px solid var(--color-fd-border);
+  box-shadow: none;
+}
+
+.sinai-agenda-copy {
+  display: grid;
+  gap: 0.4rem;
+  min-width: 0;
+  max-width: 52rem;
+}
+
+.sinai-agenda-copy p {
+  margin: 0;
+  color: var(--color-fd-muted-foreground);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.sinai-agenda-copy h4 {
+  margin: 0;
+  color: var(--color-fd-foreground);
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+.sinai-agenda-copy .sinai-agenda-tags,
+.sinai-agenda-copy .sinai-agenda-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  font-size: 0.78rem;
+}
+
+.sinai-agenda-tags span:first-child {
+  color: #0b5bb5;
+  font-weight: 700;
+}
+
+.sinai-agenda-tags[data-series='Aula Abierta SINAI'] span:first-child {
+  color: #087408;
+}
+
+.dark .sinai-agenda-tags span:first-child {
+  color: #8fb0ff;
+}
+
+.dark .sinai-agenda-tags[data-series='Aula Abierta SINAI'] span:first-child {
+  color: #74df75;
+}
+
+.sinai-agenda-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
 @keyframes sinai-live-pulse {
   from { opacity: 0.7; transform: scale(1); }
   to { opacity: 0; transform: scale(2.8); }
@@ -657,6 +776,15 @@
 }
 
 @media (max-width: 640px) {
+  .sinai-agenda-month {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .sinai-agenda-item {
+    gap: 0.85rem;
+  }
+
   .sinai-webinars-container {
     padding-inline: 1rem;
   }

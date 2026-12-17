@@ -1,11 +1,12 @@
 import type { Metadata } from 'next';
 import Link from '@/components/no-prefetch-link';
-import { ArrowDown, ArrowLeft } from 'lucide-react';
+import { ArrowDown, ArrowLeft, CalendarDays } from 'lucide-react';
 import { SinaiBrandLogo } from '@/components/sinai-brand-logo';
 import { SinaiFontSizeSwitch } from '@/components/sinai-font-size-switch';
 import { SinaiSiteFooter } from '@/components/sinai-site-footer';
 import { SinaiThemeSwitch } from '@/components/sinai-theme-switch';
 import { WebinarGallery } from '@/components/webinar-gallery';
+import { NextWebinar, WebinarAgenda } from '@/components/webinar-schedule';
 import './webinars.css';
 
 export const metadata: Metadata = {
@@ -40,15 +41,19 @@ export default function WebinarsPage() {
             <div className="sinai-live-hero-copy sinai-standby-copy">
               <span className="sinai-standby-badge">
                 <span aria-hidden="true" />
-                Calendario 2026
+                Agenda 2027
               </span>
-              <h1 id="sinai-live-hero-title">Gracias por acompañarnos este año.</h1>
+              <h1 id="sinai-live-hero-title">Conozca los webinars de 2027.</h1>
               <p>
-                El ciclo de webinars de este calendario ha finalizado. Ya puede consultar la grabación de
-                <strong> Finalización de calendario</strong> y las demás sesiones realizadas.
+                Consulte las sesiones programadas de enero a junio y prepare a su equipo. El día del webinar, podrá
+                unirse a la transmisión desde esta página.
               </p>
 
               <div className="sinai-live-hero-actions">
+                <a href="#sinai-webinar-agenda" className="sinai-live-primary">
+                  <CalendarDays aria-hidden="true" />
+                  Consultar agenda
+                </a>
                 <a href="#sinai-webinar-library-title" className="sinai-live-secondary">
                   Ver webinars realizados
                   <ArrowDown aria-hidden="true" />
@@ -59,16 +64,15 @@ export default function WebinarsPage() {
             <section className="sinai-standby-agenda" aria-labelledby="sinai-live-panel-title">
               <div className="sinai-live-panel-heading">
                 <p>Próximamente</p>
-                <h2 id="sinai-live-panel-title">La nueva agenda se anunciará en 2027</h2>
+                <h2 id="sinai-live-panel-title">Próximo webinar</h2>
               </div>
-              <p className="sinai-live-empty">
-                No hay webinars programados para el calendario actual. Siga este espacio para conocer las nuevas fechas.
-              </p>
+              <NextWebinar />
             </section>
           </div>
         </section>
 
         <div className="sinai-webinars-container sinai-webinars-content">
+          <WebinarAgenda />
           <WebinarGallery />
         </div>
       </main>
