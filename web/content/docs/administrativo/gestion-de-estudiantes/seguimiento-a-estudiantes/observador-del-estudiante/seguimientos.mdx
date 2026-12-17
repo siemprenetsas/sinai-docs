@@ -1,191 +1,308 @@
 ---
 title: "Seguimientos del observador"
-description: "Registre, consulte, edite y descargue los seguimientos de los estudiantes en la ficha observador renovada, y consulte sus anotaciones disciplinarias."
+description: "Registre, consulte, edite y descargue los seguimientos de los estudiantes, revise el avance del registro por grupo y consulte las anotaciones disciplinarias desde el Observador."
 guide: true
 wordpressId: 35849
 legacyUrl: "https://ayudasinai.siempre.net.co/docs/nueva-version-ficha-observador/"
-lastModified: "2026-10-30"
-lastReviewed: "2026-10-30"
+lastModified: "2026-12-09"
+lastReviewed: "2026-12-09"
 ---
 
 ## Video tutorial
 
 <GuideVideoPending>
-  - Registrar y consultar seguimientos en la ficha observador renovada. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Registrar un seguimiento con campos adicionales y firmas, y editarlo después. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Descargar los informes de seguimiento de un estudiante o de todo el grupo en PDF. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Revisar el reporte de avance de los seguimientos por grupo y por periodo. Falta el identificador de YouTube y, si existe, la URL de Odysee.
 </GuideVideoPending>
 
 ## Guía paso a paso
 
 ### 1. ¿Qué es Seguimiento?
 
-**Seguimiento** es la sección de la ficha observador renovada donde se registran las observaciones sobre cada estudiante: la descripción, el periodo, la fecha, el tipo de seguimiento, los campos personalizados de la institución y las firmas del docente, el estudiante y el acudiente.
+Un **seguimiento** es el registro de una situación del estudiante que la institución quiere dejar por escrito: lo que pasó, las acciones que se tomaron y los compromisos acordados. Cada seguimiento tiene un periodo, una fecha, un tipo (por ejemplo académico o de convivencia), la descripción, los campos adicionales que defina la institución y, si se capturan, las firmas de quien lo registra, del estudiante y del acudiente.
 
-Ingrese a **Seguimiento → Observador**. En el panel **Opciones** de la izquierda, seleccione **Seguimiento**.
+La sección **Seguimiento** del Observador reúne todo ese trabajo en tres pestañas:
 
-<GuideImageTrigger src="/images/guides/observador-seguimientos/pantalla-seguimientos.webp" alt="Sección Seguimiento con el panel Opciones, la pestaña Seguimientos y los filtros Docente, Grupo, Estudiante, Periodo y Tipo">
-  Ver ejemplo
-</GuideImageTrigger>
+- **Seguimientos:** consultar, registrar, editar, eliminar y descargar los seguimientos.
+- **Reporte de avance:** revisar, por grupo y por periodo, cuántos estudiantes ya tienen seguimiento.
+- **Anotaciones disciplinarias:** consultar las anotaciones registradas a los estudiantes. Solo aparece si el módulo **Anotaciones disciplinarias** está habilitado en **Configuración → Módulos**.
+
+Pueden ingresar el rector, los coordinadores, los administrativos, el administrador de la institución y los docentes. Los directivos y administrativos ven todos los grupos; el docente ve los grupos que defina la institución en **Configuración → Seguimientos → Opciones**.
+
+Ingrese a **Seguimiento → Observador** y, en el menú de opciones de la izquierda, haga clic en **Seguimiento**, dentro del bloque **Ficha observador**.
+
+<GuideImagePending>
+  **Vista requerida:** sección **Seguimiento** del Observador con el menú de opciones a la izquierda (bloques **Ficha observador** y **Configuración**), las pestañas **Seguimientos**, **Reporte de avance** y **Anotaciones disciplinarias**, los filtros y dos o tres tarjetas de seguimiento con el bloque **Firmas**. La captura ayudará a reconocer la pantalla antes de registrar. Archivo sugerido: `seguimiento-pestana-seguimientos.jpg`. Use datos de prueba y evite fotos y nombres reales de estudiantes.
+</GuideImagePending>
 
 <GuideCallout>
-  Si al abrir **Seguimiento → Observador** ve las opciones **Ficha Observador del Estudiante**, **Valoración Individual**, **Valoración por Grupo** y **Reportes de Caracterización**, su institución usa la ficha clásica. Consulte [Ficha observador del estudiante](/docs/administrativo/gestion-de-estudiantes/seguimiento-a-estudiantes/observador-del-estudiante).
+  Los filtros **Sede**, **Grupo**, **Estudiante** y **Periodo** conservan lo que eligió al pasar a otra sección del Observador, como **Caracterización** o **Valoración**, mientras no cierre la pestaña del navegador ni cambie de institución, calendario o usuario. El filtro **Tipo** vuelve a **Todos** cada vez que entra a la pestaña.
 </GuideCallout>
-
-La pantalla tiene hasta tres pestañas:
-
-- **Seguimientos:** lista de los seguimientos del grupo, con filtro por estudiante, periodo y tipo.
-- **Seguimientos individuales:** historial de seguimientos con filtro por docente, grupo, estudiante y periodo.
-- **Anotaciones disciplinarias:** consulta de las anotaciones registradas para los estudiantes. Solo aparece si el módulo **Anotaciones disciplinarias** está habilitado en **Configuración → Módulos**.
-
-El botón con las tres líneas, junto al título, muestra u oculta el panel **Opciones**. Los filtros de docente, grupo, estudiante y periodo se conservan al pasar entre las secciones del observador.
 
 #### 2. Consultar los seguimientos
 
-Abra la pestaña **Seguimientos** y use los filtros:
+Abra la pestaña **Seguimientos** y use los filtros para encontrar lo que necesita:
 
 <GuideDataTable>
 
 | Filtro | Qué define |
 | --- | --- |
-| **Docente** | Docente con el que se registra un seguimiento nuevo. También define los grupos de la lista **Grupo**. En esta pestaña no filtra la lista de seguimientos. |
-| **Grupo** | Grupo cuyos seguimientos se muestran. **Todos** muestra los de toda la institución. |
-| **Estudiante** | Estudiante cuyos seguimientos se muestran. Al lado del nombre aparece la inicial del estado de la matrícula, por ejemplo **M**. |
+| **Sede** | Sede de los grupos que aparecen en **Grupo**. **Todas** muestra los grupos de todas las sedes. No se muestra al docente. |
+| **Grupo** | Grupo cuyos seguimientos se muestran. Los grupos aparecen ordenados por nivel. **Todos** muestra los seguimientos de toda la institución o de la sede elegida; el docente no tiene esta opción. |
+| **Estudiante** | Estudiante cuyos seguimientos se muestran. Debajo de cada nombre aparece el estado de su matrícula. **Todos** muestra los de todo el grupo. |
 | **Periodo** | Periodo de los seguimientos. **Todos** no filtra por periodo. |
-| **Tipo** | Tipo de seguimiento, según los tipos configurados por la institución. |
+| **Tipo** | Tipo de seguimiento configurado por la institución. **Todos** no filtra por tipo. |
 
 </GuideDataTable>
 
-Cada tarjeta muestra la foto y el nombre del estudiante, la fecha, el periodo, el **Grupo**, el **Tipo** y el **Docente** que lo registró. El recuadro **Firmas** indica si cada firma está **Firmado** o **Pendiente**: **Docente**, **Estudiante** y **Acudiente**.
+Cada tarjeta muestra:
 
-Si no hay seguimientos con esos filtros, SINAI muestra **No hay datos disponibles**. Use los botones de la parte inferior para cambiar de página y la lista **Registros por página** para mostrar 1, 5, 10, 20 o 50 tarjetas.
+- la foto del estudiante, o sus iniciales si no tiene foto, su nombre y su **Grupo**;
+- una etiqueta con el tipo de seguimiento;
+- el **Periodo**, la **Fecha** y el **Usuario** que lo registró;
+- el bloque **Firmas**, con **Usuario**, **Estudiante** y **Acudiente**: un chulo indica que la firma está registrada y un reloj, que está pendiente;
+- los botones **Editar** y **Eliminar**.
+
+La tarjeta no muestra la descripción. Para leerla, haga clic en **Editar**.
+
+Si no hay seguimientos con esos filtros, SINAI muestra *No hay seguimientos registrados*. En la parte inferior, **Registros por página** permite ver 1, 5, 10, 20 o 50 tarjetas por página; la lista arranca con 10. Al cambiar un filtro, la lista vuelve a la primera página.
 
 <GuideCallout>
-  Los grupos que aparecen para un docente dependen de la opción **Mostrar grupos** de **Configuración → Opciones**: grupos de dirección, grupos de la asignación académica o todos. Si **Mostrar sólo estudiantes matriculados** está activa, la lista **Estudiante** solo trae estudiantes en estado matriculado.
+  La pestaña muestra los seguimientos de cualquier usuario: los que registraron los docentes, los directivos y los administrativos. Si la institución activó **Mostrar solo estudiantes matriculados** en **Configuración → Seguimientos → Opciones**, la lista **Estudiante** solo trae estudiantes en estado matriculado.
 </GuideCallout>
 
 #### 3. Registrar un seguimiento
 
-1. Seleccione un **Docente**, un **Grupo** y un **Estudiante**. **Agregar anotación** solo se habilita cuando ninguno de los tres está en **Todos**.
+Para registrar un seguimiento debe elegir un grupo y un estudiante concretos. El botón **Agregar anotación** se habilita cuando **Grupo** y **Estudiante** tienen un valor distinto de **Todos**. Aunque el botón dice *anotación*, abre la ventana **Crear seguimiento**.
+
+La ventana muestra arriba la foto, el nombre y el grupo del estudiante, y tiene hasta tres pestañas:
+
+- **Seguimiento:** los datos principales.
+- **Información adicional:** los campos personalizados de la institución. Solo aparece si la institución creó alguno en **Configuración → Seguimientos → Campos personalizados**.
+- **Firmas:** las firmas del usuario, del estudiante y del acudiente, con un contador de cuántas hay registradas, por ejemplo **1/3**.
+
+En la pestaña **Seguimiento** encontrará estos campos, todos obligatorios:
+
+<GuideDataTable>
+
+| Campo | Qué registra |
+| --- | --- |
+| **Periodo** | Periodo académico del seguimiento. Al crear, SINAI propone el primer periodo del grupo, no el periodo en curso: revíselo siempre. |
+| **Fecha** | Día en que ocurrió la situación. SINAI propone la fecha de hoy y no permite fechas futuras. |
+| **Tipo de seguimiento** | Clasificación del seguimiento. SINAI propone el primer tipo de la lista de la institución. |
+| **Descripción** | Lo que ocurrió, las acciones realizadas y los compromisos acordados. Debe tener al menos 3 caracteres. Debajo, un contador indica cuántos caracteres lleva. |
+
+</GuideDataTable>
+
+1. Seleccione el **Grupo** y el **Estudiante**.
 2. Haga clic en **Agregar anotación**.
-3. En la ventana **Crear seguimiento**, escriba el texto en **Seguimiento**.
-4. Revise el **Periodo**, la **Fecha** y el **Tipos seguimientos**. La fecha propuesta es la del día.
-5. Complete los campos personalizados de la institución. Los que tienen asterisco son obligatorios; el ícono de información muestra su descripción.
-6. Si lo necesita, agregue las firmas.
-7. Haga clic en **Agregar**.
+3. Revise el **Periodo**, la **Fecha** y el **Tipo de seguimiento**.
+4. Escriba la **Descripción**.
+5. Si aparece la pestaña **Información adicional**, ábrala y complete los campos. Los que tienen asterisco son obligatorios; la nota debajo de cada campo explica qué escribir.
+6. Si lo necesita, registre las firmas en la pestaña **Firmas**. Vea el paso 5 de esta guía.
+7. Haga clic en **Agregar seguimiento**.
 
-<GuideImageTrigger src="/images/guides/observador-seguimientos/crear-seguimiento.webp" alt="Ventana Crear seguimiento con el texto, el periodo, la fecha, el tipo, un campo personalizado y las secciones de firmas">
-  Ver ejemplo
-</GuideImageTrigger>
+Si el registro es correcto, SINAI muestra *Se creo correctamente* y cierra la ventana. Antes de guardar, la ventana valida:
 
-Si el registro es correcto, SINAI muestra **Se creo correctamente**. Antes de guardar, la ventana valida:
+- *La descripción debe tener al menos 3 caracteres*
+- *Debes seleccionar una fecha*
+- *La fecha no puede ser mayor a la fecha actual*
+- *Selecciona un tipo de seguimiento válido*
+- el nombre del campo personalizado seguido de *es obligatorio*
 
-- **La descripcion debe tener al menos 3 caracteres**
-- **Debes seleccionar una fecha**
-- **La fecha no puede ser mayor a la fecha actual**
-- El nombre del campo personalizado seguido de **es obligatorio**
+Si algo falta, el pie de la ventana indica *Revisa los campos marcados*, la pestaña con errores muestra un ícono de alerta y SINAI la abre para que corrija. Si el servidor no puede guardar, el aviso es *Error al crear*.
 
-Cada sección de firma tiene estos botones:
+<GuideImagePending>
+  **Vista requerida:** ventana **Crear seguimiento** abierta en la pestaña **Seguimiento**, con el encabezado del estudiante, los campos **Periodo**, **Fecha**, **Tipo de seguimiento** y **Descripción** diligenciados, el botón **Insertar anotaciones** y las pestañas **Información adicional** y **Firmas**. Servirá para reconocer los campos obligatorios. Archivo sugerido: `crear-seguimiento.jpg`. Use un estudiante de prueba.
+</GuideImagePending>
 
-- **Capturar:** abre **Registrar nueva firma digital**. Dibuje la firma en el recuadro y haga clic en **Aceptar**. El botón de la flecha deshace el último trazo.
-- **Usar guardada:** solo en **Firma del docente**. Abre **Lista de firmas** con las firmas digitales del usuario. Marque una y haga clic en **Guardar** para ponerla en el seguimiento. **Agregar nueva firma digital** registra otra firma.
-- **Quitar:** retira la firma del seguimiento.
+#### 4. Insertar anotaciones disciplinarias en la descripción
 
-Mientras la firma no esté en la ventana, la sección indica **Pendiente de firma**. Cuando hay una firma lista, indica **Firma lista para guardar**. La firma se guarda con el seguimiento al hacer clic en **Agregar** o **Guardar**.
+Si el estudiante tiene anotaciones disciplinarias en el grupo y el calendario actual, puede copiar su texto en la descripción del seguimiento para no escribirlo de nuevo. El botón **Insertar anotaciones**, junto a la descripción, muestra cuántas anotaciones tiene el estudiante.
 
-#### 4. Traer anotaciones al seguimiento
-
-En la ventana **Crear seguimiento** o **Editar seguimiento**, **Ver anotaciones** abre el panel **Anotaciones** con las anotaciones disciplinarias del estudiante, con su fecha y descripción.
-
-1. Haga clic en **Ver anotaciones**.
-2. Marque una o varias anotaciones.
+1. En la ventana del seguimiento, haga clic en **Insertar anotaciones**.
+2. En el panel **Anotaciones disciplinarias**, marque las anotaciones que quiere agregar. Cada una muestra la norma, la fecha y el texto.
 3. Haga clic en **Agregar al seguimiento**.
 
-SINAI agrega la descripción de cada anotación al final del texto de **Seguimiento** y muestra **Se agregaron con exíto**. Si no marcó ninguna, el aviso es **Debe seleccionar almenos una opcion**.
+SINAI agrega el texto de cada anotación al final de la **Descripción**, separado por una línea en blanco, muestra *Se agregaron con exíto* y cierra el panel. Puede editar el texto agregado antes de guardar.
 
-#### 5. Editar o eliminar un seguimiento
+Si el estudiante no tiene anotaciones, el panel indica *El estudiante no tiene anotaciones disciplinarias*. El botón está disponible aunque el módulo **Anotaciones disciplinarias** no esté habilitado.
 
-Para editar:
+#### 5. Registrar las firmas
 
-1. Haga clic en **Editar** en la tarjeta del seguimiento.
-2. En la ventana **Editar seguimiento**, cambie el texto, el periodo, la fecha, el tipo, los campos personalizados o las firmas.
+Las firmas son opcionales y se pueden registrar al crear el seguimiento o después, al editarlo. La pestaña **Firmas** tiene tres tarjetas: **Firma del usuario**, que corresponde a quien registra, **Firma del estudiante** y **Firma del acudiente**. Cada tarjeta indica si la firma está **Firmada** o **Pendiente**.
+
+En cada tarjeta puede:
+
+- **Dibujar** la firma, o **Cambiar** una que ya esté. Se abre una ventana con un recuadro: firme con el mouse, el dedo o un lápiz óptico. **Borrar** limpia el recuadro para empezar de nuevo y **Usar firma** la pone en la tarjeta.
+- Quitar la firma con la **X** que aparece sobre la imagen.
+- Solo en **Firma del usuario**, hacer clic en **Guardada** para usar una de sus firmas digitales registradas. En la ventana **Usar una firma guardada**, elija la firma y haga clic en **Usar firma**. Si no tiene firmas guardadas, **Registrar nueva firma** abre la ventana **Registrar nueva firma digital**, donde puede dibujarla o subir una imagen PNG o JPG.
+
+La firma queda registrada cuando guarda el seguimiento con **Agregar seguimiento** o **Guardar**. Si cierra la ventana con **Cancelar**, las firmas no se guardan.
+
+<GuideImagePending>
+  **Vista requerida:** pestaña **Firmas** de la ventana del seguimiento con las tres tarjetas: la del usuario con una firma, la del estudiante con el estado **Pendiente** y los botones **Dibujar** y **Guardada** visibles. La captura ayudará a distinguir las tres firmas. Archivo sugerido: `firmas-seguimiento.jpg`. Use firmas de prueba.
+</GuideImagePending>
+
+#### 6. Editar un seguimiento
+
+1. En la tarjeta del seguimiento, haga clic en **Editar**.
+2. En la ventana **Editar seguimiento**, que indica arriba quién lo registró, cambie la fecha, el tipo, la descripción, los campos adicionales o las firmas.
 3. Haga clic en **Guardar**.
 
-El aviso de éxito es **Se actualizo correctamente**.
+El aviso de éxito es *Se actualizo correctamente*; si no se puede guardar, *Error al actualizar*.
 
-Para eliminar:
-
-1. Haga clic en **Eliminar** en la tarjeta.
-2. En **Confirmar eliminación**, que pregunta *¿Está seguro que desea eliminar los registros seleccionados? Esta operación no se puede revertir*, haga clic en **Si, eliminar**.
-
-El aviso de éxito es **Seguimiento eliminada con éxito**.
+Dentro de **Editar seguimiento**, el botón **Descargar PDF** descarga ese seguimiento con los datos ya guardados y las imágenes de sus firmas. Si hizo cambios, guárdelos antes de descargar.
 
 <GuideCallout type="warning">
-  La eliminación no se puede deshacer. Junto con el seguimiento se eliminan las firmas que se capturaron para él.
+  Al editar, SINAI no cambia el periodo del seguimiento aunque elija otro en la lista **Periodo**. Si el seguimiento quedó en un periodo equivocado, elimínelo y regístrelo de nuevo en el periodo correcto.
 </GuideCallout>
 
-#### 6. Descargar los seguimientos en PDF
+<GuideCallout>
+  **Editar** y **Eliminar** aparecen en todas las tarjetas, también en los seguimientos que registraron otros usuarios. Acuerde en la institución quién corrige o elimina los registros de otros.
+</GuideCallout>
 
-**Descargar PDF** se habilita cuando **Docente** y **Grupo** no están en **Todos**. El informe respeta los filtros **Periodo** y **Tipo**.
+#### 7. Eliminar un seguimiento
 
-- Con un estudiante seleccionado, SINAI descarga el informe individual de seguimientos en PDF.
-- Con **Estudiante** en **Todos**, se abre la ventana **Descargar informes del grupo en PDF**.
+1. En la tarjeta del seguimiento, haga clic en **Eliminar**.
+2. En la ventana **Eliminar seguimiento**, revise el estudiante, la fecha y el tipo que aparecen en la pregunta. Debajo, SINAI advierte *Esta acción no se puede deshacer.*
+3. Haga clic en **Eliminar**.
+
+El aviso de éxito es *Seguimiento eliminada con éxito*. Si no se puede eliminar, el aviso es *Error al eliminar el seguimiento* y la ventana sigue abierta.
+
+<GuideCallout type="warning">
+  La eliminación no se puede deshacer. Junto con el seguimiento se borran sus campos adicionales y las firmas que se dibujaron en él. Las firmas digitales guardadas del usuario no se borran.
+</GuideCallout>
+
+#### 8. Descargar los seguimientos en PDF
+
+El botón **Descargar PDF** de la pestaña **Seguimientos** se habilita cuando **Grupo** tiene un grupo concreto. El informe respeta los filtros **Periodo** y **Tipo**.
+
+- **Con un estudiante elegido:** SINAI descarga de inmediato el informe de seguimientos de ese estudiante.
+- **Con Estudiante en Todos:** se abre la ventana **Descargar informes del grupo en PDF**.
 
 En esa ventana, elija una opción y haga clic en **Descargar informes**:
 
-- **Un PDF por estudiante:** descarga un ZIP con un informe PDF independiente por cada estudiante.
+- **Un PDF por estudiante:** descarga un archivo ZIP con un informe PDF independiente por cada estudiante. Es la opción marcada al abrir.
 - **PDF consolidado:** reúne los informes de todo el grupo en un solo documento PDF.
 
-<GuideImageTrigger src="/images/guides/observador-seguimientos/descargar-pdf-grupo.webp" alt="Ventana Descargar informes del grupo en PDF con las opciones Un PDF por estudiante y PDF consolidado">
-  Ver ejemplo
-</GuideImageTrigger>
+<GuideImagePending>
+  **Vista requerida:** ventana **Descargar informes del grupo en PDF** con las opciones **Un PDF por estudiante** y **PDF consolidado** y el botón **Descargar informes**. Servirá para reconocer las dos formas de descarga. Archivo sugerido: `descargar-informes-grupo-pdf.jpg`.
+</GuideImagePending>
 
-Mientras genera el archivo, SINAI muestra **Descargando... Esto puede tardar varios segundos o minutos**. Si la descarga falla, por ejemplo porque no hay seguimientos con esos filtros, el aviso es **Se ha presentado un error al intentar descargar**.
+El informe incluye solo a los estudiantes que tienen seguimientos con el periodo y el tipo elegidos, registrados por cualquier usuario. Para cada estudiante trae sus datos básicos y de matrícula y, por cada seguimiento, el periodo, la fecha, el tipo, el usuario, la descripción y los campos adicionales. Al final deja espacio para la firma del director de grupo y del coordinador.
 
-#### 7. Seguimientos individuales
+Mientras genera el archivo, SINAI muestra *Descargando... Esto puede tardar varios segundos o minutos*. Si no hay seguimientos con esos filtros o la descarga falla, el aviso es *Se ha presentado un error al intentar descargar*. Si falta elegir el grupo, el estudiante o el periodo, el aviso es *Debe seleccionar grupo, estudiante y periodo para descargar el informe*.
 
-Abra la pestaña **Seguimientos individuales**. Los filtros son **Docente**, **Grupo**, **Estudiante** y **Periodo**. Aquí **Docente** sí filtra: con un docente seleccionado, la lista muestra solo los seguimientos que él registró.
+<GuideCallout>
+  El informe del grupo no trae las firmas capturadas en cada seguimiento. Para obtener un seguimiento con sus firmas, ábralo con **Editar** y use **Descargar PDF** dentro de la ventana.
+</GuideCallout>
 
-<GuideImageTrigger src="/images/guides/observador-seguimientos/seguimientos-individuales.webp" alt="Pestaña Seguimientos individuales con docente y grupo seleccionados y el botón Descargar Word">
-  Ver ejemplo
-</GuideImageTrigger>
+#### 9. Revisar el reporte de avance
 
-Cada tarjeta muestra el tipo de seguimiento, la fecha, el periodo, la descripción, **Registrado por** y el estado de las firmas, con los botones **Editar** y **Eliminar**. Si no hay seguimientos, SINAI muestra **No hay registros**.
+La pestaña **Reporte de avance** muestra qué tan al día está el registro de seguimientos. La regla es que cada estudiante tenga al menos un seguimiento en cada periodo de su grupo; si elige un periodo, solo cuenta ese periodo. Cuentan los seguimientos de cualquier tipo y de cualquier usuario.
 
-**Agregar anotación** funciona igual que en la pestaña **Seguimientos**. **Descargar Word** se habilita con un **Docente** y un **Grupo** seleccionados:
+Los filtros funcionan en cascada, de modo que cada uno limita las opciones del siguiente:
 
-- Con un estudiante seleccionado, descarga el informe individual de seguimientos en Word.
-- Con **Estudiante** en **Todos**, descarga un ZIP con un informe en Word por cada estudiante.
+<GuideDataTable>
 
-#### 8. Anotaciones disciplinarias
+| Filtro | Qué define |
+| --- | --- |
+| **Periodo** | Periodo que se revisa. Arranca en el periodo en curso. **Todos los periodos** revisa el año completo. |
+| **Sede** | Solo aparece si los grupos están en más de una sede. |
+| **Nivel** y **Grado** | Limitan los grupos del reporte. **Todos** no filtra. |
+| **Director de grupo** | Muestra solo el grupo o los grupos de un director. No aparece para el docente. |
 
-Abra la pestaña **Anotaciones disciplinarias**. Seleccione el **Docente**, el **Grupo** y el **Estudiante**. La lista **Grupo** no tiene la opción **Todos**.
+</GuideDataTable>
 
-Esta pestaña solo consulta: muestra las anotaciones registradas en **Seguimiento → Anotaciones**. Cada tarjeta trae la fecha, la norma, la descripción y **Registrado por**. El botón del ojo abre **Visualizar anotación** con la **Fecha**, el **Estudiante**, la **Descripción**, los **Descargos**, las **Acciones** y **Registrado por**.
+Debajo de los filtros, una línea resume el alcance, por ejemplo cuántos grupos incluye el reporte y el periodo elegido.
+
+Los indicadores de la parte superior son:
+
+<GuideDataTable>
+
+| Indicador | Qué muestra |
+| --- | --- |
+| **Estudiantes** | Total de estudiantes, en cuántos grupos y cuántos seguimientos hay registrados. |
+| **Avance del registro** | Porcentaje de seguimientos registrados sobre los esperados, uno por estudiante y periodo. |
+| **Estudiantes al día** | Estudiantes que tienen seguimiento en todos los periodos que cuentan. |
+| **Sin ningún seguimiento** | Estudiantes que no tienen ningún seguimiento, y cuántos grupos están completos. |
+
+</GuideDataTable>
+
+Después aparecen dos bloques:
+
+- **Avance por periodo:** una tarjeta por periodo con el porcentaje de estudiantes que tienen al menos un seguimiento en ese periodo.
+- **Avance por grupo:** una tabla con las columnas **Grupo** (con el director debajo), **Estudiantes**, **Avance**, **Al día**, **Sin seguimiento**, una columna por periodo y **Estado**. Haga clic en el título de una columna para ordenar, por ejemplo para ver primero los grupos con menos avance. Si hay más de un grupo, la última fila es **Total**. Un guion en la columna de un periodo indica que el grupo no tiene ese periodo.
+
+Cada grupo, periodo y el total muestran uno de estos estados:
+
+- **Sin iniciar:** no hay ningún seguimiento registrado.
+- **Avance bajo:** menos del 50 %.
+- **En curso:** 50 % o más, sin estar completo.
+- **Completo:** todos los estudiantes tienen su seguimiento.
+
+El porcentaje se redondea hacia abajo, así que solo se ve 100 % cuando no falta ningún seguimiento.
+
+Para llevar el reporte a un archivo:
+
+- **Exportar**, en el bloque **Avance por grupo**, descarga la tabla en Excel, en el orden en que la está viendo.
+- **Descargar reporte**, a la derecha de la línea de alcance, descarga en PDF el reporte completo de los grupos filtrados, con los indicadores, los bloques y notas que explican el cálculo.
+
+<GuideImagePending>
+  **Vista requerida:** pestaña **Reporte de avance** de Seguimiento con los filtros, la línea de alcance con **Descargar reporte**, los cuatro indicadores, el bloque **Avance por periodo** y parte de la tabla **Avance por grupo** con su columna **Estado**. Servirá para ubicar los indicadores y las descargas. Archivo sugerido: `seguimiento-reporte-avance.jpg`.
+</GuideImagePending>
+
+Si no hay información para mostrar, el reporte indica, según el caso, *No tienes grupos disponibles en este calendario.*, *No hay grupos con los filtros seleccionados.*, *El calendario no tiene periodos configurados.* o *Los grupos del alcance no tienen el periodo elegido.*
+
+#### 10. Consultar las anotaciones disciplinarias
+
+La pestaña **Anotaciones disciplinarias** solo consulta: no permite registrar, editar ni eliminar anotaciones. Las anotaciones se registran en **Seguimiento → Anotaciones**; consulte la guía [Anotaciones](/docs/administrativo/convivencia-escolar/registro-de-anotaciones-disciplinarias).
+
+1. Elija la **Sede**, el **Grupo** y el **Estudiante**. **Todos** muestra las anotaciones de todo el grupo o de toda la institución.
+2. Revise las tarjetas, ordenadas de la más reciente a la más antigua.
+3. Para leer una anotación completa, haga clic en **Ver detalle**.
+
+Cada tarjeta muestra el estudiante y su grupo, la norma, la descripción, la fecha, el usuario que la registró y si tiene **Descargos** y **Acciones** registrados. La ventana **Detalle de la anotación disciplinaria** muestra la fecha, la **Norma**, la **Descripción**, los **Descargos**, las **Acciones** y quién la registró, con fecha y hora.
+
+Si no hay anotaciones con esos filtros, SINAI muestra *No hay anotaciones disciplinarias registradas*.
+
+<GuideCallout>
+  El docente solo ve en esta pestaña las anotaciones que él mismo registró. Los directivos y administrativos ven todas las anotaciones.
+</GuideCallout>
 
 ## Preguntas frecuentes
 
 <GuideFAQ>
   <GuideFAQItem index="01" question="¿Por qué está desactivado Agregar anotación?">
-    El botón se habilita cuando **Docente**, **Grupo** y **Estudiante** tienen un valor distinto de **Todos**. El seguimiento queda registrado a nombre del docente seleccionado.
+    El botón se habilita cuando **Grupo** y **Estudiante** tienen un valor distinto de **Todos**. Elija un grupo y un estudiante concretos. Aunque el botón dice *anotación*, abre la ventana **Crear seguimiento**.
   </GuideFAQItem>
-  <GuideFAQItem index="02" question="Cambié el docente en la pestaña Seguimientos y la lista no cambió. ¿Por qué?">
-    En la pestaña **Seguimientos**, la lista se filtra por grupo, estudiante, periodo y tipo; el docente no la filtra. Para ver solo los seguimientos que registró un docente, use la pestaña **Seguimientos individuales**.
+  <GuideFAQItem index="02" question="Cambié el periodo de un seguimiento al editarlo y sigue con el periodo anterior. ¿Por qué?">
+    Al editar, SINAI guarda la fecha, el tipo, la descripción, los campos adicionales y las firmas, pero no el periodo. Si el periodo está mal, elimine el seguimiento y regístrelo de nuevo con el periodo correcto.
   </GuideFAQItem>
-  <GuideFAQItem index="03" question="No veo la pestaña Anotaciones disciplinarias. ¿Cómo la habilito?">
-    La pestaña aparece cuando el módulo **Anotaciones disciplinarias** está habilitado en **Configuración → Módulos** del observador.
+  <GuideFAQItem index="03" question="¿Por qué el seguimiento nuevo quedó en el primer periodo?">
+    Al crear, SINAI propone el primer periodo del grupo, no el periodo en curso. Revise el campo **Periodo** antes de hacer clic en **Agregar seguimiento**.
   </GuideFAQItem>
   <GuideFAQItem index="04" question="¿Qué significa «La fecha no puede ser mayor a la fecha actual»?">
-    La fecha del seguimiento es posterior al día de hoy. Escriba la fecha en que ocurrió el hecho, que puede ser hoy o un día anterior.
+    La fecha del seguimiento es posterior al día de hoy. Escriba la fecha en que ocurrió la situación, que puede ser hoy o un día anterior.
   </GuideFAQItem>
-  <GuideFAQItem index="05" question="¿Qué significa la letra al final del nombre del estudiante?">
-    Es la inicial del estado de la matrícula, por ejemplo **M**. Si la institución activó **Mostrar sólo estudiantes matriculados** en **Configuración → Opciones**, la lista solo trae estudiantes matriculados.
+  <GuideFAQItem index="05" question="No veo la pestaña Anotaciones disciplinarias. ¿Cómo la habilito?">
+    La pestaña aparece cuando el módulo **Anotaciones disciplinarias** está habilitado en **Configuración → Módulos** del Observador.
   </GuideFAQItem>
   <GuideFAQItem index="06" question="¿Cómo descargo los seguimientos de todo el grupo?">
-    Deje **Estudiante** en **Todos** y haga clic en **Descargar PDF**. En la ventana elija **Un PDF por estudiante**, que entrega un ZIP, o **PDF consolidado**, que entrega un solo PDF. En **Seguimientos individuales**, **Descargar Word** con **Todos** entrega un ZIP con un Word por estudiante.
+    Elija el grupo, deje **Estudiante** en **Todos** y haga clic en **Descargar PDF**. En la ventana elija **Un PDF por estudiante**, que entrega un ZIP, o **PDF consolidado**, que entrega un solo PDF.
   </GuideFAQItem>
   <GuideFAQItem index="07" question="La descarga muestra «Se ha presentado un error al intentar descargar». ¿Qué reviso?">
-    Revise que existan seguimientos con el grupo, el estudiante, el periodo y el tipo seleccionados. Si no hay datos para el informe, SINAI no genera el archivo y muestra ese aviso.
+    Revise que existan seguimientos con el grupo, el estudiante, el periodo y el tipo elegidos. Si no hay seguimientos para el informe, SINAI no genera el archivo y muestra ese aviso.
   </GuideFAQItem>
-  <GuideFAQItem index="08" question="¿Puedo recuperar un seguimiento eliminado?">
-    No. La eliminación no se puede revertir y también borra las firmas que se capturaron para ese seguimiento.
+  <GuideFAQItem index="08" question="¿Dónde veo las firmas capturadas en un seguimiento?">
+    En la tarjeta, el bloque **Firmas** indica cuáles están registradas. Para ver las imágenes, abra el seguimiento con **Editar** y vaya a la pestaña **Firmas**, o use **Descargar PDF** dentro de esa ventana.
+  </GuideFAQItem>
+  <GuideFAQItem index="09" question="¿Qué cuenta como avance en el Reporte de avance?">
+    Cada estudiante debe tener al menos un seguimiento en cada periodo de su grupo. El avance compara los periodos con seguimiento de cada estudiante con los esperados, que son los estudiantes por los periodos que cuentan.
+  </GuideFAQItem>
+  <GuideFAQItem index="10" question="¿Puedo recuperar un seguimiento eliminado?">
+    No. La eliminación no se puede deshacer y también borra las firmas que se dibujaron en ese seguimiento.
   </GuideFAQItem>
 </GuideFAQ>

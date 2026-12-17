@@ -1,0 +1,219 @@
+---
+title: "Crear y editar autoevaluaciones"
+description: "Cree la plantilla de la autoevaluación personal de los estudiantes, defina sus criterios y su escala, y edítela o elimínela cuando lo necesite."
+guide: true
+lastModified: "2026-12-09"
+lastReviewed: "2026-12-09"
+---
+
+## Video tutorial
+
+<GuideVideoPending>
+  - Crear una autoevaluación personal: detalles, configuración, criterios y revisión. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+  - Editar y eliminar una autoevaluación. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
+## Guía paso a paso
+
+### 1. ¿Qué es Crear y editar autoevaluaciones?
+
+La **autoevaluación personal** es el ejercicio en el que cada estudiante valora su propio compromiso en una lista de criterios que define la institución. Un **criterio** es un aspecto que el estudiante califica, por ejemplo, la puntualidad o la participación en clase.
+
+En la pantalla **Autoevaluaciones** usted crea la **plantilla**: el modelo con el nombre, los intentos, los criterios y la escala. La plantilla por sí sola no llega a los estudiantes. Para que la respondan, debe **asignarla** a un periodo, una sede, un nivel o un grupo. La asignación es una **autoevaluación periódica** y se explica en [Asignaciones periódicas de autoevaluaciones](/docs/administrativo/herramientas/autoevaluaciones-asignaciones).
+
+Esta guía no trata la autoevaluación institucional ni las encuestas. Para eso vea [Gestionar autoevaluaciones](/docs/administrativo/herramientas/autoevaluacion).
+
+Ingrese a **Evaluación → Autoevaluaciones**. La pantalla abre en **Autoevaluaciones**. Si en el menú lateral aparece otra opción, haga clic en **Autoevaluaciones**.
+
+Pueden entrar a esta pantalla los roles administrativos de la institución. Si su rol no tiene acceso, SINAI muestra un mensaje de acceso no autorizado.
+
+<GuideImagePending>
+  **Vista requerida:** pantalla **Autoevaluaciones** con el menú lateral (Dashboard, Asignaciones periódicas, Autoevaluaciones, Resultados e Informes), el botón **Crear autoevaluación** y varias tarjetas con los botones **Editar**, **Asignar** y **Eliminar**. Sirve para ubicar las acciones antes de crear. Archivo sugerido: `autoevaluaciones-lista-plantillas.jpg`. Use nombres de autoevaluaciones de prueba.
+</GuideImagePending>
+
+#### 2. Reconocer la lista de autoevaluaciones
+
+La pantalla dice: *Aquí están las autoevaluaciones de tu institución. Puedes crear una nueva, editar las existentes o asignarlas a tus grupos y periodos.*
+
+Cada tarjeta muestra el nombre de la autoevaluación, el origen de sus criterios (**Criterios de autoevaluación** o **Criterios de evaluación**) y tres botones:
+
+- **Editar:** abre la autoevaluación para cambiarla.
+- **Asignar:** la asigna a periodos, sedes, niveles o grupos.
+- **Eliminar:** la borra, con confirmación.
+
+La lista muestra 10 autoevaluaciones por página. Use la paginación de la parte inferior para cambiar de página o la cantidad que ve a la vez.
+
+Si todavía no hay ninguna, SINAI muestra *Todavía no hay autoevaluaciones* y el botón **Crear autoevaluación**. Si ocurre un error al consultar, muestra *No pudimos cargar las autoevaluaciones*.
+
+#### 3. Crear una autoevaluación
+
+Haga clic en **Crear autoevaluación**. SINAI abre un formulario con cinco pestañas que se completan en orden: **Detalles**, **Configuración**, **Criterios**, **Asignación** y **Revisión**. Cada pestaña se habilita cuando la anterior está completa, y **Volver al listado** lo devuelve a la lista sin guardar.
+
+<GuideCallout>
+  SINAI no guarda nada hasta que usted hace clic en el botón final de la pestaña **Revisión**. Si sale antes, pierde lo que había escrito.
+</GuideCallout>
+
+##### Pestaña Detalles
+
+*Indica cuántas veces se puede responder la autoevaluación y quiénes pueden diligenciarla.*
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Nombre de la autoevaluación** | Nombre con el que la ven el estudiante y el docente. Es obligatorio y puede tener hasta 100 caracteres. |
+| **Intentos permitidos** | Cuántas veces puede enviar sus respuestas el estudiante. Debe ser un número entero de 1 o más. SINAI propone 3. Si lo deja vacío o en 0, SINAI muestra *Ingresa al menos 1 intento*. |
+| **Editable por el estudiante** | Permite que el estudiante complete o modifique la autoevaluación. Viene marcado. Si lo desmarca, la autoevaluación no aparece en la lista del estudiante. |
+| **Editable por el docente** | Permite que el docente complete o modifique la autoevaluación. Viene desmarcado. |
+
+</GuideDataTable>
+
+Haga clic en **Continuar**. Si el nombre está vacío, SINAI muestra *El nombre es obligatorio*.
+
+##### Pestaña Configuración
+
+*Elige si se responde por asignatura, de dónde salen los criterios y con qué escala de valoración se califica.*
+
+<GuideDataTable>
+
+| Campo | Qué define |
+| --- | --- |
+| **Autoevaluación por asignación académica** | **Sí:** el estudiante hace una autoevaluación por cada asignatura de su asignación académica. **No:** el estudiante hace una sola autoevaluación. |
+| **Origen de criterios** | **Criterios de autoevaluación:** los criterios son propios de esta autoevaluación y usted los crea en la pestaña **Criterios**. **Criterios de evaluación:** se toman de la planeación periódica de cada docente. Esta opción solo está disponible cuando marca **Sí** en **Autoevaluación por asignación académica**. |
+| **Organización de criterios** | **Solo criterios:** una lista sin agrupar. **Componentes y criterios:** primero crea componentes (por ejemplo, «Responsabilidad») y dentro de cada uno agrega sus criterios. Con **Criterios de evaluación** queda en **Solo criterios** y no se puede cambiar. |
+| **Escala** | Escala de valoración de la institución con la que el estudiante califica cada criterio. El botón **Escalas** abre en una pestaña nueva la pantalla donde se configuran las escalas personalizadas. La vista previa de la escala le muestra sus valoraciones. SINAI elige la primera escala de la lista si usted no elige otra. |
+| **Tipo de valoración** | **Numérica:** el estudiante escribe una nota. **Cualitativa:** el estudiante elige una opción de la escala. |
+| **Método de cálculo** | **Lineal:** todos los criterios valen igual. **Ponderado:** cada criterio tiene un peso en porcentaje. Este campo solo aparece con **Criterios de autoevaluación** y tipo de valoración **Numérica**; en los demás casos el cálculo es lineal. |
+
+</GuideDataTable>
+
+Cuando cambia a **Solo criterios**, SINAI aplana los criterios que ya había creado y quita los componentes.
+
+Haga clic en **Continuar**.
+
+<GuideImagePending>
+  **Vista requerida:** pestaña **Configuración** con las secciones **Autoevaluación por asignación académica**, **Criterios** y **Escala y valoración**, con el botón **Escalas** y la vista previa de la escala. Sirve para reconocer cada campo antes de elegir. Archivo sugerido: `autoevaluaciones-pestana-configuracion.jpg`.
+</GuideImagePending>
+
+##### Pestaña Criterios
+
+*Crea los componentes y criterios que valorarán los estudiantes y asigna el peso de cada uno.*
+
+- Con **Criterios de evaluación** la pestaña muestra *Los criterios se toman de la planeación periódica de cada docente.* No necesita crear nada. Cada docente registra sus criterios en la planeación del periodo.
+- Con **Criterios de autoevaluación**, si todavía no hay ninguno, SINAI muestra *Todavía no hay criterios* (o *Todavía no hay componentes* si eligió **Componentes y criterios**) y el botón **Crear criterio** o **Crear componente**.
+
+Para crear un criterio o un componente:
+
+1. Escriba el **Nombre** en el campo de la parte inferior. Es obligatorio y puede tener hasta 500 caracteres.
+2. Si el método de cálculo es **Ponderado**, escriba el **Peso (%)**. Es obligatorio y no puede ser negativo.
+3. Haga clic en **Agregar** (el ícono de confirmar). **Cancelar** descarta el nuevo criterio. También puede cerrar el campo con la tecla Escape.
+
+Para trabajar con los criterios:
+
+- Si trabaja con **Componentes y criterios**, primero cree el componente y luego agregue los criterios dentro de él.
+- Con el menú de cada criterio o componente puede elegir **Editar** o eliminar.
+- Para cambiar el orden, arrastre el criterio o el componente por su asa. SINAI numera los criterios así: C1, C2…, y C1.1, C1.2… dentro de un componente.
+- Al eliminar un componente, SINAI también elimina sus criterios.
+
+Si trabaja con método **Ponderado** y los pesos de los criterios (o de los componentes) no suman 100 %, SINAI muestra el aviso *Los pesos no suman 100%* con la suma actual. Puede continuar, pero revise los pesos para que la nota se calcule correctamente.
+
+Para pasar a la siguiente pestaña, SINAI exige:
+
+- Con **Solo criterios**: al menos un criterio. Si no, muestra *Agrega al menos un criterio.*
+- Con **Componentes y criterios**: al menos un componente y al menos un criterio en cada uno. Si no, muestra *Crea al menos un componente.* o *Agrega al menos un criterio en cada componente.*
+- Con método **Ponderado**: el peso de todos los criterios. Si no, muestra *Indica el peso de cada criterio.*
+
+<GuideImagePending>
+  **Vista requerida:** pestaña **Criterios** con organización **Componentes y criterios**, un componente con dos criterios, el peso en porcentaje de cada uno y el aviso *Los pesos no suman 100%*. Sirve para reconocer cómo se organizan los criterios y sus pesos. Archivo sugerido: `autoevaluaciones-pestana-criterios.jpg`.
+</GuideImagePending>
+
+##### Pestaña Asignación
+
+*Elige a qué grupos y periodos aplica la autoevaluación y en qué fechas estará disponible.*
+
+Al crear la autoevaluación puede asignarla en el mismo formulario. Defina el alcance con estos filtros. Si no elige un valor, SINAI aplica la opción **Todos** de ese filtro:
+
+- **Periodo**
+- **Sede**
+- **Nivel**
+- **Grupo**
+- **Asignatura**: solo aparece cuando marcó **Sí** en **Autoevaluación por asignación académica** y el origen de criterios es **Criterios de autoevaluación**. Puede agregar varias asignaturas y quitarlas una a una.
+
+Y el **Plazo para realizar la autoevaluación**:
+
+- **Fecha de inicio**
+- **Fecha de fin**
+
+Las dos fechas son obligatorias. Si falta alguna, SINAI muestra *Indica la fecha de inicio.* o *Indica la fecha de terminación.* La fecha de fin debe ser posterior a la de inicio; si no, muestra *La fecha de terminación debe ser posterior a la fecha de inicio.*
+
+Los pasos para editar, duplicar o eliminar una asignación después de crearla están en [Asignaciones periódicas de autoevaluaciones](/docs/administrativo/herramientas/autoevaluaciones-asignaciones).
+
+##### Pestaña Revisión
+
+*Revisa que toda la información esté correcta antes de guardar la autoevaluación.*
+
+La pestaña resume los datos de las otras: nombre, intentos permitidos, si es por asignación académica, origen y organización de criterios, escala, tipo de valoración, método de cálculo (cuando aplica), el alcance de la asignación y la lista de criterios con su peso.
+
+Si falta información de **Detalles** o **Configuración**, SINAI lo avisa con *Completa el nombre y la pestaña Configuración antes de crear la autoevaluación.* y no deja guardar.
+
+Para terminar, haga clic en **Crear autoevaluación**. SINAI muestra *Creando autoevaluación…* y, cuando termina, uno de estos mensajes:
+
+- *La autoevaluación y su asignación se crearon correctamente.* Después SINAI lo lleva a **Asignaciones periódicas**.
+- *La autoevaluación se creó correctamente.*
+
+Si algo falla, SINAI muestra el motivo o *No pudimos crear la autoevaluación. Vuelve a intentarlo en unos momentos.*
+
+<GuideCallout type="warning">
+  La autoevaluación solo llega a los estudiantes cuando tiene una asignación vigente y la opción **Editable por el estudiante** está marcada. Revise las fechas del plazo antes de guardar.
+</GuideCallout>
+
+#### 4. Editar una autoevaluación
+
+1. En la tarjeta de la autoevaluación, haga clic en **Editar**.
+2. Cambie lo que necesite en las pestañas **Detalles**, **Configuración**, **Criterios** y **Revisión**. Al editar no aparece la pestaña **Asignación**; para cambiar fechas o alcance use **Asignaciones periódicas**.
+3. Para cambiar el nombre, haga clic en el lápiz (**Editar nombre**) que está junto al nombre, escriba el nuevo y presione Enter. Escape cancela el cambio.
+4. En la pestaña **Revisión**, haga clic en **Guardar cambios**.
+
+Al terminar, SINAI muestra *La autoevaluación se actualizó correctamente.* y lo devuelve a la lista. Si la autoevaluación no se puede abrir, muestra *No pudimos cargar la plantilla*.
+
+Cuando elimina un criterio que ya tiene valoraciones de estudiantes, SINAI pregunta *¿Quieres eliminar el criterio y sus valoraciones?* antes de borrarlo.
+
+#### 5. Eliminar una autoevaluación
+
+1. En la tarjeta, haga clic en **Eliminar**.
+2. En la ventana *¿Quieres eliminar esta autoevaluación?*, lea el aviso: *Esta acción también elimina otros datos y no se puede deshacer.* Haga clic en **Eliminar autoevaluación**.
+3. Si la autoevaluación ya tiene asignaciones periódicas, SINAI muestra *¿Quieres eliminar la autoevaluación y sus asignaciones?* y le pide una confirmación escrita. Allí se borran las asignaciones, los criterios de la plantilla y las valoraciones de los estudiantes.
+
+Al terminar, SINAI muestra *La autoevaluación se eliminó correctamente.* o el motivo por el que no pudo eliminarla.
+
+<GuideCallout type="warning">
+  Eliminar una autoevaluación con asignaciones borra también las valoraciones que los estudiantes ya enviaron. Esta acción no se puede deshacer.
+</GuideCallout>
+
+## Preguntas frecuentes
+
+<GuideFAQ>
+  <GuideFAQItem index="01" question={"Creé la autoevaluación y los estudiantes no la ven. ¿Qué reviso?"}>
+    Revise que **Editable por el estudiante** esté marcado, que la autoevaluación tenga una asignación para el periodo, el grupo y la fecha actuales, y que el estudiante esté en el periodo correcto. Las fechas de **Plazo para realizar la autoevaluación** deben incluir el día de hoy.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="02" question={"¿Por qué no puedo elegir «Criterios de evaluación» como origen?"}>
+    Esa opción solo está disponible cuando marca **Sí** en **Autoevaluación por asignación académica**, porque los criterios salen de la planeación de cada asignatura. Con **No** solo puede usar **Criterios de autoevaluación**.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="03" question={"No veo el campo Método de cálculo. ¿Dónde está?"}>
+    Solo aparece con **Criterios de autoevaluación** y tipo de valoración **Numérica**. Con **Cualitativa** o con **Criterios de evaluación**, el cálculo es lineal y SINAI no pide elegirlo.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="04" question={"Los pesos no suman 100 %. ¿Puedo guardar igual?"}>
+    SINAI le permite continuar, pero la nota del estudiante depende de los pesos. Corrija los porcentajes para que cada grupo de criterios sume 100 %.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="05" question={"¿Qué pasa con los estudiantes si elimino una autoevaluación?"}>
+    Si tiene asignaciones, SINAI las elimina junto con los criterios y las valoraciones que los estudiantes ya enviaron. Antes le pide una confirmación escrita porque no se puede deshacer.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="06" question={"¿Cómo responde el estudiante la autoevaluación?"}>
+    Desde **Inicio → Autoevaluación → Realizar Autoevaluación**. Los pasos están en la guía [Autoevaluación del estudiante](/docs/estudiante/actividad-academica/autoevaluacion).
+  </GuideFAQItem>
+</GuideFAQ>

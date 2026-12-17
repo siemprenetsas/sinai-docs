@@ -1,11 +1,11 @@
 ---
 title: "Autoevaluación"
-description: "Ingrese a la autoevaluación institucional y a las encuestas, y responda su autoevaluación personal por periodo."
+description: "Ingrese a la autoevaluación institucional y a las encuestas, y responda, envíe y revise su autoevaluación personal de cada periodo."
 guide: true
 wordpressId: 30612
 legacyUrl: "https://ayudasinai.siempre.net.co/docs/e-autoevaluacion/"
-lastModified: "2026-10-30"
-lastReviewed: "2026-10-30"
+lastModified: "2026-12-09"
+lastReviewed: "2026-12-09"
 ---
 
 ## Video tutorial
@@ -14,6 +14,10 @@ lastReviewed: "2026-10-30"
 <YouTube id="TkdYMkairIM" title="Autoevaluación" />
 </GuideVideos>
 
+<GuideVideoPending>
+  - Responder y enviar la autoevaluación personal con la pantalla **Autoevaluaciones**: criterios, intentos y revisión de respuestas. Falta el identificador de YouTube y, si existe, la URL de Odysee.
+</GuideVideoPending>
+
 ## Guía paso a paso
 
 ### 1. ¿Qué es Autoevaluación?
@@ -21,11 +25,15 @@ lastReviewed: "2026-10-30"
 **Autoevaluación** reúne dos procesos distintos:
 
 - **Módulo de Autoevaluación Institucional y Aplicación de Encuestas:** sitio aparte de SINAI donde usted participa en la autoevaluación institucional y responde las encuestas que programó la institución, incluida la evaluación del desempeño de directivos, docentes y administrativos.
-- **Autoevaluación personal:** usted valora su propio compromiso en cada criterio que definió la institución. Su resultado se registra como una nota del periodo.
+- **Autoevaluación personal:** usted valora su propio compromiso en cada criterio que definió la institución. Cada criterio es un aspecto que usted debe calificar, por ejemplo, la puntualidad o la participación en clase.
 
 Ingrese a **Inicio → Autoevaluación**.
 
 El panel **Autoevaluación personal** solo aparece si la institución tiene autoevaluaciones configuradas. Si no las tiene, verá únicamente el panel del módulo institucional.
+
+<GuideImagePending>
+  **Vista requerida:** página **Inicio → Autoevaluación** con los dos paneles: **Autoevaluación personal** (aviso **¡Importante!** y botón **Realizar Autoevaluación**) y **Módulo de Autoevaluación Institucional y Aplicación de Encuestas**. Sirve para reconocer cuál botón abre cada proceso. Archivo sugerido: `estudiante-autoevaluacion-paneles.jpg`. Evite datos reales de estudiantes.
+</GuideImagePending>
 
 #### 2. Autoevaluación institucional y encuestas
 
@@ -43,47 +51,152 @@ Dentro del módulo, abra la autoevaluación o la encuesta, responda las pregunta
 
 En el panel **Autoevaluación personal**, lea el aviso **¡Importante!** y haga clic en **Realizar Autoevaluación**.
 
-Se abre la pantalla **Autoevaluaciones**. Si la institución trabaja la autoevaluación de forma descriptiva, el botón lo lleva a la pantalla de autoevaluación descriptiva.
+SINAI abre la pantalla **Autoevaluaciones**. Si la institución trabaja la autoevaluación de forma descriptiva, el botón lo lleva a la pantalla de autoevaluación descriptiva y no a esta.
 
-1. Seleccione el **Calendario** y el **Periodo**.
-2. Revise las tarjetas de las autoevaluaciones disponibles.
+En la pantalla verá este texto: *Aquí encuentras las autoevaluaciones que tienes disponibles. Tómate tu tiempo y responde con sinceridad: te ayudarán a reconocer tus avances.*
 
-Cada tarjeta muestra:
+#### 4. Elegir el calendario, el grupo y el periodo
 
+Arriba de la lista hay tres filtros:
+
+<GuideDataTable>
+
+| Filtro | Qué hace |
+| --- | --- |
+| **Calendario** | Año escolar. Solo aparece si SINAI encuentra calendarios para elegir. Empieza en el calendario con el que ingresó. |
+| **Grupo** | Grupos en los que usted está matriculado en ese calendario. Empieza en su grupo. |
+| **Periodo** | Periodos del grupo. Empieza en el periodo que está abierto para calificaciones. Si no hay uno abierto, empieza en el primero de la lista. |
+
+</GuideDataTable>
+
+Al cambiar el **Calendario**, SINAI vuelve a elegir el grupo y el periodo. Al cambiar el **Grupo**, vuelve a elegir el periodo. La lista se actualiza sola cada vez que cambia un filtro.
+
+SINAI puede mostrar uno de estos avisos en lugar de la lista:
+
+- *No encontramos tu matrícula*: SINAI no encontró su matrícula, su grupo o su calendario.
+- *No tienes un grupo en este calendario*: no está matriculado en ningún grupo del calendario elegido. Pruebe con otro calendario.
+- *No tienes autoevaluaciones*: no hay autoevaluaciones para su grupo y el periodo elegido. Pruebe con otro periodo.
+- *No pudimos cargar tus autoevaluaciones* o *No pudimos cargar tus grupos*: hubo un error al consultar. Vuelva a intentarlo en unos momentos.
+
+<GuideImagePending>
+  **Vista requerida:** pantalla **Autoevaluaciones** con los filtros **Calendario**, **Grupo** y **Periodo** y la lista con al menos una autoevaluación de cada tipo (una sola tarjeta y una tarjeta agrupada con varias asignaturas). Sirve para reconocer los filtros y la lista. Archivo sugerido: `estudiante-autoevaluaciones-lista.jpg`. Evite nombres y datos reales de estudiantes.
+</GuideImagePending>
+
+#### 5. Reconocer cada autoevaluación de la lista
+
+La lista solo muestra las autoevaluaciones que la institución habilitó para que usted las responda, en orden alfabético. Cada tarjeta muestra:
+
+- Una etiqueta con el estado de la autoevaluación.
 - El nombre de la autoevaluación.
-- La cantidad de **Criterios**.
-- Los **Intentos** usados frente a los permitidos, cuando la autoevaluación no se responde por asignatura.
-- La **Fecha límite**.
+- La asignatura, el periodo y el plazo, por ejemplo *Finaliza dentro de 3 días*, *Finalizó hace 2 días* o *Empieza dentro de 5 días*.
+- Sus intentos: una raya por cada intento permitido y el texto, por ejemplo, *1 de 2 intentos*. Las rayas se pintan a medida que usa intentos. Cuando no le quedan intentos, el texto se muestra en rojo.
+- La nota, con el nivel de desempeño, cuando ya envió la autoevaluación o su docente la calificó.
 
-Si no hay autoevaluaciones para el calendario y el periodo, la pantalla muestra «No se encontraron autoevaluaciones para los filtros seleccionados.».
+<GuideDataTable>
 
-#### 4. Elegir la asignatura e iniciar
+| Estado | Qué significa |
+| --- | --- |
+| **Disponible** | Está dentro del plazo y todavía no la ha enviado. |
+| **Iniciada** | Ya usó algún intento y aún no la envía. |
+| **Enviada** | Ya la envió. |
+| **Calificada por el docente** | Su docente registró la nota. Ya no puede responderla. |
+| **Aún no inicia** | Todavía no llega la fecha de inicio. |
+| **Cerrada** | Pasó la fecha límite y no la envió. |
 
-1. Haga clic en la tarjeta de la autoevaluación.
-2. Si la autoevaluación es por asignatura, la pantalla muestra «Selecciona una asignatura para iniciar la autoevaluación.». Haga clic en la asignatura. Cada asignatura muestra sus **Intentos**. Si la institución trabaja por campos de formación, elija el campo de formación.
-3. En la ventana **Inicia tu autoevaluación**, haga clic en **Iniciar**. **Ahora no** cierra la ventana.
+</GuideDataTable>
 
-La flecha junto al nombre de la autoevaluación lo devuelve a la lista.
+Si la autoevaluación se responde por asignatura y su grupo tiene varias asignaturas, SINAI las agrupa en una sola tarjeta que muestra el número de asignaturas y el **Promedio**. Haga clic en la tarjeta para desplegarla. Dentro verá una fila por asignatura, con sus intentos y su nota.
 
-#### 5. Valorar los criterios
+#### 6. Elegir la asignatura
 
-La autoevaluación muestra un criterio a la vez. En la parte superior están el nombre de la autoevaluación y el avance, por ejemplo **2 / 8**. Cada criterio muestra la asignatura, la descripción y el componente al que pertenece.
+Algunas autoevaluaciones se responden por asignatura. Para abrir una:
 
-1. Valore el criterio:
-   - Si la valoración es por desempeño, seleccione una de las opciones.
-   - Si es numérica, escriba la nota. Si queda por fuera de la escala, SINAI la ajusta al mínimo o al máximo permitido y lo avisa.
-2. Haga clic en **Continuar** para pasar al siguiente criterio. La flecha de la izquierda regresa al criterio anterior.
-3. En el último criterio, haga clic en **Enviar respuestas**.
-4. En la ventana **Antes de finalizar, revisa tus respuestas.**, haga clic en **Estoy seguro**. **Aún no** le permite seguir revisando.
+1. Haga clic en la tarjeta de la autoevaluación. Si estaba agrupada, haga clic en la fila de la asignatura que quiere responder.
+2. Si SINAI le pide la asignatura, en **Elige la asignatura** abra la lista **Asignatura** y seleccione una. Si su grupo solo tiene una, ya aparece elegida.
+3. Haga clic en **Continuar**. **Regresar** lo devuelve a la lista.
 
-Si el envío es correcto, SINAI muestra «Respuestas enviadas correctamente.». SINAI calcula la nota de su autoevaluación y la registra en la planilla de calificaciones del periodo, en la columna que la institución configuró para la autoevaluación.
+Si el grupo no tiene asignaturas en la asignación académica, SINAI muestra *No hay asignaturas para elegir* y no puede responder esta autoevaluación. Consulte con la institución.
 
-SINAI no envía las respuestas en estos casos:
+#### 7. Valorar los criterios
 
-- Falta valorar algún criterio: «Debes valorar todos los criterios antes de enviar.».
-- Pasó la fecha límite: «Se ha agotado el plazo.».
-- El periodo de calificaciones está cerrado: «El periodo de calificaciones está cerrado.».
-- Ya usó todos los intentos: «Ha agotado la cantidad máxima de intentos.».
+La autoevaluación muestra un criterio a la vez. Arriba verá el nombre de la autoevaluación, una barra de avance y el número del criterio, por ejemplo **2 / 8**. En la hoja verá la asignatura, la descripción del criterio y, si el criterio pertenece a un componente, el nombre del componente en una etiqueta azul.
+
+Cómo valorar depende de la escala que configuró la institución:
+
+- **Por opciones:** seleccione una de las opciones de la lista, por ejemplo, *Alto* o *Superior*.
+- **Por nota:** escriba su nota en el recuadro grande o use los botones **−** y **+** para subir o bajar. También puede seleccionar una de las valoraciones que aparecen debajo, en **Puedes seleccionar una valoración**.
+
+Cuando trabaja por nota, tenga en cuenta:
+
+- Arriba a la derecha del recuadro se muestra el rango de la escala, por ejemplo *Escala 1,0 – 5,0*.
+- Puede escribir con coma o con punto. SINAI siempre muestra la coma decimal.
+- Cada clic en **−** o **+** cambia la nota en 5 unidades de la última cifra decimal de la escala: 0,5 si la escala usa un decimal y 5 si no usa decimales. También puede usar las flechas del teclado.
+- Debajo del recuadro, SINAI muestra el nivel de desempeño que corresponde a su nota. Si no ha escrito nada, muestra *Escribe un valor o elige una opción.*
+- Si escribe una nota por debajo o por encima de la escala, SINAI la ajusta y avisa, por ejemplo: *Ajustamos tu valoración a 5, que es el valor máximo de la escala.*
+- Si la nota queda en un espacio de la escala que no tiene valoración, SINAI muestra *Este valor no corresponde a ninguna valoración. Prueba con otro.*
+
+Para avanzar:
+
+1. Valore el criterio.
+2. Haga clic en **Continuar** para pasar al siguiente.
+3. Use la flecha de la izquierda, en la parte inferior de la hoja, para volver al criterio anterior.
+
+No puede pasar al siguiente criterio sin valorar el actual. SINAI le avisa con *Selecciona una opción para continuar.* o *Ingresa una valoración para continuar.* o, si la nota no corresponde a la escala, *Tu valoración no corresponde a ninguna opción de la escala. Escribe otro valor o elige una opción.*
+
+<GuideImagePending>
+  **Vista requerida:** un criterio abierto de una autoevaluación por nota. Debe verse el avance (por ejemplo, 2 / 8), la asignatura, la descripción del criterio, la etiqueta del componente, el recuadro de nota con los botones − y +, la línea con el desempeño y las valoraciones de **Puedes seleccionar una valoración**. Sirve para reconocer cómo se valora. Archivo sugerido: `estudiante-autoevaluacion-criterio-nota.jpg`. Use una autoevaluación de prueba.
+</GuideImagePending>
+
+<GuideImagePending>
+  **Vista requerida:** un criterio abierto de una autoevaluación por opciones, con la lista de opciones y los botones **Continuar** y la flecha de regreso. Sirve para reconocer la valoración por opciones. Archivo sugerido: `estudiante-autoevaluacion-criterio-opciones.jpg`. Use una autoevaluación de prueba.
+</GuideImagePending>
+
+#### 8. Enviar las respuestas
+
+Cuando valore el último criterio:
+
+1. Haga clic en **Enviar respuestas**. Si dejó algún criterio sin valorar, SINAI lo lleva a ese criterio y le dice qué falta.
+2. En la ventana **¿Quieres enviar tus respuestas?**, lea los avisos sobre sus intentos. Allí SINAI le dice cuántos intentos usa este envío y cuántos le quedarían.
+3. Haga clic en **Enviar respuestas** para confirmar. **Seguir revisando** cierra la ventana y le permite corregir.
+
+Si el envío es correcto, SINAI muestra *¡Listo! Tus respuestas se enviaron correctamente.* y lo regresa a la lista, donde la tarjeta aparece como **Enviada** con su nota.
+
+<GuideCallout type="warning">
+  Cada envío usa uno de sus intentos. Si la autoevaluación permite un solo intento, después de enviar ya no podrá cambiar sus respuestas.
+</GuideCallout>
+
+Si SINAI no puede enviar las respuestas, muestra un mensaje en pantalla y sus respuestas siguen sin enviarse. Estos son algunos de los motivos:
+
+- *La autoevaluación está fuera de su periodo de diligenciamiento.*: pasó la fecha límite o todavía no llega la fecha de inicio.
+- *Ya se usaron todos los intentos permitidos para esta autoevaluación.*
+- *El docente ya registró la nota de esta autoevaluación, por lo que ya no puedes diligenciarla.*
+- *Esta autoevaluación no está habilitada para que la diligencies.*
+
+Si aparece *No pudimos enviar tus respuestas. Vuelve a intentarlo en unos momentos.*, haga clic de nuevo en **Enviar respuestas**.
+
+#### 9. Revisar sus respuestas y volver a responder
+
+**Ver respuestas:** en las tarjetas que ya tienen respuestas guardadas aparece este botón. Haga clic para desplegar el detalle y vuelva a hacer clic en **Ocultar respuestas** para cerrarlo. El detalle muestra:
+
+- La cantidad de criterios.
+- Cada criterio con su código (por ejemplo, **C1** o **C1.2**), su descripción, su peso en porcentaje y su respuesta. Si un criterio no tiene respuesta, muestra *Sin respuesta*.
+- El nombre de cada componente, su peso y su nota.
+
+**Volver a responder:** si ya envió la autoevaluación y le quedan intentos, dentro del plazo, abra la tarjeta de nuevo. Cambie los criterios que quiera y haga clic en **Enviar respuestas**. SINAI inicia un nuevo intento y lo cuenta en **Intentos**.
+
+Si no puede cambiar las respuestas, al abrir la autoevaluación SINAI le muestra el motivo en la hoja:
+
+- *Tu docente ya registró la nota de esta autoevaluación; no puedes diligenciarla.*
+- *Esta autoevaluación no está habilitada para que la diligencies.*
+- *La autoevaluación está fuera de su periodo de diligenciamiento.*- *Ya enviaste esta autoevaluación y no te quedan intentos.*
+
+En esos casos puede recorrer los criterios con **Continuar**, pero no puede modificarlos.
+
+La flecha de la esquina superior izquierda lo regresa a la lista de autoevaluaciones.
+
+<GuideCallout>
+  Si SINAI muestra *La escala de valoración no está disponible* o *No hay criterios para responder*, la institución no terminó de configurar esa autoevaluación. Haga clic en **Regresar** y avise a su docente o coordinación.
+</GuideCallout>
 
 ## Preguntas frecuentes
 
@@ -93,18 +206,34 @@ SINAI no envía las respuestas en estos casos:
   </GuideFAQItem>
 
   <GuideFAQItem index="02" question={"¿Qué diferencia hay entre la autoevaluación institucional y la personal?"}>
-    La institucional y las encuestas se responden en un módulo aparte de SINAI y evalúan procesos de la institución y el desempeño de su personal. La personal es su propia valoración por criterios y su resultado queda como una nota del periodo.
+    La institucional y las encuestas se responden en un módulo aparte de SINAI y evalúan procesos de la institución y el desempeño de su personal. La personal es su propia valoración por criterios y se responde en la pantalla **Autoevaluaciones**.
   </GuideFAQItem>
 
-  <GuideFAQItem index="03" question={"¿Puedo volver a responder la autoevaluación personal?"}>
-    Sí, mientras le queden intentos, no haya pasado la fecha límite y el periodo de calificaciones esté abierto. La tarjeta muestra los intentos usados frente a los permitidos. Cuando los agota, SINAI muestra «Ha agotado la cantidad máxima de intentos.».
+  <GuideFAQItem index="03" question={"Abrí la pantalla Autoevaluaciones y la lista está vacía. ¿Qué reviso?"}>
+    Cambie el **Periodo**, el **Grupo** o el **Calendario**, porque la lista muestra solo las autoevaluaciones de lo que está elegido. SINAI también oculta las que la institución no habilitó para que usted las responda. Si en ningún periodo aparece nada, consulte con la institución.
   </GuideFAQItem>
 
-  <GuideFAQItem index="04" question={"Al enviar aparece «Debes valorar todos los criterios antes de enviar.». ¿Qué hago?"}>
-    Algún criterio quedó sin valoración. Use la flecha de la izquierda para regresar, valore el criterio pendiente y vuelva a hacer clic en **Enviar respuestas**.
+  <GuideFAQItem index="04" question={"¿Puedo volver a responder la autoevaluación personal?"}>
+    Sí, mientras le queden intentos, no haya pasado la fecha límite y su docente no haya registrado la nota. La tarjeta muestra cuántos intentos usó. Cuando los agota, SINAI le avisa y ya no puede cambiar sus respuestas.
   </GuideFAQItem>
 
-  <GuideFAQItem index="05" question={"¿Con qué usuario entro al módulo de autoevaluación institucional?"}>
+  <GuideFAQItem index="05" question={"Escribí una nota y SINAI la cambió. ¿Por qué?"}>
+    La nota debe estar dentro de la escala de la autoevaluación. Si escribió un valor menor al mínimo o mayor al máximo, SINAI lo ajusta al límite más cercano y le avisa con un mensaje.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="06" question={"Aparece «Este valor no corresponde a ninguna valoración». ¿Qué hago?"}>
+    La nota que escribió queda en un espacio de la escala que no tiene valoración. Escriba otro valor, use **−** o **+**, o seleccione una de las valoraciones que aparecen debajo.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="07" question={"La tarjeta dice «Calificada por el docente». ¿Puedo responder?"}>
+    No. Cuando su docente registra la nota de la autoevaluación, usted ya no puede diligenciarla. Puede abrir la tarjeta para ver los criterios, pero no modificarlos.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="08" question={"No veo el botón Ver respuestas. ¿Por qué?"}>
+    El botón solo aparece en las autoevaluaciones que ya tienen respuestas guardadas o una nota. Si todavía no ha respondido, no aparece.
+  </GuideFAQItem>
+
+  <GuideFAQItem index="09" question={"¿Con qué usuario entro al módulo de autoevaluación institucional?"}>
     **Ingresar al Módulo** lo lleva con su sesión de SINAI. Si entra directamente por la dirección de la **NOTA**, use su usuario y contraseña de SINAI.
   </GuideFAQItem>
 </GuideFAQ>
